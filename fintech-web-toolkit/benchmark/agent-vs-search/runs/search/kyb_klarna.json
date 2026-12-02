@@ -1,0 +1,49 @@
+{
+ "input": "Verify Klarna Bank AB (klarna.com), Sweden, for KYB onboarding: registry number, registered address, parent company and its banking regulator.",
+ "seconds": 2.7,
+ "cost_usd": 0.005,
+ "answer": "Klarna Bank AB (klarna.com), Sweden: registry number 556737-0431 [2][3][5]; registered address Sveavägen 46, 111 34 Stockholm, Sweden [2][3][4][5]; parent company Klarna Holding AB (direct and ultimate parent) [4]; banking regulator Finansinspektionen (the Swedish Financial Supervisory Authority) [2][3][5].",
+ "results": [
+  {
+   "title": "KLARNA BANK AB overview - Find and update company information - GOV.UK",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/FC035870"
+  },
+  {
+   "title": "Klarna: Basic pre-contractual information",
+   "url": "https://cdn.klarna.com/1.0/shared/content/legal/terms/0/en_de/basic_pre_contracutal_information"
+  },
+  {
+   "title": "Company register",
+   "url": "https://www.fi.se/en/our-registers/company-register/details?id=70699"
+  },
+  {
+   "title": "Klarna Bank AB - LEI: 549300O3HXYXXUHR0897",
+   "url": "https://www.lei-lookup.com/record/549300O3HXYXXUHR0897/"
+  },
+  {
+   "title": "Corporate governance",
+   "url": "https://www.klarna.com/ca/about-us/corporate-governance/"
+  },
+  {
+   "title": "Klarna Bank AB (Sweden) - Bank Profile",
+   "url": "https://thebanks.eu/banks/17635#products"
+  },
+  {
+   "title": "Confidential This base prospectus was approved by the Swedish Financial",
+   "url": "https://s205.q4cdn.com/644747736/files/doc_downloads/BondsAndCapital/2026/02/Klarna-Bank-February-2026-Swedish-MTN-Base-Prospectus.pdf"
+  },
+  {
+   "title": "Klarna Bank AB (publ) Annual Report 2022 Corp.ID 556737-0431",
+   "url": "https://owp.klarna.com/legacy/assets/sites/15/2023/02/27194134/2022-Klarna-Bank-AB_Annual-Report_EN.pdf"
+  },
+  {
+   "title": "Klarna: Klarna’s Open Banking Privacy Notice",
+   "url": "https://cdn.klarna.com/1.0/shared/content/legal/terms/en/sofort_open_banking"
+  },
+  {
+   "title": "Klarna Bank AB 556737-0431 - Kreditupplysning,företagsupplysning",
+   "url": "https://tic.io/en/companies/klarna-bank-ab-1884055"
+  }
+ ],
+ "id": "kyb_klarna"
+}

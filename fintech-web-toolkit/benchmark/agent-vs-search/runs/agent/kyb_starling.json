@@ -1,0 +1,299 @@
+{
+ "agent": "fin-kyb-verification",
+ "input": "Verify Starling Bank Limited (starlingbank.com), a UK bank, for KYB onboarding: registry number, status, incorporation date, registered address and its FCA registration.",
+ "effort": "high",
+ "started": "2026-12-02T00:22:09",
+ "status": "completed",
+ "seconds": 980,
+ "cost_usd": 0.5,
+ "output": {
+  "checks": [
+   {
+    "field": "registry_number",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149",
+    "found_value": "09092149 (Companies House; also printed as the FCA record's Registered company number and in GLEIF registered_as)",
+    "input_value": null
+   },
+   {
+    "field": "status",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149",
+    "found_value": "Active (private limited company; SIC 64191 Banks; accounts to 31 Mar 2026 and confirmation statement dated 17 Feb 2026 both filed on time)",
+    "input_value": null
+   },
+   {
+    "field": "incorporation_date",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149",
+    "found_value": "2014-06-18 (Incorporated on 18 June 2014)",
+    "input_value": null
+   },
+   {
+    "field": "registered_address",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149",
+    "found_value": "5th Floor London Fruit And Wool Exchange, 1 Duval Square, London, United Kingdom, E1 6PW",
+    "input_value": null
+   },
+   {
+    "field": "operating_address",
+    "result": "verified",
+    "source_url": "https://register.fca.org.uk/s/firm?id=001b000002sy7IMAAY",
+    "found_value": "Principal place of business on the FCA register: Starling Bank, London Fruit & Wool Exchange, 1 Duval Square, London E1 6PW — same building as the registered office; website contact page gives the same address and offices in London, Cardiff, Southampton and Manchester",
+    "input_value": null
+   },
+   {
+    "field": "officer",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/officers",
+    "found_value": "8 active officers: Veronica Ridley (Secretary, 2024-05-24), Colin William Bell, Raman Bhatia, Julie Chakraverty, Declan Ferguson, John Edmund Mountain, Daniel Toby Olley, Darren Scott Pope (directors)",
+    "input_value": null
+   },
+   {
+    "field": "beneficial_owner",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/persons-with-significant-control",
+    "found_value": "Starling Intermediate Holdings Limited (company number 16240204), ownership of shares 75% or more, voting rights 75% or more, right to appoint or remove directors; notified 2025-09-30",
+    "input_value": null
+   },
+   {
+    "field": "license",
+    "result": "verified",
+    "source_url": "https://register.fca.org.uk/s/firm?id=001b000002sy7IMAAY",
+    "found_value": "FCA Financial Services Register: Starling Bank Limited, Firm reference number 730166, Status Authorised since 12/07/2016, Type Regulated; Registered company number 09092149",
+    "input_value": null
+   },
+   {
+    "field": "lei",
+    "result": "verified",
+    "source_url": "https://api.gleif.org/api/v1/lei-records/213800AE5VSF3V1PAV23",
+    "found_value": "213800AE5VSF3V1PAV23 (ISSUED; registered to STARLING BANK LIMITED, 09092149, RA000585 Companies House, FULLY_CORROBORATED, renewal 2027-06-28)",
+    "input_value": null
+   },
+   {
+    "field": "legal_name",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149",
+    "found_value": "STARLING BANK LIMITED",
+    "input_value": null
+   },
+   {
+    "field": "domain_ownership",
+    "result": "verified",
+    "source_url": "https://www.starlingbank.com/legal/terms-of-use/",
+    "found_value": "Starlingbank.com is owned and provided by Starling Bank Limited (trading as Starling), a company registered in England and Wales as Starling Bank Limited (No. 09092149), 5th Floor, London Fruit and Wool Exchange, 1 Duval Square, London, United Kingdom, E1 6PW",
+    "input_value": null
+   }
+  ],
+  "entity": {
+   "lei": "213800AE5VSF3V1PAV23",
+   "status": "Active",
+   "legal_form": "Private limited Company",
+   "legal_name": "STARLING BANK LIMITED",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149",
+   "jurisdiction": "England and Wales, United Kingdom",
+   "registry_name": "UK Companies House",
+   "previous_names": [
+    "POSSIBLE FS LIMITED (18 Jun 2014 - 05 Jan 2016)",
+    "STARLING FS LIMITED (05 Jan 2016 - 15 Jul 2016)"
+   ],
+   "registry_number": "09092149",
+   "incorporation_date": "2014-06-18",
+   "registered_address": "5th Floor London Fruit And Wool Exchange, 1 Duval Square, London, United Kingdom, E1 6PW"
+  },
+  "licenses": [
+   {
+    "status": "Authorised (since 12/07/2016); Type: Regulated",
+    "reference": "730166",
+    "regulator": "FCA (Financial Conduct Authority) / PRA",
+    "source_url": "https://register.fca.org.uk/s/firm?id=001b000002sy7IMAAY",
+    "license_type": "UK banking authorisation - authorised by the PRA and regulated by the FCA and PRA (deposit-taking bank)"
+   }
+  ],
+  "officers": [
+   {
+    "name": "Veronica Ridley",
+    "role": "Secretary",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/officers",
+    "nationality": "British",
+    "appointed_date": "2024-05-24"
+   },
+   {
+    "name": "Colin William Bell",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/officers",
+    "nationality": "British",
+    "appointed_date": "2025-10-06"
+   },
+   {
+    "name": "Raman Bhatia",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/officers",
+    "nationality": "British",
+    "appointed_date": "2024-06-24"
+   },
+   {
+    "name": "Julie Chakraverty",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/officers",
+    "nationality": "British",
+    "appointed_date": "2024-03-01"
+   },
+   {
+    "name": "Declan Ferguson",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/officers",
+    "nationality": "British",
+    "appointed_date": "2022-07-13"
+   },
+   {
+    "name": "John Edmund Mountain",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/officers",
+    "nationality": "British",
+    "appointed_date": "2026-06-18"
+   },
+   {
+    "name": "Daniel Toby Olley",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/officers",
+    "nationality": "British",
+    "appointed_date": "2026-07-01"
+   },
+   {
+    "name": "Darren Scott Pope",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/officers",
+    "nationality": "British",
+    "appointed_date": "2024-10-01"
+   }
+  ],
+  "bottom_line": {
+   "missing": [
+    "No registry number, registered address, director names or beneficial owner were supplied in the input (only the business name, domain and country), so those fields were established from the registers (Companies House, FCA, GLEIF) rather than cross-checked against input claims.",
+    "Complete ultimate ownership: the public PSC chain runs Starling Bank Limited (09092149) <- Starling Intermediate Holdings Limited (16240204, 75%+ shares and votes) <- Starling Group Holdings Plc (13871603), whose only active PSC is Harald Mcpike-Zima (more than 25% but not more than 50% of shares and voting rights, with control over the trustees of a trust, notified 27 June 2025, identity-verification status Verified); shareholdings below the 25% PSC threshold are not publicly disclosed, so the full ultimate shareholder list cannot be verified from public registers."
+   ],
+   "summary": "Starling Bank Limited (UK Companies House number 09092149) is an active private limited company incorporated 18 June 2014, registered at 5th Floor, London Fruit And Wool Exchange, 1 Duval Square, London E1 6PW, and is the entity behind starlingbank.com per its own terms of use. The FCA Financial Services Register shows it Authorised since 12 July 2016 under firm reference number 730166 with registered company number 09092149, and GLEIF issues LEI 213800AE5VSF3V1PAV23 for the same registration number. Every input claim (name, domain) matched the register; no registry number or address was supplied in the input to contradict.",
+   "verdict": "verified",
+   "red_flags": [
+    "FCA register flags disciplinary/regulatory action: a final notice under FSMA (effective 27 September 2024) for failings in financial-crime systems and controls and breach of a Voluntary Requirement; press/regulator-reported fine of GBP 28,959,426",
+    "Standing register requirement: the firm must not carry on consumer buy-to-let mortgage business unless registered as a consumer buy-to-let mortgage firm",
+    "Heavy recent board turnover: directors Richard Watts and Marcus Traill resigned 31 May 2026, David Sproul, Faisal Galaria and Lazaro Campos resigned 30 June-1 July 2026, Ian Jenkins and Marian Martin 30 September 2025; founder Anne Boden resigned 30 June 2024",
+    "Control structure changed twice in 2025: individual PSC Harald McPike-Zima ceased 27 June 2025 and group holding PSC Starling Group Holdings was replaced by newly formed Starling Intermediate Holdings Limited on 30 September 2025",
+    "FCA warns of a clone firm 'Starling Credit' (starlingcredit.com) misusing Starling Bank's details, added to the register 16 August 2022"
+   ]
+  },
+  "related_entities": [
+   {
+    "name": "Starling Intermediate Holdings Limited",
+    "relation": "parent",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/persons-with-significant-control",
+    "registry_number": "16240204"
+   },
+   {
+    "name": "Starling Group Holdings PLC",
+    "relation": "other",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/13871603",
+    "registry_number": "13871603"
+   },
+   {
+    "name": "Engine by Starling Limited",
+    "relation": "subsidiary",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/13925405",
+    "registry_number": "13925405"
+   },
+   {
+    "name": "Ember by Starling Limited (formerly Ember Digital Limited)",
+    "relation": "subsidiary",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11822163",
+    "registry_number": "11822163"
+   }
+  ],
+  "beneficial_owners": [
+   {
+    "kind": "corporate",
+    "name": "Starling Intermediate Holdings Limited",
+    "control": "Ownership of shares 75% or more; voting rights 75% or more; right to appoint or remove directors",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/persons-with-significant-control",
+    "notified_date": "2025-09-30"
+   }
+  ],
+  "checked_no_finding": [
+   {
+    "result": "No other 'Starling Bank' entity exists on the register; only unrelated namesakes in other industries were returned (excluded)",
+    "looked_for": "Any other UK Companies House company trading as 'Starling Bank' other than Starling Bank Limited (09092149) and its group entities",
+    "where_checked": "UK Companies House company name search, 'starling bank', December 2026"
+   },
+   {
+    "result": "No overdue filings; last accounts (made up to 31 March 2026) filed 12 July 2026 and confirmation statement dated 17 February 2026 filed 2 March 2026 — both on time",
+    "looked_for": "Overdue accounts or confirmation statement / late filings at Companies House",
+    "where_checked": "UK Companies House filing history for company 09092149"
+   }
+  ],
+  "namesakes_excluded": 17
+ },
+ "sources": [
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09092149",
+   "title": "STARLING BANK LIMITED overview - Companies House - GOV.UK"
+  },
+  {
+   "url": "https://register.fca.org.uk/s/firm?id=001b000002sy7IMAAY",
+   "title": "Starling Bank Limited"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09092149/officers",
+   "title": "STARLING BANK LIMITED people - Companies House"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09092149/persons-with-significant-control",
+   "title": "STARLING BANK LIMITED persons with significant control"
+  },
+  {
+   "url": "https://api.gleif.org/api/v1/lei-records/213800AE5VSF3V1PAV23",
+   "title": "https://api.gleif.org/api/v1/lei-records/213800AE5VSF3V1PAV23"
+  },
+  {
+   "url": "https://www.starlingbank.com/legal/terms-of-use/",
+   "title": "Terms of Use - Starling Bank"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/16240204",
+   "title": "https://find-and-update.company-information.service.gov.uk/company/16240204"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/13871603",
+   "title": "STARLING GROUP HOLDINGS PLC overview - Companies House"
+  },
+  {
+   "url": "https://www.legalentityidentifier.co.uk/leicert/213800AE5VSF3V1PAV23/",
+   "title": "STARLING BANK LIMITED - LEI: 213800AE5VSF3V1PAV23"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/13925405",
+   "title": "https://find-and-update.company-information.service.gov.uk/company/13925405"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/11822163",
+   "title": "https://find-and-update.company-information.service.gov.uk/company/11822163"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/search?q=starling+bank",
+   "title": "https://find-and-update.company-information.service.gov.uk/search?q=starling+bank"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09092149/filing-history",
+   "title": "STARLING BANK LIMITED filing history - Companies House - GOV.UK"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/16240204/persons-with-significant-control",
+   "title": "https://find-and-update.company-information.service.gov.uk/company/16240204/persons-with-significant-control"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/13871603/persons-with-significant-control",
+   "title": "https://find-and-update.company-information.service.gov.uk/company/13871603/persons-with-significant-control"
+  }
+ ],
+ "id": "kyb_starling"
+}

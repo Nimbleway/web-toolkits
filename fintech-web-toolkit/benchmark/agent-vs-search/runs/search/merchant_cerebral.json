@@ -1,0 +1,49 @@
+{
+ "input": "Run a merchant risk check on cerebral.com (Cerebral, US) for card acceptance: what it sells, whether it is a restricted category, and any regulator actions.",
+ "seconds": 4.5,
+ "cost_usd": 0.005,
+ "answer": "Cerebral (cerebral.com) sells online mental health services via telehealth, including psychiatric evaluation, therapy, and medication management for conditions like anxiety, depression, insomnia, and ADHD; as of 2026 it no longer prescribes controlled substances and focuses on non-controlled treatments and non-stimulant ADHD care [2][3]. For card acceptance risk, this is a healthcare/telemedicine merchant; while mental health telehealth is generally permissible, prior controlled-substance prescribing and pharmacy blocks placed it in a higher-risk/restricted-adjacent category, and the company agreed in a November 2024 DOJ settlement not to prescribe controlled substances going forward, reducing that specific risk [2][3]. Regulator actions include a 2024 FTC action and consent order with a roughly $7 million payment and long-term privacy/compliance obligations for sharing sensitive patient data and cancellation practices, DOJ investigation beginning in 2022 with a 2024 settlement on controlled substances, and additional actions noted by the BBB and New York Attorney General regarding burdensome cancellation practices and consumer charges [2][3][4][5].",
+ "results": [
+  {
+   "title": "Cerebral Company Overview and Business Model: An Independent Clinical Analysis",
+   "url": "https://healthrx.com/brands-cerebral/overview"
+  },
+  {
+   "title": "Cerebral Safety, Regulation & Compliance: An Independent Assessment",
+   "url": "https://healthrx.com/brands-cerebral/safety-track-record"
+  },
+  {
+   "title": "Cerebral Review (2026): ADHD, Anxiety, and Depression Care",
+   "url": "https://freemarkethealthcareblog.com/cerebral-review/"
+  },
+  {
+   "title": "Cerebral Review 2026: Therapy + Medication, FTC Settlement & Honest Verdict",
+   "url": "https://ai-health-apps.com/reviews/cerebral-review/"
+  },
+  {
+   "title": "Cerebral",
+   "url": "https://www.bbb.org/us/de/claymont/profile/mental-health-services/cerebral-1216-1532400"
+  },
+  {
+   "title": "Cerebral Prescription and Intake Process: How It Works, What to Expect",
+   "url": "https://healthrx.com/brands-cerebral/prescription-process"
+  },
+  {
+   "title": "FTC Announces Health Privacy Enforcement Action Against Telehealth Company, Cerebral",
+   "url": "https://www.insideprivacy.com/health-privacy/ftc-announces-health-privacy-enforcement-action-against-telehealth-company-cerebral/"
+  },
+  {
+   "title": "Proposed FTC Order will Prohibit Telehealth Firm Cerebral from Using or Disclosing Sensitive Data for Advertising Purposes, and Require it to Pay $7 Million",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2024/04/proposed-ftc-order-will-prohibit-telehealth-firm-cerebral-using-or-disclosing-sensitive-data"
+  },
+  {
+   "title": "Cerebral Review 2026: Pros & Cons, Cost, & Who It’s Right For",
+   "url": "https://www.choosingtherapy.com/cerebral-review/"
+  },
+  {
+   "title": "Telehealth firm Cerebral misused customers’ information. FTC levied a $7 million fine",
+   "url": "https://www.commercialappeal.com/story/opinion/contributors/2024/07/16/better-business-bureau-cerebral-inc-violated-consumer-privacy/74417251007/"
+  }
+ ],
+ "id": "merchant_cerebral"
+}

@@ -1,0 +1,49 @@
+{
+ "input": "Verify Chime Financial, Inc. (chime.com), US, for KYB onboarding: state of incorporation, SEC CIK, headquarters, listing, and which banks hold its customers' deposits.",
+ "seconds": 3.6,
+ "cost_usd": 0.005,
+ "answer": "Chime Financial, Inc. is incorporated in Delaware and headquartered at 101 California Street, Suite 500, San Francisco, California 94111 [1][3][4]. Its SEC CIK is 1795586, and its Class A common stock is listed on NASDAQ under the ticker CHYM, with an IPO closing on June 13, 2025 per referenced filings/pages updated through 2026 [3][4]. Chime is not a bank; customers’ deposits are held by its partner banks The Bancorp Bank, N.A. and Stride Bank, N.A. [1][4].",
+ "results": [
+  {
+   "title": "Chime Financial S-1/A Filing",
+   "url": "https://www.sec.gov/Archives/edgar/data/1795586/000162828025025059/chimefinancialinc-sx1wq1da.htm"
+  },
+  {
+   "title": "Chime (company) - Wikiwand",
+   "url": "https://www.wikiwand.com/en/Chime_(company)"
+  },
+  {
+   "title": "Chime Financial (CHYM) Company Profile & Description",
+   "url": "https://stockanalysis.com/stocks/chym/company/"
+  },
+  {
+   "title": "Chime Complaints & Reviews: Disputes, Account Closure, CFPB and DFPI Orders, BBB",
+   "url": "https://usacomplaints.com/company/chime/"
+  },
+  {
+   "title": "Chime Financial Inc Company Profile - Overview - GlobalData",
+   "url": "https://www.globaldata.com/company-profile/chime-financial-inc/"
+  },
+  {
+   "title": "Chime - Overview, News & Similar companies",
+   "url": "https://www.zoominfo.com/c/chime-financial-inc/29989248"
+  },
+  {
+   "title": "Is Chime Legit? Complete Company & Safety Verification 2026",
+   "url": "https://fintvia.com/verification/is-chime-legit-complete-company-safety-verification/"
+  },
+  {
+   "title": "Investor FAQs",
+   "url": "https://investors.chime.com/shareholder-services/investor-faqs"
+  },
+  {
+   "title": "Where is Chime Bank located? · Unanswered",
+   "url": "https://unanswered.io/guide/chime-bank-located"
+  },
+  {
+   "title": "Who Owns Chime?",
+   "url": "https://www.whobrands.com/brands/chime"
+  }
+ ],
+ "id": "kyb_chime"
+}

@@ -1,0 +1,293 @@
+{
+ "agent": "fin-merchant-risk",
+ "input": "Run a merchant risk check on fashionnova.com (Fashion Nova, US) for card acceptance: what it sells, who operates it, and any regulator actions or complaint issues.",
+ "effort": "high",
+ "started": "2026-12-02T00:22:09",
+ "status": "completed",
+ "seconds": 804,
+ "cost_usd": 0.5,
+ "output": {
+  "merchant": {
+   "domain": "fashionnova.com",
+   "address": "2801 East 46th Street, Vernon, CA 90058 (Attn: Legal – Privacy, as printed on the site's Privacy Policy)",
+   "country": "United States",
+   "platform": "Shopify (cdn.shopify.com product assets served from the storefront)",
+   "source_url": "https://www.fashionnova.com/pages/terms-of-service",
+   "legal_entity": "Fashion Nova, LLC (operator named in Terms of Service; Privacy Policy names Fashion Nova, Inc., and the FTC's case index lists Fashion Nova, Inc.)",
+   "trading_name": "Fashion Nova",
+   "registry_number": null,
+   "domain_first_seen": "2006-03-09"
+  },
+  "reputation": [
+   {
+    "as_of": null,
+    "rating": "Not BBB accredited; no letter rating shown",
+    "platform": "BBB",
+    "source_url": "https://www.bbb.org/us/ca/beverly-hills/profile/online-retailer/fashion-nova-1216-268518",
+    "review_count": null,
+    "notable_issues": "1 Government Action alert on the profile; BBB file opened 7/16/2014; city business licenses on record; customer reviews describe lost packages with only a $100 gift card offered and refunds refused"
+   },
+   {
+    "as_of": null,
+    "rating": null,
+    "platform": "BBB complaint summary",
+    "source_url": "https://www.bbb.org/us/ca/beverly-hills/profile/online-retailer/fashion-nova-1216-268518/complaints",
+    "review_count": 11651,
+    "notable_issues": "11,651 complaints in the last 3 years and 4,569 in the last 12 months; 9,089 answered and 2,566 resolved; November 2026 complaints describe paid expedited delivery not honored and no public telephone line to reach a human (Help Center/AI chat only)"
+   },
+   {
+    "as_of": null,
+    "rating": "4.4/5 (TrustScore 4.5)",
+    "platform": "Trustpilot",
+    "source_url": "https://www.trustpilot.com/review/www.fashionnova.com",
+    "review_count": 217278,
+    "notable_issues": "Reviewers praise quality and styles; recurring negatives are refunds issued as gift cards rather than to the original payment method and delivery timing"
+   },
+   {
+    "as_of": null,
+    "rating": "3.0/5",
+    "platform": "Sitejabber (SmartCustomer)",
+    "source_url": "https://www.sitejabber.com/reviews/fashionnova.com",
+    "review_count": 14371,
+    "notable_issues": "Recurring themes: refunds only as store credit, never to the original payment method; missing or defective items with claims denied under the 14-day window; slow or unresponsive customer service; reviewers describe chargebacks to their banks"
+   }
+  ],
+  "bottom_line": {
+   "summary": "Fashion Nova is a large US fast-fashion retailer selling low-priced women's and men's apparel, swimwear and accessories online (Shopify storefront), operated by Fashion Nova, LLC / Fashion Nova, Inc. of Vernon, California, with the fashionnova.com domain registered since 2006. The website meets the basic card-acceptance requirements — refund, shipping, terms, privacy policies, contact email, disclosed entity, HTTPS and visible USD prices. The main risk is not a restricted product category but a history of federal enforcement (FTC settlements of $9.3 million in 2020 and $4.2 million in 2022 over late shipments/gift-card refunds and suppressed negative reviews) plus a heavy BBB complaint volume (11,651 complaints in 3 years) driven by store-credit-only refunds and delivery issues, and an ongoing 2025 class action alleging fake discounts.",
+   "risk_level": "medium",
+   "top_reasons": [
+    "Two FTC enforcement settlements: $9.3 million (April 2020) for failing to notify consumers of shipment delays and using gift cards instead of refunds, and $4.2 million (January 2022) for suppressing hundreds of thousands of negative reviews.",
+    "Heavy complaint volume: BBB shows 11,651 complaints in the last 3 years (4,569 in the last 12 months) plus a Government Action alert, with recurring themes of delivery failures, refunds paid only as store-credit gift cards and hard-to-reach customer service.",
+    "Standard retail category with all card-acceptance website requirements present and a 19-year-old registered domain, so the underlying business is low-risk; the elevated issues are conduct/complaint history rather than product category.",
+    "A pending class action (Hernandez, et al. v. Fashion Nova LLC, No. 3:25-cv-05287-DWC, W.D. Wash., filed April 2, 2025) alleges fake sales and discounts on the website."
+   ],
+   "recommended_action": "approve_with_monitoring"
+  },
+  "business_model": {
+   "ships_to": "United States (USPS/UPS, PO Boxes via USPS, expedited not to PO Boxes) and international destinations; consignee pays import taxes and duties",
+   "source_url": "https://www.fashionnova.com/collections/sale",
+   "description": "Fast-fashion online retailer: women's and men's clothing — graphic tees, tops, bodysuits, jeans, swimwear, cover-ups and sunsuit sets — sold at low price points with constant sitewide sales and discounting.",
+   "price_range": "USD $3.98–$94.99 as seen on catalog pages (sale prices from $3.98 with comparable values up to $94.99; swimwear list prices $9.99–$56.99)",
+   "sales_model": "one_time",
+   "suggested_mcc": "5651 Family Clothing Stores",
+   "product_categories": [
+    "Graphic t-shirts and tees",
+    "Tops and halter tops",
+    "Bodysuits",
+    "Jeans and denim",
+    "Swimwear, bikinis and sunsuit/cover-up sets",
+    "Sale/clearance apparel"
+   ]
+  },
+  "website_checks": [
+   {
+    "check": "refund_policy",
+    "detail": "Dedicated return policy page: 30 days from delivery to return; refunds only as store credit via Fashion Nova gift card; return labels $5.99 US / $9.99 Canada; bodysuits, swimwear, cosmetics and items ending in .48/.98 are final sale; damaged/defective items must be reported within 14 days",
+    "result": "present",
+    "source_url": "https://www.fashionnova.com/pages/return-policy"
+   },
+   {
+    "check": "shipping_policy",
+    "detail": "Shipping policy page with processing times (up to 4 business days standard), delivery windows (1-12 business days US), USPS/UPS carriers, PO Box handling and non-refundable shipping fees",
+    "result": "present",
+    "source_url": "https://www.fashionnova.com/pages/shipping-policy"
+   },
+   {
+    "check": "terms_of_service",
+    "detail": "Full Terms of Service naming Fashion Nova, LLC as operator, with arbitration provision (ADR Services/NAM), opt-out via legal@fashionnova.com within 30 days",
+    "result": "present",
+    "source_url": "https://www.fashionnova.com/pages/terms-of-service"
+   },
+   {
+    "check": "privacy_policy",
+    "detail": "Detailed privacy policy with US state-specific notices (CPRA, other states, Nevada), EU/UK notice and cookie policy",
+    "result": "present",
+    "source_url": "https://www.fashionnova.com/pages/privacy-policy"
+   },
+   {
+    "check": "contact_email",
+    "detail": "privacy@fashionnova.com (privacy matters) and legal@fashionnova.com (disputes/arbitration opt-out, Terms of Service); customer service is routed through the 24/7 Help Center rather than a published support inbox",
+    "result": "present",
+    "source_url": "https://www.fashionnova.com/pages/privacy-policy"
+   },
+   {
+    "check": "contact_phone",
+    "detail": "The site's Contact section lists only the Help Center (fashionnova.com/pages/help-center, available 24/7); no public telephone number is published — a November 2026 BBB complaint confirms customers have no phone line to reach a representative (BBB's own profile lists (800) 866-0286)",
+    "result": "missing",
+    "source_url": "https://www.fashionnova.com/pages/faq"
+   },
+   {
+    "check": "legal_entity_disclosed",
+    "detail": "Terms of Service: 'Fashion Nova, LLC ... is the operator of the website located at www.fashionnova.com'; Privacy Policy names 'Fashion Nova, Inc.' — a minor entity-name inconsistency between the two policies",
+    "result": "present",
+    "source_url": "https://www.fashionnova.com/pages/terms-of-service"
+   },
+   {
+    "check": "business_address",
+    "detail": "Privacy Policy Contact Us section: Fashion Nova, Attn: Legal – Privacy, 2801 East 46th Street, Vernon, CA 90058",
+    "result": "present",
+    "source_url": "https://www.fashionnova.com/pages/privacy-policy"
+   },
+   {
+    "check": "prices_displayed",
+    "detail": "Product listings show USD prices with sale prices and comparable values on every catalog item (e.g. Bria Top $7.98, comp. value $19.99; Ed Hardy flare jeans $27.98, comp. value $94.99); price filter bands $0-10, $10-25, $25-50",
+    "result": "present",
+    "source_url": "https://www.fashionnova.com/collections/sale"
+   },
+   {
+    "check": "https",
+    "detail": "The storefront and all catalog pages load over HTTPS (https://www.fashionnova.com/)",
+    "result": "present",
+    "source_url": "https://www.fashionnova.com/"
+   },
+   {
+    "check": "subscription_terms_disclosed",
+    "detail": "No subscription, auto-renewal or free-trial products found on the storefront; sales are one-time purchases of apparel",
+    "result": "not_applicable",
+    "source_url": "https://www.fashionnova.com/pages/terms-of-service"
+   }
+  ],
+  "checked_no_finding": [
+   {
+    "result": "No registry page retrievable — registry and OpenCorporates pages timed out and no state entity or file number for Fashion Nova was found on any accessible page",
+    "looked_for": "State registry record / registry number for Fashion Nova, LLC or Fashion Nova, Inc. — the only registry-type record found on the merchant is BBB-recorded city business licenses 0002595575-0001-8/-0004-2/-0005-1 issued by 4-City Business License",
+    "where_checked": "California Secretary of State business search (bizfileonline.sos.ca.gov) via web search, and OpenCorporates California company search"
+   },
+   {
+    "result": "No Fashion Nova-specific state AG action confirmed; the $1 million 'DC consumer win' snippets appearing in search results concern TechStyle Fashion Group, a different retailer",
+    "looked_for": "State attorney general enforcement action specifically against Fashion Nova (the FTC case index for the company lists only the 2020 shipping/gift-card case and the 2022 negative-reviews case)",
+    "where_checked": "FTC legal-library case index and attorney-general settlement reports found by web search"
+   },
+   {
+    "result": "Thread pages timed out and Reddit keyword discovery returned only unrelated subreddits, so no Fashion Nova complaint content could be retrieved from Reddit; the complaint themes above rest on BBB, Trustpilot and Sitejabber",
+    "looked_for": "Reddit complaint threads (r/Fashionnova) on refunds, shipping and chargebacks",
+    "where_checked": "reddit.com via web search and Reddit API discovery"
+   },
+   {
+    "result": "None found; catalog pages show only apparel, swimwear, cover-up sets and accessories/beauty items, and no subscription or free-trial offers",
+    "looked_for": "Restricted or high-risk card-network category products on the storefront (CBD, vape, supplements, firearms, adult content, negative-option subscriptions)",
+    "where_checked": "fashionnova.com collection and product pages fetched for this check (sale and sunsuits collections, product pages, homepage, terms)"
+   },
+   {
+    "result": "No restricted-category goods or subscription/auto-renewal terms found; the catalog is women's, men's and kids apparel, swimwear, shoes, accessories and Nova Beauty cosmetics (a non-restricted category)",
+    "looked_for": "Goods or terms falling in card-network restricted or high-risk categories: CBD, vape or tobacco, weapons, supplements or nutraceuticals, weight-loss claims, adult content, gambling, negative option or auto-renewing subscriptions",
+    "where_checked": "fashionnova.com homepage, sale and swimwear collection pages, FAQ (category list) and Terms of Service"
+   }
+  ],
+  "namesakes_excluded": 4,
+  "regulatory_actions": [
+   {
+    "date": null,
+    "action": "In April 2020 the FTC announced Fashion Nova agreed to pay $9.3 million to settle allegations it failed to properly notify consumers and give them the chance to cancel orders when it failed to ship merchandise in a timely manner, and illegally used gift cards to compensate consumers for unshipped merchandise instead of providing refunds (FTC case index: Fashion Nova, Inc., Matter 182-3031)",
+    "status": "settled",
+    "authority": "Federal Trade Commission",
+    "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/182-3031-fashion-nova-inc"
+   },
+   {
+    "date": "2022-01-25",
+    "action": "FTC administrative complaint and $4.2 million settlement: Fashion Nova, LLC barred from suppressing customer reviews after allegedly using a third-party review interface from late 2015 to November 2019 to hold back hundreds of thousands of sub-4-star reviews from its website; order requires posting all customer reviews of products currently sold",
+    "status": "settled",
+    "authority": "Federal Trade Commission",
+    "source_url": "https://www.ftc.gov/news-events/news/press-releases/2022/01/fashion-nova-will-pay-42-million-part-settlement-ftc-allegations-it-blocked-negative-reviews"
+   },
+   {
+    "date": null,
+    "action": "In January 2025 the FTC began sending 148,351 payments totaling nearly $2.4 million to Fashion Nova customers who bought products before November 21, 2019 and filed valid claims (claims deadline August 15, 2023) from the deceptive-review-practices settlement funds",
+    "status": "closed",
+    "authority": "Federal Trade Commission",
+    "source_url": "https://www.ftc.gov/enforcement/refunds/fashion-nova-settlement"
+   },
+   {
+    "date": "2025-04-02",
+    "action": "Five consumers filed a putative nationwide class action, Hernandez, et al. v. Fashion Nova LLC, Case No. 3:25-cv-05287-DWC (W.D. Wash. at Seattle), alleging Fashion Nova uses fake sales, countdown timers, strikethrough prices and inflated discount percentages to deceive shoppers; the complaint cites the FTC's prior findings",
+    "status": "alleged",
+    "authority": "U.S. District Court for the Western District of Washington (private class action)",
+    "source_url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/shoppers-sue-fashion-nova-over-false-discounts-inflated-prices/"
+   }
+  ],
+  "restricted_categories": []
+ },
+ "sources": [
+  {
+   "url": "https://www.bbb.org/us/ca/beverly-hills/profile/online-retailer/fashion-nova-1216-268518",
+   "title": "Fashion Nova | BBB Business Profile"
+  },
+  {
+   "url": "https://www.bbb.org/us/ca/beverly-hills/profile/online-retailer/fashion-nova-1216-268518/complaints",
+   "title": "Fashion Nova | BBB Complaints | Better Business Bureau"
+  },
+  {
+   "url": "https://www.trustpilot.com/review/www.fashionnova.com",
+   "title": "Fashion Nova Reviews - Trustpilot"
+  },
+  {
+   "url": "https://www.sitejabber.com/reviews/fashionnova.com",
+   "title": "Fashion Nova Reviews - SmartCustomer"
+  },
+  {
+   "url": "https://www.fashionnova.com/pages/return-policy",
+   "title": "Our return policy and process - Fashion Nova"
+  },
+  {
+   "url": "https://www.fashionnova.com/pages/shipping-policy",
+   "title": "https://www.fashionnova.com/pages/shipping-policy"
+  },
+  {
+   "url": "https://www.fashionnova.com/pages/terms-of-service",
+   "title": "Fashion Nova Terms of Service"
+  },
+  {
+   "url": "https://www.fashionnova.com/pages/privacy-policy",
+   "title": "Privacy Policy - Fashion Nova"
+  },
+  {
+   "url": "https://www.fashionnova.com/pages/faq",
+   "title": "FAQ - Shipping, Returns, Sizing & More - Fashion Nova"
+  },
+  {
+   "url": "https://www.fashionnova.com/collections/sale",
+   "title": "Shop Cheap Women's Clothes | Cheap Fashion Sale"
+  },
+  {
+   "url": "https://www.fashionnova.com/",
+   "title": "Fashion Nova | Trendy Clothes for Women, Men & Plus Sizes"
+  },
+  {
+   "url": "https://opencorporates.com/",
+   "title": "OpenCorporates"
+  },
+  {
+   "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings?search=Holistic%20AI&page=27",
+   "title": "Legal Library: Cases and Proceedings - Federal Trade Commission"
+  },
+  {
+   "url": "nimble-social://reddit/discover/posts",
+   "title": "reddit/v1/discover/posts"
+  },
+  {
+   "url": "https://www.ftc.gov/news-events/press-releases/2022/01/fashion-nova-will-pay-42-million-part-settlement-ftc-allegations",
+   "title": "https://www.ftc.gov/news-events/press-releases/2022/01/fashion-nova-will-pay-42-million-part-settlement-ftc-allegations"
+  },
+  {
+   "url": "https://www.ftc.gov/enforcement/refunds/fashion-nova-settlement",
+   "title": "Fashion Nova Settlement | Federal Trade Commission"
+  },
+  {
+   "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/shoppers-sue-fashion-nova-over-false-discounts-inflated-prices/",
+   "title": "Fashion Nova shoppers file class action lawsuit over false discounts ..."
+  },
+  {
+   "url": "https://www.whois.com/whois/fashionnova.com",
+   "title": "fashionnova.com - Whois.com"
+  },
+  {
+   "url": "https://www.fashionnova.com/collections/sunsuits?page=2",
+   "title": "Page 2 for Women's Pool & Beach Swimwear | Fashion Nova"
+  },
+  {
+   "url": "https://www.novacredit.com/",
+   "title": "Nova Credit"
+  }
+ ],
+ "id": "merchant_fashionnova"
+}

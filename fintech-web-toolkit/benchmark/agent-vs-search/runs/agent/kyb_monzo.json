@@ -1,0 +1,300 @@
+{
+ "agent": "fin-kyb-verification",
+ "input": "Verify Monzo Bank Limited (monzo.com), a UK bank, for KYB onboarding: registry number, status, incorporation date, registered address and its FCA registration.",
+ "effort": "high",
+ "started": "2026-12-02T00:22:09",
+ "status": "completed",
+ "seconds": 1028,
+ "cost_usd": 0.5,
+ "output": {
+  "checks": [
+   {
+    "field": "registry_number",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231",
+    "found_value": "09446231",
+    "input_value": null
+   },
+   {
+    "field": "status",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231",
+    "found_value": "Active",
+    "input_value": null
+   },
+   {
+    "field": "incorporation_date",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231",
+    "found_value": "Incorporated on 18 February 2015 (2015-02-18)",
+    "input_value": null
+   },
+   {
+    "field": "registered_address",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231",
+    "found_value": "Broadwalk House, 5 Appold Street, London, England, EC2A 2AG",
+    "input_value": null
+   },
+   {
+    "field": "operating_address",
+    "result": "verified",
+    "source_url": "https://register.fca.org.uk/s/firm?id=001b000002syvKiAAI",
+    "found_value": "Monzo Bank Limited, Broadwalk House, 5 Appold Street, London, EC2A 2AG, UNITED KINGDOM (principal place of business on the FCA register)",
+    "input_value": null
+   },
+   {
+    "field": "license",
+    "result": "verified",
+    "source_url": "https://register.fca.org.uk/s/firm?id=001b000002syvKiAAI",
+    "found_value": "FCA Financial Services Register: MONZO BANK LIMITED, Firm reference number 730427, Status: Authorised (since 10/08/2016), Type: Regulated; registered company number 09446231",
+    "input_value": null
+   },
+   {
+    "field": "lei",
+    "result": "verified",
+    "source_url": "https://www.bankofengland.co.uk/prudential-regulation/authorisations/which-firms-does-the-pra-regulate",
+    "found_value": "MONZO BANK LIMITED | FRN 730427 | LEI 213800PLUYXGZ8LU7T61 (Bank of England list of PRA-regulated Banks, November 2026)",
+    "input_value": null
+   },
+   {
+    "field": "beneficial_owner",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/persons-with-significant-control",
+    "found_value": "Sole active PSC: Monzo Bank Holding Group Limited (company 14785367, Active, private limited company) - ownership of shares 75% or more, ownership of voting rights 75% or more, right to appoint or remove directors; notified 12 September 2023",
+    "input_value": null
+   },
+   {
+    "field": "officer",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+    "found_value": "9 active officers: 8 directors (Burbidge, Dias, Keeley, Layfield, McBain, Newbery, Wicker-Miurin, Woosey) and company secretary Paul McCullagh; 31 officers historically, 22 resignations",
+    "input_value": null
+   },
+   {
+    "field": "domain_ownership",
+    "result": "verified",
+    "source_url": "https://register.fca.org.uk/s/firm?id=001b000002syvKiAAI",
+    "found_value": "The FCA record for MONZO BANK LIMITED (FRN 730427) lists website https://monzo.com/; monzo.com's own terms name Monzo Bank Limited as the contracting entity for the current account",
+    "input_value": "monzo.com"
+   },
+   {
+    "field": "legal_name",
+    "result": "verified",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231",
+    "found_value": "MONZO BANK LIMITED",
+    "input_value": null
+   }
+  ],
+  "entity": {
+   "lei": "213800PLUYXGZ8LU7T61",
+   "status": "Active",
+   "legal_form": "Private limited Company",
+   "legal_name": "MONZO BANK LIMITED",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231",
+   "jurisdiction": "England and Wales, United Kingdom",
+   "registry_name": "UK Companies House",
+   "previous_names": [
+    "FOCUS FS LIMITED (18 Feb 2015 - 21 Oct 2016)"
+   ],
+   "registry_number": "09446231",
+   "incorporation_date": "2015-02-18",
+   "registered_address": "Broadwalk House, 5 Appold Street, London, England, EC2A 2AG"
+  },
+  "licenses": [
+   {
+    "status": "Authorised, since 10/08/2016; Type: Regulated; register also carries a disciplinary/regulatory action notice",
+    "reference": "730427",
+    "regulator": "Financial Conduct Authority (FCA)",
+    "source_url": "https://register.fca.org.uk/s/firm?id=001b000002syvKiAAI",
+    "license_type": "FCA Financial Services Register authorisation (banking and other regulated activities)"
+   },
+   {
+    "status": "Listed as a PRA-regulated bank, list dated November 2026 (page last updated 24 November 2026)",
+    "reference": "FRN 730427 / LEI 213800PLUYXGZ8LU7T61",
+    "regulator": "Prudential Regulation Authority (Bank of England)",
+    "source_url": "https://www.bankofengland.co.uk/prudential-regulation/authorisations/which-firms-does-the-pra-regulate",
+    "license_type": "Banking authorisation (PRA-regulated bank)"
+   }
+  ],
+  "officers": [
+   {
+    "name": "MCCULLAGH, Paul",
+    "role": "Secretary",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+    "nationality": null,
+    "appointed_date": "2023-09-12"
+   },
+   {
+    "name": "BURBIDGE, Eileen",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+    "nationality": "British",
+    "appointed_date": "2015-04-21"
+   },
+   {
+    "name": "DIAS, Valerie Michelle",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+    "nationality": "British",
+    "appointed_date": "2021-06-01"
+   },
+   {
+    "name": "KEELEY, Rupert Graham",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+    "nationality": "British",
+    "appointed_date": "2026-06-01"
+   },
+   {
+    "name": "LAYFIELD, Diana Louise Patricia",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+    "nationality": "British",
+    "appointed_date": "2026-02-01"
+   },
+   {
+    "name": "MCBAIN, Fiona Catherine",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+    "nationality": "British",
+    "appointed_date": "2020-01-01"
+   },
+   {
+    "name": "NEWBERY, Mark",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+    "nationality": "British",
+    "appointed_date": "2024-11-25"
+   },
+   {
+    "name": "WICKER-MIURIN, Jane Fields",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+    "nationality": "British, American",
+    "appointed_date": "2024-04-01"
+   },
+   {
+    "name": "WOOSEY, Andrew David",
+    "role": "Director",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+    "nationality": "British",
+    "appointed_date": "2026-10-01"
+   }
+  ],
+  "bottom_line": {
+   "missing": [
+    "Ultimate individual beneficial ownership: the UK PSC register names only the corporate parent Monzo Bank Holding Group Limited (75%+ shares and voting rights); no individual person with significant control is registered, so ultimate human ownership cannot be read from a public register"
+   ],
+   "summary": "Monzo Bank Limited (monzo.com) is confirmed on UK Companies House as MONZO BANK LIMITED, company number 09446231, status Active, incorporated 18 February 2015, registered office Broadwalk House, 5 Appold Street, London EC2A 2AG (formerly Focus FS Limited until October 2016). The FCA Financial Services Register shows FRN 730427, status Authorised since 10/08/2016, principal place of business and website monzo.com matching the register, and the Bank of England's November 2026 list of PRA-regulated banks carries the same FRN and LEI 213800PLUYXGZ8LU7T61. Every checked registry and licence claim matched the registers; the only ownership information the public PSC register gives is the corporate parent Monzo Bank Holding Group Limited (75% or more).",
+   "verdict": "verified",
+   "red_flags": [
+    "The FCA register record carries a disciplinary/regulatory action notice: 'This firm has been subject to disciplinary or regulatory action. That action may be historic or it may currently affect the regulated activities they are permitted to do.'",
+    "FCA fined Monzo Bank Limited GBP 21,091,300 in July 2025 for inadequate financial crime controls and breach of a restriction on onboarding high-risk customers",
+    "Heavy 2026 board turnover: five directors' appointments terminated on 20 July 2026 (Hoffman, Runham, Arroyo, Lake, Peacock) plus Palaniappan in September 2026 and Kirk in May 2026; the bank and holding-company boards were split on 20 July 2026",
+    "Two charges outstanding in favour of The Governor and Company of the Bank of England (created 1 March 2019 and 11 March 2022) - standard central-bank collateral for a bank, but notable for KYB"
+   ]
+  },
+  "related_entities": [
+   {
+    "name": "Monzo Bank Holding Group Limited",
+    "relation": "parent",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/persons-with-significant-control",
+    "registry_number": "14785367"
+   },
+   {
+    "name": "Monzo Bank Holding Group Limited",
+    "relation": "parent",
+    "source_url": "https://legalentityidentifier.co.uk/leicert-213800WIZ7R66OO87N21",
+    "registry_number": "LEI 213800WIZ7R66OO87N21"
+   },
+   {
+    "name": "Monzo Bank Europe Designated Activity Company (Ireland)",
+    "relation": "sister",
+    "source_url": "https://lei.report/qcc-qgb9ywhc3j",
+    "registry_number": null
+   },
+   {
+    "name": "Passion Capital Fs (Gp) Llp (former 25-50% owner, ceased 11 February 2021)",
+    "relation": "former_entity",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/persons-with-significant-control",
+    "registry_number": "OC399026"
+   }
+  ],
+  "beneficial_owners": [
+   {
+    "kind": "corporate",
+    "name": "Monzo Bank Holding Group Limited",
+    "control": "Ownership of shares - 75% or more; Ownership of voting rights - 75% or more; Right to appoint or remove directors",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/persons-with-significant-control",
+    "notified_date": "2023-09-12"
+   }
+  ],
+  "checked_no_finding": [
+   {
+    "result": "The rendered GLEIF search page returned no Monzo Bank Limited record and the GLEIF API timed out on every attempt; the LEI was instead read on the Bank of England PRA list (official) and a GLEIF mirror (lei.report)",
+    "looked_for": "Monzo Bank Limited's LEI on GLEIF's own search and API",
+    "where_checked": "search.gleif.org simple search for 'Monzo Bank' (rendered) and api.gleif.org lei-records endpoint (repeated attempts)"
+   },
+   {
+    "result": "No individual PSC is registered; the sole active PSC is the corporate parent Monzo Bank Holding Group Limited, and the earlier 'no registrable person' statement was withdrawn on 12 February 2021",
+    "looked_for": "Individual (human) persons with significant control",
+    "where_checked": "UK Companies House PSC register, company 09446231"
+   },
+   {
+    "result": "None found: status Active, confirmation statement made up 11 November 2026 (filed 23 Nov 2026), full accounts made up to 31 March 2026 (filed 27 Aug 2026); no insolvency or adverse filing status",
+    "looked_for": "Adverse status: dissolution, liquidation, insolvency, overdue accounts or confirmation statement",
+    "where_checked": "UK Companies House company overview and filing history for 09446231"
+   },
+   {
+    "result": "No namesake confusion: every record matched legal name MONZO BANK LIMITED plus company number 09446231, registered address Broadwalk House or the monzo.com domain; the similarly named Monzo Bank Holding Group Limited (14785367) is the confirmed parent, and Monzo Bank Europe DAC is a sister, both recorded as related entities rather than excluded",
+    "looked_for": "Any namesake or similarly named UK company that could be confused with the subject",
+    "where_checked": "UK Companies House records and entity-index/company-data pages surfaced during collection (Company Check, CompanyData, OpenCorporates-derived pages)"
+   }
+  ],
+  "namesakes_excluded": 0
+ },
+ "sources": [
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09446231",
+   "title": "https://find-and-update.company-information.service.gov.uk/company/09446231"
+  },
+  {
+   "url": "https://register.fca.org.uk/s/firm?id=001b000002syvKiAAI",
+   "title": "MONZO BANK LIMITED - FCA Register"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/prudential-regulation/authorisations/which-firms-does-the-pra-regulate",
+   "title": "Which firms does the PRA regulate? - Bank of England"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09446231/persons-with-significant-control",
+   "title": "https://find-and-update.company-information.service.gov.uk/company/09446231/persons-with-significant-control"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers",
+   "title": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers"
+  },
+  {
+   "url": "https://www.legalentityidentifier.co.uk/leicert/213800WIZ7R66OO87N21/",
+   "title": "MONZO BANK HOLDING GROUP LIMITED - LEI Register"
+  },
+  {
+   "url": "https://elucidate.co/directory/monzo-bank-limited-monzgb2l",
+   "title": "Monzo Bank Limited SWIFT/BIC code MONZGB2LXXX - Elucidate"
+  },
+  {
+   "url": "https://search.gleif.org/#/search/simpleSearch?query=Monzo%20Bank",
+   "title": "https://search.gleif.org/#/search/simpleSearch?query=Monzo%20Bank"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09446231/filing-history",
+   "title": "MONZO BANK LIMITED filing history - Companies House - GOV.UK"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09446231/charges",
+   "title": "lead"
+  }
+ ],
+ "id": "kyb_monzo"
+}

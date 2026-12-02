@@ -1,0 +1,668 @@
+{
+ "agent": "fin-adverse-media",
+ "input": "Screen Coinbase Global, Inc. (coinbase.com, ticker COIN, US) for news and adverse media since 2025-01-01.",
+ "effort": "high",
+ "started": "2026-12-02T00:22:09",
+ "status": "completed",
+ "seconds": 865,
+ "cost_usd": 0.5,
+ "output": {
+  "entity": {
+   "name": "Coinbase Global, Inc.",
+   "domain": "coinbase.com",
+   "country": "United States",
+   "identifiers": "Nasdaq: COIN; CIK 0001679788; IRS EIN 46-4707224; SEC Commission File No. 001-40289"
+  },
+  "events": [
+   {
+    "key": "coinbase_financial_performance_2026",
+    "date": "2026-11-25",
+    "amount": "US$702 million net loss (TTM to 2026-09-30)",
+    "status": "open",
+    "category": "insolvency_or_financial_distress",
+    "headline": "Trailing-twelve-month net loss of $702M and revenue down 27% Y/Y through Sep 2026; market capitalisation fell from ~$63.9B (Dec 26, 2025) to ~$27.0B (Nov 20, 2026), with net losses in each of the Dec 2025, Mar 2026 and Jun 2026 quarters",
+    "severity": "low",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://kadoa.com/companies/coin",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "coinbase_insider_selling_2026",
+    "date": "2026-11-25",
+    "amount": "US$152 million in 39 insider sales (12 months to 2026-11-25)",
+    "status": "open",
+    "category": "other",
+    "headline": "Directors and officers sold $152 million of stock in 39 sales with no open-market purchases in the 12 months to Nov 25, 2026; insiders collectively net sellers of ~$184 million, including CEO Brian Armstrong and CFO Alesia J. Haas",
+    "severity": "low",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://kadoa.com/companies/coin",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "louisiana_ag_prediction_markets_2026",
+    "date": "2026-11-12",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Louisiana Attorney General sued Coinbase, Kalshi, Polymarket, Robinhood and Gemini in state court, alleging their event contracts break the state's gambling and sports-wagering laws",
+    "severity": "medium",
+    "authority": "Louisiana Attorney General",
+    "sentiment": "adverse",
+    "source_url": "https://settlementinsight.com/coinbase-lawsuit",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "wisconsin_michigan_prediction_markets_2026",
+    "date": "2026-09-21",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Wisconsin suit against Coinbase and other prediction-market platforms filed April 2026; Bloomberg Law reported on Sep 21, 2026 that Coinbase would stop offering sports wagering in Michigan amid that suit",
+    "severity": "medium",
+    "authority": "Wisconsin and Michigan state authorities",
+    "sentiment": "adverse",
+    "source_url": "https://settlementinsight.com/coinbase-lawsuit",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "dnj_securities_class_action_2026",
+    "date": "2026-08-18",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "In re Coinbase Global, Inc. Securities Litigation (D.N.J. 2:22-cv-04915): court denied Coinbase's motion to dismiss on Aug 18, 2026, sending the direct-listing securities class action (alleged omissions on customer-asset bankruptcy risk and securities listings) back to fact discovery",
+    "severity": "medium",
+    "authority": "US District Court, District of New Jersey (Judge Brian R. Martinotti)",
+    "sentiment": "adverse",
+    "source_url": "https://ktmc.com/featured-case/coinbase-global-inc/",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "underwood_summary_judgment_2026",
+    "date": "2026-07-30",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Underwood et al. v. Coinbase Global, Inc. (S.D.N.Y., filed Oct 2021; claims revived by the Second Circuit Apr 5, 2024): on Jul 30, 2026 the court granted Coinbase summary judgment on the majority of transactions, with a surviving subset in discovery; a Feb 7, 2025 ruling had held a centralized exchange plausibly a statutory seller under Securities Act s12(a)(1)",
+    "severity": "medium",
+    "authority": "US District Court, Southern District of New York",
+    "sentiment": "adverse",
+    "source_url": "https://settlementinsight.com/coinbase-lawsuit",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "taskus_mdl_ruling_2026",
+    "date": "2026-07-29",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "In re Coinbase Customer Data Security Breach Litigation (MDL No. 3153, S.D.N.Y., Judge Edgardo Ramos): TaskUs must defend negligence and unfair/deceptive-practices claims tied to the 2025 data breach; no class certified and no settlement as of Sep 30, 2026",
+    "severity": "medium",
+    "authority": "US District Court, Southern District of New York (MDL No. 3153)",
+    "sentiment": "adverse",
+    "source_url": "https://settlementinsight.com/coinbase-lawsuit",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "coinbase_july_2026_outage",
+    "date": "2026-07-14",
+    "amount": null,
+    "status": "resolved",
+    "category": "data_breach_or_outage",
+    "headline": "Roughly 50-minute service disruption on Jul 14, 2026 after a routine configuration update affected a shared production cluster, interrupting transfers, card payments and some onchain services; company said customer funds were not at risk and announced new deployment safeguards",
+    "severity": "low",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://crypto.news/coinbase-names-new-cto-after-14-workforce-cut/",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "coinbase_layoffs_2026",
+    "date": "2026-05-05",
+    "amount": "~14% of staff (~700 roles)",
+    "status": "resolved",
+    "category": "layoffs",
+    "headline": "CEO Brian Armstrong told staff Coinbase would cut about 14% of staff, largely because of AI-driven restructuring with 'no pure managers'; approximately 700 roles affected",
+    "severity": "medium",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://www.businessinsider.com/recent-company-layoffs-laying-off-workers-2026",
+    "entity_match": "brand",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "central_bank_ireland_aml_fine_2025",
+    "date": "2025-11-06",
+    "amount": "EUR 21,464,734 (30% settlement discount from EUR 30,663,906)",
+    "status": "resolved",
+    "category": "regulatory_enforcement",
+    "headline": "Central Bank of Ireland fined Coinbase Europe Limited EUR 21.46M for AML/CFT transaction-monitoring breaches between Apr 23, 2021 and Mar 19, 2025 - 30,442,437 transactions (~EUR 176 billion, ~31% of the period's transactions) not fully and properly monitored, 2,708 suspicious-transaction reports filed late; confirmed by the Irish High Court on Jan 12, 2026",
+    "severity": "high",
+    "authority": "Central Bank of Ireland",
+    "sentiment": "adverse",
+    "source_url": "https://www.centralbank.ie/news/article/press-release-enforcement-action-against-coinbase-europe-limited",
+    "entity_match": "related",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "coinbase_aws_outage_2025",
+    "date": "2025-10-20",
+    "amount": null,
+    "status": "resolved",
+    "category": "data_breach_or_outage",
+    "headline": "AWS us-east-1 regional outage degraded Coinbase services for a cumulative 3 hours 17 minutes on Oct 20, 2025 - logins, trading, transfers, withdrawals, staking and onboarding affected; all services restored by 6:45pm ET",
+    "severity": "medium",
+    "authority": "Amazon Web Services (third-party root cause)",
+    "sentiment": "adverse",
+    "source_url": "https://www.coinbase.com/blog/retrospective-aws-outage-impact-and-coinbase-next-steps",
+    "entity_match": "exact",
+    "evidence_grade": "company_statement"
+   },
+   {
+    "key": "coinbase_breach_class_actions_2025",
+    "date": "2025-05-29",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Data-breach class actions filed - first complaint in N.D. Cal. on May 15, 2025 (Milberg complaint filed May 29, 2025 for plaintiff Allen Shakib), alleging negligence, breach of implied contract and unjust enrichment; cases centralised as MDL No. 3153 in S.D.N.Y.; a parallel mass-arbitration campaign is being organised",
+    "severity": "medium",
+    "authority": "US District Courts (N.D. Cal.; MDL No. 3153, S.D.N.Y.)",
+    "sentiment": "adverse",
+    "source_url": "https://milberg.com/news/coinbase-data-breach-class-action-lawsuit/",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "nessler_securities_class_action_2025",
+    "date": "2025-05-21",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Securities class action filed May 21, 2025 in the E.D. Pa. (plaintiff Brady Nessler; defendants include CEO Brian Armstrong and CFO Alesia Haas), alleging securities-law violations over concealment of the May 2025 data breach and the undisclosed 2024 FCA fine; class period Apr 14, 2021 - May 14, 2025",
+    "severity": "medium",
+    "authority": "US District Court, Eastern District of Pennsylvania",
+    "sentiment": "adverse",
+    "source_url": "https://yellow.com/news/coinbase-sued-over-data-breach-cover-up-and-uk-fca-fine",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "coinbase_data_breach_2025",
+    "date": "2025-05-11",
+    "amount": "$180 million-$400 million estimated remediation and voluntary reimbursements (SEC 8-K); $20 million ransom demanded and refused; $20 million reward fund; $306.7 million booked in Q2 2025",
+    "status": "open",
+    "category": "data_breach_or_outage",
+    "headline": "Insider-bribery data breach: a threat actor paid overseas support contractors to exfiltrate customer data on ~69,461 customers (names, contact details, masked SSN last 4 digits, masked bank identifiers, government-ID images, balances and transaction history); extortion email received May 11, 2025 and disclosed via Form 8-K on May 15, 2025; no passwords, private keys or customer funds compromised",
+    "severity": "high",
+    "authority": "US and international law enforcement (Coinbase cooperating)",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "oregon_ag_securities_suit_2025",
+    "date": "2025-04-18",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Oregon Attorney General sued Coinbase (Coinbase, Inc. v. Kotek, No. 25-cv-40324, filed April 2025 in state court, removed to federal court) alleging it operated an unregistered securities platform exposing Oregonians to risky investments; Coinbase moved to dismiss, a motion stayed Aug 12, 2025 pending the remand ruling",
+    "severity": "medium",
+    "authority": "Oregon Attorney General / US District Court, District of Oregon",
+    "sentiment": "adverse",
+    "source_url": "https://www.jdsupra.com/legalnews/digital-currency-blockchain-quarterly-4642055/",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "cfpb_consumer_complaints_2025",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "consumer_complaints",
+    "headline": "1,137 CFPB virtual-currency complaints named Coinbase in 2025 (20.5% of all such complaints; up 28.9% from 882 in 2024); Coinbase had been the most-named company every year 2021-2024, with ~7,775 cumulative complaints since 2011 as of Feb 2025",
+    "severity": "low",
+    "authority": "Consumer Financial Protection Bureau (complaint database)",
+    "sentiment": "adverse",
+    "source_url": "https://settlementinsight.com/research/crypto-app-cfpb-complaints-by-company-2025/",
+    "entity_match": "related",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "monahan_security_criticism_2026",
+    "date": null,
+    "amount": "over US$350 million in claimed preventable user losses in 2025",
+    "status": "alleged",
+    "category": "other",
+    "headline": "Security researcher Taylor Monahan publicly criticised Coinbase security failures after CEO Brian Armstrong's 2026 roadmap announcement, citing over $350 million in preventable customer losses in 2025",
+    "severity": "low",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://www.kucoin.com/news/flash/coinbase-2025-recap-sec-lawsuit-win-europe-expansion-1b-in-btc-loans",
+    "entity_match": "brand",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "fca_cb_payments_fine_2024",
+    "date": "2024-07-25",
+    "amount": "GBP 3.5 million (~US$4.5 million)",
+    "status": "historical",
+    "category": "regulatory_enforcement",
+    "headline": "UK FCA fined CB Payments Ltd (Coinbase's UK subsidiary) for AML failures, including onboarding 13,416 high-risk customers contrary to a 2020 agreement who transacted ~$226 million - a pre-window event cited in 2025 securities litigation",
+    "severity": "medium",
+    "authority": "Financial Conduct Authority (UK)",
+    "sentiment": "adverse",
+    "source_url": "https://yellow.com/news/coinbase-sued-over-data-breach-cover-up-and-uk-fca-fine",
+    "entity_match": "related",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "coinbase_commerce_suspicious_outflows_2024",
+    "date": null,
+    "amount": "US$15.9 million",
+    "status": "alleged",
+    "category": "fraud_or_financial_crime",
+    "headline": "A Coinbase Commerce contract was linked to suspicious outflows of $15.9 million highlighted by on-chain investigator ZachXBT (2024, pre-window)",
+    "severity": "low",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://www.kucoin.com/news/flash/coinbase-2025-recap-sec-lawsuit-win-europe-expansion-1b-in-btc-loans",
+    "entity_match": "brand",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "nydfs_consent_order_2023",
+    "date": "2023-01-04",
+    "amount": "US$100 million ($50 million penalty + $50 million compliance investment)",
+    "status": "historical",
+    "category": "regulatory_enforcement",
+    "headline": "NYDFS consent order over BSA/AML, transaction-monitoring and cybersecurity failures ('immature and inadequate' KYC/CDD, 100,000+ alert backlog, late SARs); independent monitor engaged since April 2022",
+    "severity": "high",
+    "authority": "New York State Department of Financial Services",
+    "sentiment": "adverse",
+    "source_url": "https://www.dfs.ny.gov/system/files/documents/2023/01/ea20230104_coinbase.pdf",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "doj_insider_trading_2022",
+    "date": "2022-07-21",
+    "amount": "~US$1.5 million in illicit gains",
+    "status": "historical",
+    "category": "fraud_or_financial_crime",
+    "headline": "DOJ (SDNY) charged a former Coinbase product manager (Ishan Wahi) and two others in the first-ever cryptocurrency insider-trading tipping scheme using confidential Coinbase listing information; Coinbase cooperated with the investigation",
+    "severity": "low",
+    "authority": "US Department of Justice, SDNY",
+    "sentiment": "adverse",
+    "source_url": "https://www.justice.gov/usao-sdny/pr/three-charged-first-ever-cryptocurrency-insider-trading-scheme",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "coinbase_executive_changes_2026",
+    "date": null,
+    "amount": null,
+    "status": "resolved",
+    "category": "leadership_change",
+    "headline": "2026 executive and board turnover: Chief Legal Officer Paul Grewal resigned (notified Jul 8, effective Jul 31, 2026); CPO Lawrence Brock departed (Aug 17, 2026); CAO Jennifer Jones retired (Sep 29, 2026); director Paul Clement did not stand for re-election (Apr 7, 2026); Rob Witoff appointed CTO (Jul 2026); Anthony Armstrong appointed director (Sep 1, 2026); Saqib Baig appointed CAO (Nov 30, 2026)",
+    "severity": null,
+    "authority": null,
+    "sentiment": "neutral",
+    "source_url": "https://crypto.news/coinbase-names-new-cto-after-14-workforce-cut/",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "cftc_event_contracts_approval_2026",
+    "date": "2026-11-22",
+    "amount": null,
+    "status": "resolved",
+    "category": "licence_or_registration",
+    "headline": "Coinbase received CFTC approval to list event contracts and to operate its own clearinghouse, targeting a US launch by H1 2027",
+    "severity": null,
+    "authority": "Commodity Futures Trading Commission",
+    "sentiment": "positive",
+    "source_url": "https://simplywall.st/stocks/us/diversified-financials/nasdaq-coin/coinbase-global",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "nydfs_borrow_approval_2026",
+    "date": "2026-11-19",
+    "amount": null,
+    "status": "resolved",
+    "category": "licence_or_registration",
+    "headline": "Coinbase Borrow launched to New York residents after NYDFS approval, completing availability across all 50 states (USDC borrowing against BTC, ETH, SOL)",
+    "severity": null,
+    "authority": "New York State Department of Financial Services",
+    "sentiment": "positive",
+    "source_url": "https://simplywall.st/stocks/us/diversified-financials/nasdaq-coin/coinbase-global",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "occ_national_trust_charter_2026",
+    "date": "2026-11-09",
+    "amount": null,
+    "status": "resolved",
+    "category": "licence_or_registration",
+    "headline": "OCC granted final approval to charter Coinbase National Trust Company, bringing institutional-grade crypto custody, settlement and stablecoin reserve services under a federal regulatory framework",
+    "severity": null,
+    "authority": "Office of the Comptroller of the Currency",
+    "sentiment": "positive",
+    "source_url": "https://www.coinbase.com/blog/coinbase-launches-national-trust-company-with-federally-regulated-institutional-grade-custody-offering",
+    "entity_match": "exact",
+    "evidence_grade": "company_statement"
+   },
+   {
+    "key": "adgm_tokenization_hub_2026",
+    "date": "2026-08-11",
+    "amount": null,
+    "status": "resolved",
+    "category": "licence_or_registration",
+    "headline": "Abu Dhabi Global Market's FSRA granted Coinbase a Financial Services Permission to establish its international tokenization hub in ADGM",
+    "severity": null,
+    "authority": "Abu Dhabi Global Market Financial Services Regulatory Authority",
+    "sentiment": "positive",
+    "source_url": "https://www.gibsondunn.com/digital-assets-hub/",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "coinbase_sues_three_states_2025",
+    "date": "2025-12-19",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Coinbase (Coinbase Financial Markets) sued regulators in Connecticut, Illinois and Michigan, asking federal courts to confirm that CFTC-regulated prediction markets fall under exclusive federal jurisdiction, not state gambling laws",
+    "severity": null,
+    "authority": "US federal district courts (Coinbase as plaintiff)",
+    "sentiment": "neutral",
+    "source_url": "https://sg.finance.yahoo.com/news/coinbase-sues-3-u-states-164644935.html",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "echo_acquisition_2025",
+    "date": "2025-10-21",
+    "amount": "US$375 million (cash and equity)",
+    "status": "resolved",
+    "category": "funding_or_ma",
+    "headline": "Coinbase announced the acquisition of Echo, an early-stage onchain capital-markets/investing platform, for $375 million in cash and equity",
+    "severity": null,
+    "authority": null,
+    "sentiment": "positive",
+    "source_url": "https://news.crunchbase.com/ma-crypto-coinbase-shopping-spree-2012-2025/",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "deribit_acquisition_2025",
+    "date": "2025-08-14",
+    "amount": "US$2.9 billion ($700 million cash plus ~11 million Class A shares; ~$4.3 billion total consideration at closing per deal advisor)",
+    "status": "resolved",
+    "category": "funding_or_ma",
+    "headline": "Coinbase completed its acquisition of Deribit (announced May 8, 2025 via Share Purchase Agreement), the largest deal in crypto M&A, making it the global leader in crypto derivatives by open interest and options volume",
+    "severity": null,
+    "authority": null,
+    "sentiment": "positive",
+    "source_url": "https://www.theblock.co/news/deals/2025-08-14-coinbase-completes-2-9-billion-cash-and-stock-acquisition-of-deribit-366957",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "texas_reincorporation_2025",
+    "date": null,
+    "amount": null,
+    "status": "resolved",
+    "category": "other",
+    "headline": "Coinbase completed reincorporation from Delaware to Texas in December 2025 (information statement filed with the SEC Nov 24, 2025); the 2026 DEF 14A identifies Coinbase Global, Inc. as a Texas corporation",
+    "severity": null,
+    "authority": null,
+    "sentiment": "neutral",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000045/coin-20260424.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "mica_licence_2025",
+    "date": null,
+    "amount": null,
+    "status": "resolved",
+    "category": "licence_or_registration",
+    "headline": "Coinbase secured authorisation under the EU's MiCA framework (via Luxembourg), allowing regulated crypto services across the EU with a single licence",
+    "severity": null,
+    "authority": "EU (MiCA regime) / Luxembourg CSSF",
+    "sentiment": "positive",
+    "source_url": "https://www.kucoin.com/news/flash/coinbase-2025-recap-sec-lawsuit-win-europe-expansion-1b-in-btc-loans",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "sp500_inclusion_2025",
+    "date": null,
+    "amount": null,
+    "status": "resolved",
+    "category": "other",
+    "headline": "Coinbase became the first crypto-native company listed on the S&P 500 (2025)",
+    "severity": null,
+    "authority": "S&P Dow Jones Indices",
+    "sentiment": "positive",
+    "source_url": "https://www.kucoin.com/news/flash/coinbase-2025-recap-sec-lawsuit-win-europe-expansion-1b-in-btc-loans",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "state_staking_dismissals_2025",
+    "date": null,
+    "amount": null,
+    "status": "resolved",
+    "category": "regulatory_enforcement",
+    "headline": "Five of the ten June 2023 state staking actions were dismissed or withdrawn in March-April 2025 (including South Carolina, Kentucky and Vermont); on Oct 29, 2026 New Jersey's securities regulator told Coinbase it intends to rescind its summary penalty and cease-and-desist order",
+    "severity": null,
+    "authority": "State securities regulators (10 states, led by California)",
+    "sentiment": "positive",
+    "source_url": "https://settlementinsight.com/coinbase-lawsuit",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "sec_case_dismissal_2025",
+    "date": "2025-02-27",
+    "amount": null,
+    "status": "resolved",
+    "category": "regulatory_enforcement",
+    "headline": "SEC announced a joint stipulation dismissing (with prejudice) its June 2023 civil enforcement action against Coinbase, Inc. and Coinbase Global, Inc. (unregistered exchange/broker/clearing agency and staking claims); the Commission stated the dismissal reflected its reformed regulatory approach via the Crypto Task Force, not an assessment of the merits",
+    "severity": null,
+    "authority": "US Securities and Exchange Commission",
+    "sentiment": "positive",
+    "source_url": "https://www.sec.gov/newsroom/press-releases/2025-47",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   }
+  ],
+  "bottom_line": {
+   "window": "2025-01-01 to 2026-12-01",
+   "summary": "The most material adverse event is the May 2025 insider-bribery data breach: overseas support contractors exfiltrated data on ~69,461 customers, a $20 million ransom was refused, estimated costs of $180-400 million ($306.7 million booked in Q2 2025), and the consolidated data-breach class action (MDL No. 3153) remains open. High-severity regulatory matters stand resolved in the window: the SEC dismissed its June 2023 registration case on 2025-02-27, and the Central Bank of Ireland fined subsidiary Coinbase Europe Limited EUR 21.46 million for AML failures in November 2025. Ongoing adverse exposure is concentrated in state prediction-market suits (New York, Louisiana, Wisconsin/Michigan), securities class actions (D.N.J. motion to dismiss denied Aug 2026; Underwood surviving subset), May 2026 layoffs of ~14% of staff, and operational outages; no sanctions hits, criminal charges, or insolvency indicators were found.",
+   "risk_level": "medium",
+   "most_material_event": "May 2025 insider-assisted customer data breach (~69,461 customers, $20 million extortion refused, $180-400 million estimated cost) with the consolidated class action MDL No. 3153 still pending"
+  },
+  "sanctions_screen": [
+   {
+    "list": "OFAC SDN List and other OFAC-administered lists (Non-SDN, Sectoral Sanctions Identifications, Foreign Sanctions Evaders, etc.)",
+    "detail": "Sanctions List Search for 'Coinbase Global, Inc.' returned no entries (no Name, Address, Type, Program(s), List or Score rows) across the SDN List and all other OFAC lists; SDN List last updated 2026-11-23",
+    "result": "no_match",
+    "source_url": "https://sanctionssearch.ofac.treas.gov/"
+   }
+  ],
+  "checked_no_finding": [
+   {
+    "result": "No CFPB enforcement action or lawsuit naming Coinbase found in the window; CFPB virtual-currency complaint data shows 1,137 complaints naming Coinbase in 2025 but no action",
+    "looked_for": "CFPB enforcement actions or lawsuits naming Coinbase, 2025-01-01 to 2026-12-01",
+    "where_checked": "CFPB consumer-complaint database research and press searches (consumerfinance.gov data; regulatory trackers)"
+   },
+   {
+    "result": "No DOJ action naming Coinbase found in the window; the relevant DOJ press release found is the July 2022 insider-trading charging of a former Coinbase product manager (historical); a May 2025 crypto-theft RICO release names no Coinbase entity",
+    "looked_for": "DOJ criminal charges, investigations or press releases naming Coinbase Global, Inc. or its executives, 2025-01-01 to 2026-12-01",
+    "where_checked": "DOJ press releases (justice.gov) and criminal-news searches"
+   },
+   {
+    "result": "No new SEC enforcement action naming Coinbase found; the SEC dismissed its June 2023 case on 2025-02-27 (press release 2025-47). Litigation release LR-26278 (2025-03-27) concerns Kraken/Payward, not Coinbase",
+    "looked_for": "SEC enforcement actions, litigation releases or administrative proceedings naming Coinbase, 2025-01-01 to 2026-12-01",
+    "where_checked": "SEC newsroom press releases and litigation releases (sec.gov)"
+   },
+   {
+    "result": "Register shows no Coinbase action dated since 2025-01-01; the most recent is the 2023-01-04 consent order (historical)",
+    "looked_for": "NYDFS enforcement action, consent order or notice naming Coinbase, 2025-01-01 to 2026-12-01",
+    "where_checked": "NYDFS enforcement actions index (dfs.ny.gov)"
+   },
+   {
+    "result": "No OFAC or FinCEN enforcement action naming Coinbase found in the window; OFAC list search shows no listing",
+    "looked_for": "OFAC civil penalties or FinCEN enforcement actions naming Coinbase, 2025-01-01 to 2026-12-01",
+    "where_checked": "FinCEN/OFAC news searches and OFAC Sanctions List Search"
+   },
+   {
+    "result": "No insolvency filings found; the company remains listed on Nasdaq and executed $1.1 billion of buybacks in the March 2026 quarter despite trailing-twelve-month net losses",
+    "looked_for": "Bankruptcy, insolvency or receivership filings involving Coinbase Global, Inc. or subsidiaries, 2025-01-01 to 2026-12-01",
+    "where_checked": "News searches for Coinbase layoffs/bankruptcy/financial distress; SEC filings"
+   },
+   {
+    "result": "OFSI search service could not be queried (timed out); no UK sanctions listing of Coinbase found in any secondary source searched - check not completed on the primary register",
+    "looked_for": "Coinbase Global, Inc. / Coinbase entities on the UK OFSI consolidated financial sanctions list",
+    "where_checked": "OFSI financial sanctions search (sanctionssearch.ofsi.hmt.gov.uk) and UK sanctions news searches"
+   },
+   {
+    "result": "The map search did not return a result set for 'coinbase'; no EU sanctions listing of Coinbase found in any secondary source searched - check not completed on the primary register",
+    "looked_for": "Coinbase Global, Inc. on the EU consolidated sanctions list",
+    "where_checked": "EU Sanctions Map (sanctionsmap.eu) search"
+   },
+   {
+    "result": "No WARN notices under Coinbase's own name or a listed subsidiary since November 2023, notwithstanding the May 2026 workforce reduction",
+    "looked_for": "WARN layoff notices filed under the Coinbase name or a listed subsidiary",
+    "where_checked": "Workforce/layoff data aggregators covering WARN notice databases"
+   }
+  ],
+  "namesakes_excluded": 0
+ },
+ "sources": [
+  {
+   "url": "https://www.kadoa.com/companies/coin",
+   "title": "Coinbase (COIN) Board of Directors, Owners and Market Cap - Kadoa"
+  },
+  {
+   "url": "https://settlementinsight.com/coinbase-lawsuit",
+   "title": "Coinbase Lawsuit 2026: Data Breach Class Action, NY Suit, SEC"
+  },
+  {
+   "url": "https://www.ktmc.com/featured-case/coinbase-global-inc/",
+   "title": "Coinbase Global, Inc. | Current Cases | Kessler Topaz"
+  },
+  {
+   "url": "https://crypto.news/coinbase-names-new-cto-after-14-workforce-cut/",
+   "title": "Coinbase names new CTO after 14% workforce cut - Crypto News"
+  },
+  {
+   "url": "https://www.businessinsider.com/recent-company-layoffs-laying-off-workers-2026",
+   "title": "The Layoffs List of 2026: Meta, Amazon, Walmart, and Dropbox"
+  },
+  {
+   "url": "https://www.centralbank.ie/news/article/press-release-enforcement-action-against-coinbase-europe-limited-6-November-2025",
+   "title": "The Central Bank takes enforcement action against Coinbase ..."
+  },
+  {
+   "url": "https://www.coinbase.com/blog/Retrospective-AWS-Outage-Impact-and-Coinbase-Next-Steps",
+   "title": "10/20/25 AWS Outage - Impact and Coinbase Next Steps"
+  },
+  {
+   "url": "https://milberg.com/news/coinbase-data-breach-class-action-lawsuit/",
+   "title": "Milberg Files Coinbase Data Breach Class Action Lawsuit Affecting ..."
+  },
+  {
+   "url": "https://yellow.com/news/coinbase-sued-over-data-breach-cover-up-and-uk-fca-fine-impacting-stock",
+   "title": "Coinbase Sued Over Data Breach Cover-Up and UK FCA Fine ..."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm",
+   "title": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm"
+  },
+  {
+   "url": "https://www.jdsupra.com/legalnews/digital-currency-blockchain-quarterly-4642055/",
+   "title": "Digital Currency & Blockchain Quarterly Litigation Update - JD Supra"
+  },
+  {
+   "url": "https://settlementinsight.com/research/crypto-app-cfpb-complaints-by-company-2025",
+   "title": "Crypto App Complaints 2025: CFPB Data by Company"
+  },
+  {
+   "url": "https://www.kucoin.com/news/flash/coinbase-2025-recap-sec-lawsuit-win-europe-expansion-1b-in-btc-loans",
+   "title": "SEC Lawsuit Win, Europe Expansion, $1B in BTC Loans - KuCoin"
+  },
+  {
+   "url": "https://www.dfs.ny.gov/industry_guidance/enforcement_actions",
+   "title": "Banking, Other Financial Products and Services - NY DFS"
+  },
+  {
+   "url": "https://www.jdsupra.com/legalnews/coinbase-settles-with-nydfs-for-100-4693153/",
+   "title": "Coinbase Settles with NYDFS for $100 Million Over Lax AML ..."
+  },
+  {
+   "url": "https://www.justice.gov/usao-sdny/pr/three-charged-first-ever-cryptocurrency-insider-trading-tipping-scheme",
+   "title": "Three Charged In First Ever Cryptocurrency Insider Trading Tipping ..."
+  },
+  {
+   "url": "https://simplywall.st/stocks/us/diversified-financials/nasdaq-coin/coinbase-global/management",
+   "title": "Coinbase Global, Inc. (COIN) Leadership & Management Team ..."
+  },
+  {
+   "url": "https://www.coinbase.com/blog/coinbase-launches-national-trust-company-with-federally-regulated-institutional-grade-custody-offering",
+   "title": "Coinbase launches National Trust Company with federally regulated ..."
+  },
+  {
+   "url": "https://www.gibsondunn.com/digital-assets-hub/",
+   "title": "Digital Assets Hub - Gibson Dunn"
+  },
+  {
+   "url": "https://sg.finance.yahoo.com/news/coinbase-sues-3-u-states-164644935.html",
+   "title": "Coinbase sues 3 U.S. states over prediction markets"
+  },
+  {
+   "url": "https://news.crunchbase.com/ma/crypto-coinbase-shopping-spree-2012-2025/",
+   "title": "A Look At Coinbase's Ongoing Shopping Spree - Crunchbase News"
+  },
+  {
+   "url": "https://www.theblock.co/news/deals/2025-08-14-coinbase-completes-2-9-billion-cash-and-stock-acquisition-of-deribit-366957",
+   "title": "Coinbase completes $2.9 billion cash-and-stock acquisition of Deribit"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000086/coin-20250508.htm",
+   "title": "coin-20250508 - SEC.gov"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000045/coin-20260424.htm",
+   "title": "coin-20260424 - SEC.gov"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2025-47",
+   "title": "SEC Announces Dismissal of Civil Enforcement Action Against ..."
+  },
+  {
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "title": "Sanctions List Search"
+  },
+  {
+   "url": "http://status.coinbase.com/",
+   "title": "Coinbase Status"
+  }
+ ],
+ "id": "media_coinbase"
+}

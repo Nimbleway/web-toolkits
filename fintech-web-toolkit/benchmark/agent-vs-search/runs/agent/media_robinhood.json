@@ -1,0 +1,666 @@
+{
+ "agent": "fin-adverse-media",
+ "input": "Screen Robinhood Markets, Inc. (robinhood.com, ticker HOOD, US) for news and adverse media since 2024-06-01.",
+ "effort": "high",
+ "started": "2026-12-02T00:22:08",
+ "status": "completed",
+ "seconds": 771,
+ "cost_usd": 0.5,
+ "output": {
+  "entity": {
+   "name": "Robinhood Markets, Inc.",
+   "domain": "robinhood.com",
+   "country": "United States (Menlo Park, California)",
+   "identifiers": "Nasdaq: HOOD; SEC CIK 0001783879; IRS EIN 46-4364776; Commission File No. 001-40691"
+  },
+  "events": [
+   {
+    "key": "doj_xiang_wire_fraud_plea_2026_11",
+    "date": "2026-11-16",
+    "amount": "$125,523 (agreed forfeiture)",
+    "status": "open",
+    "category": "fraud_or_financial_crime",
+    "headline": "Former Robinhood software engineer Huaisong Xiang pleads guilty to wire fraud for trading Hyperliquid perpetual futures on misappropriated confidential Robinhood Crypto token-listing information; sentencing set for 2027-02-25",
+    "severity": "high",
+    "authority": "U.S. DOJ (SDNY) / FBI",
+    "sentiment": "adverse",
+    "source_url": "https://www.justice.gov/usao-sdny/pr/former-robinhood-employee-pleads-guilty-fraud",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "doj_chai_xiang_charges_2026_09",
+    "date": "2026-09-15",
+    "amount": "> $50,000 illicit profit each (per DOJ complaints)",
+    "status": "open",
+    "category": "fraud_or_financial_crime",
+    "headline": "Two Robinhood engineers (Hefu Chai, Huaisong Xiang) charged with commodities fraud and wire fraud for repeatedly trading Hyperliquid perpetual futures ahead of Robinhood Crypto token listings using misappropriated confidential Robinhood Markets information (2025-2026); Robinhood cooperated with the investigation",
+    "severity": "high",
+    "authority": "U.S. DOJ (SDNY) / FBI",
+    "sentiment": "adverse",
+    "source_url": "https://www.justice.gov/usao-sdny/pr/two-robinhood-employees-charged-fraud",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "robinhood_layoffs_2026_06",
+    "date": "2026-06-16",
+    "amount": "~$20 million cash severance plus ~$8 million share-based compensation restructuring charge (Q2 2026)",
+    "status": "resolved",
+    "category": "layoffs",
+    "headline": "Robinhood lays off about 10 percent of full-time staff (roughly 290 roles) to flatten management layers; CEO Vlad Tenev announced the restructuring, charges booked in Q2 2026",
+    "severity": "low",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://qz.com/robinhood-layoffs-workforce-reduction-061626",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "mazza_v_robinhood_2026_06",
+    "date": "2026-06-10",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Mazza v. Robinhood Markets, Inc. and Robinhood Derivatives, LLC (N.D. Cal., No. 26-cv-0471907) consumer complaint filed; related to Chehal v. Robinhood Markets, Inc. (No. 26-cv-03415); both defendants served June 15, 2026",
+    "severity": "low",
+    "authority": "U.S. District Court, N.D. California",
+    "sentiment": "adverse",
+    "source_url": "https://www.courtlistener.com/docket/73468072/mazza-v-robinhood-markets-inc/",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "wisconsin_ag_sports_betting_suit_2026_04",
+    "date": "2026-04-23",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "State of Wisconsin sues Robinhood Derivatives, Robinhood Markets and Robinhood Securities (alongside Kalshi and Coinbase entities) alleging sports-related event contracts constitute illegal sports betting and a public nuisance, seeking declaratory judgment and injunctions",
+    "severity": "medium",
+    "authority": "State of Wisconsin (state court)",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "sports_event_contract_class_actions_2026_04",
+    "date": "2026-04-22",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Two putative class actions (Massachusetts state court and N.D. Cal.) by Robinhood customers seeking recovery of sports event-contract losses under state Statute of Anne, gambling-loss recovery and consumer protection statutes",
+    "severity": "medium",
+    "authority": "Massachusetts state court; U.S. District Court, N.D. California",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "sodha_ipo_class_action_cert_2026",
+    "date": "2025-08-29",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "IPO securities class action (Sodha/Golubowski, N.D. Cal., filed Dec 2021): Ninth Circuit partially revives Securities Act Section 11 and Item 303 disclosure claims (Aug 29, 2025); Robinhood petitions the U.S. Supreme Court for certiorari (Robinhood Markets Inc. v. Sodha, No. 25-94, filed Feb 2026)",
+    "severity": "medium",
+    "authority": "U.S. Court of Appeals for the Ninth Circuit; U.S. Supreme Court",
+    "sentiment": "adverse",
+    "source_url": "https://www.alston.com/en/insights/publications/2026/02/robinhood-markets-sodha-intra-quarter-disclosures",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "ho_chunk_rico_suit_2025_08",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Ho-Chunk Nation sues Robinhood entities in W.D. Wis. (August 2025) alleging civil RICO violations over event contracts; Robinhood opposed the preliminary injunction and moved to dismiss (December 2025)",
+    "severity": "medium",
+    "authority": "U.S. District Court, W.D. Wisconsin",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "tribal_nations_rico_suit_2025_07",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Blue Lake Rancheria, Chicken Ranch Rancheria of Me-Wuk Indians and Picayune Rancheria of the Chukchansi Indians sue Robinhood (N.D. Cal., July 2025) alleging event contracts are unlawful sports gambling including a civil RICO claim; preliminary injunction denied September 2025, plaintiffs appealed to the Ninth Circuit",
+    "severity": "medium",
+    "authority": "U.S. District Court, N.D. California; Ninth Circuit",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "florida_ag_crypto_investigation_2025_07",
+    "date": "2025-07-10",
+    "amount": null,
+    "status": "open",
+    "category": "regulatory_enforcement",
+    "headline": "Florida Attorney General Uthmeier opens an investigation into Robinhood Crypto, LLC alleging deceptive marketing of low-cost crypto trading (PFOF-driven spread markups), subpoenas internal documents (response due July 31, 2025); the probe remains disclosed as open in Robinhood's 2026 filings",
+    "severity": "medium",
+    "authority": "Florida Attorney General",
+    "sentiment": "adverse",
+    "source_url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-fights-florida-crypto-investors-launches-investigation",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "bank_of_lithuania_stock_tokens_inquiry_2025_07",
+    "date": "2025-07-09",
+    "amount": null,
+    "status": "open",
+    "category": "regulatory_enforcement",
+    "headline": "Bank of Lithuania (regulator of Robinhood Europe, UAB) requests clarifications on the structure of Robinhood's EU OpenAI/SpaceX stock tokens and the related consumer communication before assessing their legality and compliance",
+    "severity": "medium",
+    "authority": "Bank of Lithuania",
+    "sentiment": "adverse",
+    "source_url": "https://www.compliancecorylated.com/news/regulator-seeking-clarification-on-robinhoods-eu-stock-token-launch/",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "openai_token_disavowal_2025_07",
+    "date": "2025-07-02",
+    "amount": null,
+    "status": null,
+    "category": "partnership_or_product",
+    "headline": "OpenAI publicly disavows Robinhood's tokenized OpenAI shares sold to EU customers: the tokens are not OpenAI equity and OpenAI did not partner with, approve or endorse the offering",
+    "severity": "low",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://techcrunch.com/2025/07/02/openai-condemns-robinhoods-openai-tokens/",
+    "entity_match": "brand",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "rhd_state_gaming_injunction_suits_2025",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Robinhood Derivatives sues state gaming regulators (Nevada Aug 2025, Massachusetts Sept 2025, New Jersey; Michigan and Washington added March 2026): Nevada preliminary injunction denied and RHD agreed to cease offering new sports event contracts in Nevada from Dec 1, 2025 pending appeal (Ninth Circuit argument heard April 16, 2026); Massachusetts amended complaint dismissed as unripe (First Circuit appeal)",
+    "severity": "medium",
+    "authority": "State courts and gaming regulators (NV, MA, NJ, MI, WA)",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "gambling_recovery_statute_of_anne_suits_2025_06",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Gambling Recovery LLC entities sue Robinhood Markets and Robinhood Derivatives in six state courts (GA, IL, KY, MA, OH, SC, June 2025) under state Statute of Anne statutes to recover gambling losses on event contracts; removed to federal court with mixed remand rulings",
+    "severity": "medium",
+    "authority": "State courts (GA, IL, KY, MA, OH, SC) and federal courts on removal",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000251/hood-20250630.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "pfof_best_execution_class_action",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Best execution/PFOF securities fraud class action (N.D. Cal., filed Dec 2020): Robinhood agreed to a settlement in principle in June 2025 which the court preliminarily approved; renewed class certification motion remains contested",
+    "severity": "medium",
+    "authority": "U.S. District Court, N.D. California",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000029/hood-20251231.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "cash_sweep_class_actions_dey_deeney",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Cash sweep program class actions (Dey, filed Oct 2024; Deeney, filed May 2025; N.D. Cal., consolidated) allege Robinhood fails to pass reasonable interest on customer cash swept to program banks; motions to dismiss granted in part; parties reached a class-wide settlement in principle",
+    "severity": "medium",
+    "authority": "U.S. District Court, N.D. California",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000029/hood-20251231.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "cftc_super_bowl_market_rollback_2025_02",
+    "date": "2025-02-04",
+    "amount": null,
+    "status": "resolved",
+    "category": "regulatory_enforcement",
+    "headline": "CFTC formally requests Robinhood Derivatives, LLC to roll back its Pro Football Championship (Super Bowl) event market one day after launch; Robinhood suspends the rollout, which had reached roughly 1 percent of customers",
+    "severity": "medium",
+    "authority": "CFTC",
+    "sentiment": "adverse",
+    "source_url": "https://www.robinhood.com/us/en/newsroom/robinhood-receives-formal-request-from-the-cftc-to-roll-back-the-pro-football-championship-market",
+    "entity_match": "exact",
+    "evidence_grade": "company_statement"
+   },
+   {
+    "key": "finra_awc_26m_2025_03",
+    "date": "2025-03-07",
+    "amount": "$26 million fine plus $3.75 million restitution",
+    "status": "resolved",
+    "category": "regulatory_enforcement",
+    "headline": "FINRA AWC: Robinhood Financial and Robinhood Securities fined $26 million and ordered to pay $3.75 million restitution for AML program failures (manipulative trading, suspicious money movements, account takeovers by hackers), customer identification failures (thousands of accounts opened without verified identity), inaccurate collaring disclosures, supervision of influencer communications, clearing-system latency and trade reporting violations; firms consented without admitting or denying; FINRA's Early 2021 Trading Restrictions investigation was resolved as part of this settlement",
+    "severity": "high",
+    "authority": "FINRA",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000029/hood-20251231.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "sec_january_2025_settlement_45m",
+    "date": "2025-01-13",
+    "amount": "$45 million total penalties (Robinhood Securities $33.5 million; Robinhood Financial $11.5 million)",
+    "status": "resolved",
+    "category": "regulatory_enforcement",
+    "headline": "January 2025 SEC settlement: Robinhood's broker-dealers pay $45 million in penalties over Regulation SHO, untimely SAR filings, EBS submissions, brokerage recordkeeping, the November 2021 data security incident, Regulation S-P and S-ID violations, unauthorized access and off-channel communications; undertakings agreed",
+    "severity": "high",
+    "authority": "U.S. SEC",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000029/hood-20251231.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "newsroom_cyberattack_2024_10",
+    "date": null,
+    "amount": null,
+    "status": "resolved",
+    "category": "data_breach_or_outage",
+    "headline": "Late October 2024 cyberattack on Robinhood's Newsroom website (operated by a third-party vendor) for a limited number of hours; no unauthorized access to customer information per the company's FY2025 10-K",
+    "severity": "low",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000029/hood-20251231.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "boats_24hr_market_disruption_2024_08",
+    "date": "2024-08-04",
+    "amount": null,
+    "status": "open",
+    "category": "data_breach_or_outage",
+    "headline": "Robinhood 24 Hour Market overnight trading session disrupts the BOATS system on August 4-5, 2024; FINRA enforcement/examination staff and the Massachusetts Securities Division are examining the disruption and related supervision",
+    "severity": "medium",
+    "authority": "FINRA; Massachusetts Securities Division",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "ny_ag_execution_quality_investigation",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "regulatory_enforcement",
+    "headline": "New York Attorney General investigating Robinhood's brokerage execution quality and collaring of trade order prices; company cooperating",
+    "severity": "medium",
+    "authority": "New York Attorney General",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "massachusetts_msd_examination",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "regulatory_enforcement",
+    "headline": "Massachusetts Securities Division examining Robinhood Financial's supervision of customer complaints, the Aug 4-5, 2024 BOATS disruptions, and offerings of presidential election and sports event contracts; company cooperating",
+    "severity": "medium",
+    "authority": "Massachusetts Securities Division",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "finra_boats_investigation_2024",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "regulatory_enforcement",
+    "headline": "FINRA Enforcement and Examination staff conducting investigations related to, among other things, the August 4-5, 2024 BOATS disruptions during the 24 Hour Market session; company cooperating",
+    "severity": "medium",
+    "authority": "FINRA",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "fdic_efta_investigation",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "regulatory_enforcement",
+    "headline": "FDIC investigating Robinhood entities' compliance with the Electronic Fund Transfer Act; company cooperating",
+    "severity": "medium",
+    "authority": "FDIC",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "milito_pay_transparency_class_action_2024_07",
+    "date": null,
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Milito v. Robinhood Markets, Inc. (King County, WA, July 2024): pay-transparency class action under Washington's Equal Pay and Opportunity Act over job postings lacking salary ranges; Washington Supreme Court ruled for plaintiffs on the pleading standard (Sept 2025); case in discovery",
+    "severity": "low",
+    "authority": "Washington state courts; Washington Supreme Court",
+    "sentiment": "adverse",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "ma_gamification_consent_order_2024_01",
+    "date": "2024-01-18",
+    "amount": "$7.5 million fine",
+    "status": "historical",
+    "category": "regulatory_enforcement",
+    "headline": "Historical (pre-window): Massachusetts Securities Division consent order (Jan 18, 2024) resolving gamification and digital engagement practice allegations; Robinhood agreed to overhaul digital engagement practices and pay $7.5 million, with the order also covering certain outages and a cybersecurity breach",
+    "severity": "high",
+    "authority": "Massachusetts Securities Division",
+    "sentiment": "adverse",
+    "source_url": "https://www.velaw.com/insights/game-over-robinhood-pays-7-5-million-to-resolve-gamification-securities-violations/",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "robinhood_ventures_funds_2026",
+    "date": "2026-08-13",
+    "amount": null,
+    "status": null,
+    "category": "partnership_or_product",
+    "headline": "Robinhood Ventures Fund I (RVI, formed June 25, 2026) and Robinhood Ventures Fund II (Aug 13, 2026) - closed-end funds offering retail investors access to private-company portfolios",
+    "severity": null,
+    "authority": null,
+    "sentiment": "neutral",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "wonderfi_acquisition_2026_06",
+    "date": "2026-06-01",
+    "amount": null,
+    "status": null,
+    "category": "funding_or_ma",
+    "headline": "Robinhood completes acquisition of Canadian fintech WonderFi (agreement announced May 12, 2025), adding customer relationships, licenses and developed technology",
+    "severity": null,
+    "authority": null,
+    "sentiment": "positive",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "miaxdx_acquisition_2026_01",
+    "date": "2026-01-20",
+    "amount": null,
+    "status": null,
+    "category": "funding_or_ma",
+    "headline": "Robinhood acquires MIAXdx (formerly LedgerX), a CFTC-licensed derivatives exchange and clearinghouse, which anchors its new Rothera platform",
+    "severity": null,
+    "authority": null,
+    "sentiment": "positive",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "cfo_transition_2025_10",
+    "date": "2025-10-30",
+    "amount": null,
+    "status": "open",
+    "category": "leadership_change",
+    "headline": "CFO Jason Warnick announces retirement (8-K, Oct 30, 2025); moves to an advisory role in Q1 2026 and Shiv Verma takes over as CFO effective Feb 6, 2026",
+    "severity": null,
+    "authority": null,
+    "sentiment": "neutral",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000309/hood-20251030.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "sp500_inclusion_2025_09",
+    "date": "2025-09-05",
+    "amount": null,
+    "status": null,
+    "category": "other",
+    "headline": "S&P Dow Jones Indices announces Robinhood Markets will join the S&P 500 effective before the open on Sept 22, 2025, replacing Enphase Energy",
+    "severity": null,
+    "authority": "S&P Dow Jones Indices",
+    "sentiment": "positive",
+    "source_url": "https://press.spglobal.com/2025-09-05-AppLovin,-Robinhood-Markets-and-Emcor-Group-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400-and-S-P-SmallCap-600",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "bitstamp_acquisition_2025_06",
+    "date": "2025-06-02",
+    "amount": null,
+    "status": null,
+    "category": "funding_or_ma",
+    "headline": "Robinhood completes acquisition of Bitstamp, a globally-scaled institutional and retail cryptocurrency exchange (reportedly over 50 active licenses and registrations)",
+    "severity": null,
+    "authority": null,
+    "sentiment": "positive",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000251/hood-20250630.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "tradepmr_acquisition_2025_02",
+    "date": "2025-02-26",
+    "amount": null,
+    "status": null,
+    "category": "funding_or_ma",
+    "headline": "Robinhood acquires TradePMR, a custodial and portfolio management platform for registered investment advisors",
+    "severity": null,
+    "authority": null,
+    "sentiment": "positive",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000251/hood-20250630.htm",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "sec_closes_robinhood_crypto_probe_2025_02",
+    "date": "2025-02-24",
+    "amount": null,
+    "status": "resolved",
+    "category": "regulatory_enforcement",
+    "headline": "SEC closes its investigation into Robinhood Crypto with no enforcement action (Enforcement Division letter of Feb 21, 2025), ending the matter that began with the May 2024 Wells notice",
+    "severity": null,
+    "authority": "U.S. SEC",
+    "sentiment": "positive",
+    "source_url": "https://www.robinhood.com/us/en/newsroom/sec-closes-investigation-into-robinhood-crypto-with-no-action",
+    "entity_match": "exact",
+    "evidence_grade": "company_statement"
+   }
+  ],
+  "bottom_line": {
+   "window": "2024-06-01 to 2026-12-01",
+   "summary": "Robinhood's US broker-dealers resolved two major enforcement matters in the window: the January 2025 SEC settlement ($45 million in penalties for Regulation SHO, untimely SAR filings, recordkeeping, Reg S-P/S-ID and off-channel communications violations) and the March 2025 FINRA AWC ($26 million fine plus $3.75 million restitution for AML, customer-identification and supervisory failures), while the SEC closed its Robinhood Crypto probe without action in February 2025. Open adverse matters include state AG investigations (Florida, New York, Massachusetts), FINRA and FDIC examinations, a wave of prediction-market lawsuits including an April 2026 Wisconsin AG suit, and a September 2026 DOJ criminal fraud case against two former Robinhood engineers for trading on misappropriated token-listing data, to which one has pleaded guilty. Growth and licensing momentum continued in parallel: S&P 500 inclusion (September 2025), the Bitstamp, TradePMR, WonderFi and MIAXdx acquisitions, and new venture funds.",
+   "risk_level": "high",
+   "most_material_event": "FINRA's March 7, 2025 AWC fining Robinhood's broker-dealers $26 million plus $3.75 million restitution for AML, customer-identification and supervisory failures (resolved by consent), together with the January 2025 SEC settlement adding $45 million in penalties."
+  },
+  "sanctions_screen": [
+   {
+    "list": "OFAC SDN and consolidated non-SDN lists (US Treasury)",
+    "detail": "Check not completed: the OFAC SDN download (treasury.gov/ofac/downloads/sdn.csv) timed out on repeated attempts and the run's research budget closed before the list could be searched. No sanctions listing naming Robinhood Markets, Inc. or HOOD appeared in any page retrieved during the screen. Treat as NOT performed rather than a verified no-match.",
+    "result": null,
+    "source_url": null
+   },
+   {
+    "list": "UK OFSI consolidated financial sanctions list",
+    "detail": "Check not performed in this run (research budget closed before the OFSI consolidated list could be searched). No listing naming Robinhood appeared in any retrieved page.",
+    "result": null,
+    "source_url": null
+   },
+   {
+    "list": "EU consolidated sanctions list",
+    "detail": "Check not performed in this run. No listing naming Robinhood appeared in any retrieved page.",
+    "result": null,
+    "source_url": null
+   },
+   {
+    "list": "UN Security Council consolidated list",
+    "detail": "Check not performed in this run. No listing naming Robinhood appeared in any retrieved page.",
+    "result": null,
+    "source_url": null
+   }
+  ],
+  "checked_no_finding": [
+   {
+    "result": "OFAC SDN download timed out on three attempts (60s limit) and the budget closed before list checks could be executed; no sanctions listing naming Robinhood appeared in any retrieved page. Sanctions check is incomplete, not a verified absence.",
+    "looked_for": "Sanctions listings naming Robinhood Markets, Inc., Robinhood Financial, Robinhood Crypto or HOOD",
+    "where_checked": "OFAC SDN list download (treasury.gov/ofac/downloads/sdn.csv), US Treasury press pages and sanctions-related searches"
+   },
+   {
+    "result": "No CFPB enforcement action against Robinhood found. The retrieved consumer complaint database page is generic and contains no Robinhood-specific complaint records; the database also excludes complaints referred to other regulators.",
+    "looked_for": "CFPB enforcement actions or consent orders against Robinhood, 2024-06-01 to 2026-12-01",
+    "where_checked": "consumerfinance.gov (enforcement pages and consumer complaint database) via targeted searches"
+   },
+   {
+    "result": "No enforcement action or fine found. Retrieved pages show Robinhood Europe UAB holding an A-category investment firm authorization and a MiCA CASP license from the Bank of Lithuania (2025) and the Bank's July 2025 request for clarifications on EU stock tokens (recorded as an event).",
+    "looked_for": "Bank of Lithuania enforcement action or fine against Robinhood Europe, UAB, 2024-2026",
+    "where_checked": "Bank of Lithuania-related searches, Lithuania fintech regulation pages, compliance press"
+   },
+   {
+    "result": "Only a third-party breach-index snippet referencing 'Robinhood discloses data breach impacting 7 million customers' (dated July 9, 2025) was visible; the underlying article could not be retrieved, so the event is NOT confirmed in this run. The FY2025 Form 10-K cybersecurity disclosures retrieved mention only a late-October 2024 cyberattack on Robinhood's Newsroom website and the December 2024 Cyberhaven vendor attack.",
+    "looked_for": "Widely reported June-July 2025 Robinhood customer data breach disclosure (~7 million customers, social engineering)",
+    "where_checked": "News searches; article pages (TechCrunch, CNBC, breach-index sites) timed out or could not be fetched before the research budget closed"
+   },
+   {
+    "result": "No OCC action found; Robinhood's banking services run through partner banks. An FDIC inquiry into EFTA compliance was found and is recorded as an event.",
+    "looked_for": "OCC enforcement actions against Robinhood entities",
+    "where_checked": "OCC-related searches across the window"
+   },
+   {
+    "result": "No FTC action against Robinhood found.",
+    "looked_for": "FTC enforcement actions against Robinhood, 2024-2026",
+    "where_checked": "Web searches across the window"
+   },
+   {
+    "result": "None found. Company reported record revenues ($1.42 billion total net revenues in Q3 2026) and net income of $476 million in Q3 2026; no financial distress indicators.",
+    "looked_for": "Bankruptcy or insolvency filings (Chapter 7/11, receivership) by Robinhood entities",
+    "where_checked": "Web searches across the window; US entity, so UK Gazette insolvency notices not applicable"
+   }
+  ],
+  "namesakes_excluded": 0
+ },
+ "sources": [
+  {
+   "url": "https://www.justice.gov/usao-sdny/pr/former-robinhood-employee-pleads-guilty-fraud",
+   "title": "Former Robinhood Employee Pleads Guilty To Fraud"
+  },
+  {
+   "url": "https://www.justice.gov/usao-sdny/pr/two-robinhood-employees-charged-fraud",
+   "title": "Two Robinhood Employees Charged With Fraud"
+  },
+  {
+   "url": "https://qz.com/robinhood-layoffs-workforce-reduction-061626",
+   "title": "Robinhood layoffs see company cut 10% of workforce - Quartz"
+  },
+  {
+   "url": "https://www.courtlistener.com/docket/73468072/mazza-v-robinhood-markets-inc/",
+   "title": "Mazza v. Robinhood Markets, Inc., 3:26-cv-05610 – CourtListener.com"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/R21.htm",
+   "title": "Document 34 - file: R21.htm - SEC.gov"
+  },
+  {
+   "url": "https://www.alston.com/en/insights/publications/2026/02/robinhood-markets-sodha-intra-quarter-disclosures",
+   "title": "Robinhood Markets Inc. v. Sodha: Intra-Quarter Disclosures | Alston ..."
+  },
+  {
+   "url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-fights-florida-crypto-investors-launches-investigation",
+   "title": "Attorney General James Uthmeier Fights for Florida Crypto Investors ..."
+  },
+  {
+   "url": "https://www.compliancecorylated.com/news/regulator-seeking-clarification-on-robinhoods-eu-stock-token-launch/",
+   "title": "Regulator seeking clarification on Robinhood's EU stock token launch"
+  },
+  {
+   "url": "https://techcrunch.com/2025/07/02/openai-condemns-robinhoods-openai-tokens/",
+   "title": "OpenAI condemns Robinhood's 'OpenAI tokens' - TechCrunch"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000251/hood-20250630.htm",
+   "title": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000251/hood-20250630.htm"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000029/hood-20251231.htm",
+   "title": "hood-20251231 - SEC.gov"
+  },
+  {
+   "url": "https://www.robinhood.com/us/en/newsroom/robinhood-receives-formal-request-from-the-cftc-to-roll-back-the-pro-football-championship-market",
+   "title": "Robinhood Receives Formal Request from the CFTC to Roll Back..."
+  },
+  {
+   "url": "https://www.finra.org/media-center/newsreleases/2025/finra-orders-robinhood-financial-pay-375-million-restitution",
+   "title": "FINRA Orders Robinhood Financial to Pay $3.75 Million in ..."
+  },
+  {
+   "url": "https://settlementinsight.com/robinhood-data-breach-lawsuit",
+   "title": "Robinhood Data Breach Lawsuits: What Happened to Each Case"
+  },
+  {
+   "url": "https://www.velaw.com/insights/game-over-robinhood-pays-7-5-million-to-resolve-gamification-securities-violations/",
+   "title": "Game Over: Robinhood Pays $7.5 Million to Resolve “Gamification ..."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm",
+   "title": "hood-20260930 - SEC.gov"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000309/hood-20251030.htm",
+   "title": "hood-20251030 - SEC.gov"
+  },
+  {
+   "url": "https://press.spglobal.com/2025-09-05-AppLovin,-Robinhood-Markets-and-Emcor-Group-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400-and-S-P-SmallCap-600",
+   "title": "https://press.spglobal.com/2025-09-05-AppLovin,-Robinhood-Markets-and-Emcor-Group-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "url": "https://www.robinhood.com/us/en/newsroom/sec-closes-investigation-into-robinhood-crypto-with-no-action",
+   "title": "SEC Closes Investigation Into Robinhood Crypto with No Action"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm",
+   "title": "hood-20260331 - SEC.gov"
+  },
+  {
+   "url": "https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-third-quarter-2026-results/",
+   "title": "Robinhood Reports Third Quarter 2026 Results - 16:05"
+  }
+ ],
+ "id": "media_robinhood"
+}

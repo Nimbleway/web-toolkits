@@ -1,0 +1,49 @@
+{
+ "input": "Verify Monzo Bank Limited (monzo.com), a UK bank, for KYB onboarding: registry number, status, incorporation date, registered address and its FCA registration.",
+ "seconds": 3.1,
+ "cost_usd": 0.005,
+ "answer": "Monzo Bank Limited (monzo.com) is registered in England and Wales with company number 09446231, status Active, incorporated on 18 February 2015, with registered office at Broadwalk House, 5 Appold Street, London, England, EC2A 2AG [1][3][5]. It is FCA/PRA authorised with FCA Firm Reference Number 730427 and listed as Authorised — PRA‑regulated; this regulatory status and FRN are confirmed in 2026-sourced summaries referencing the FCA Register and PRA list [2][4].",
+ "results": [
+  {
+   "title": "MONZO BANK LIMITED overview - Find and update company information - GOV.UK",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09446231"
+  },
+  {
+   "title": "Monzo Bank Ltd Details",
+   "url": "https://www.askfin.co.uk/lender-details/monzo-bank-ltd"
+  },
+  {
+   "title": "MONZO BANK LIMITED",
+   "url": "https://companycheck.co.uk/company/09446231/MONZO-BANK-LIMITED/companies-house-data"
+  },
+  {
+   "title": "Monzo Complaints and Licence Information",
+   "url": "https://forexq.com/en/institution/monzo"
+  },
+  {
+   "title": "Monzo Bank Limited - Company Profile - Endole",
+   "url": "https://open.endole.co.uk/insight/company/09446231-monzo-bank-limited"
+  },
+  {
+   "title": "Monzo Bank Limited · Broadwalk House, 5 Appold Street, London, EC2A 2AG, ENGLAND",
+   "url": "https://opencorpdata.com/uk/09446231"
+  },
+  {
+   "title": "Company Information For Monzo Bank Limited. Registered As 09446231",
+   "url": "https://www.onlinefilings.co.uk/company/profile/09446231-monzo-bank/"
+  },
+  {
+   "title": "Monzo Bank Limited — CompaniesIQ",
+   "url": "https://www.companiesiq.co.uk/company/09446231"
+  },
+  {
+   "title": "MONZO BANK LIMITED - LONDON",
+   "url": "https://www.checkcompany.co.uk/company/09446231/MONZO-BANK-LIMITED"
+  },
+  {
+   "title": "MONZO BANK LIMITED - 09446231 - United Kingdom",
+   "url": "https://b2bhint.com/en/company/gb/monzo-bank-limited--09446231"
+  }
+ ],
+ "id": "kyb_monzo"
+}

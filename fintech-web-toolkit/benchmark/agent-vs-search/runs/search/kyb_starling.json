@@ -1,0 +1,49 @@
+{
+ "input": "Verify Starling Bank Limited (starlingbank.com), a UK bank, for KYB onboarding: registry number, status, incorporation date, registered address and its FCA registration.",
+ "seconds": 2.6,
+ "cost_usd": 0.005,
+ "answer": "Starling Bank Limited (starlingbank.com) is registered in England and Wales with company number 09092149, status Active, incorporated on 18 June 2014, with registered address 5th Floor, London Fruit And Wool Exchange, 1 Duval Square, London, United Kingdom, E1 6PW [2]. It is authorised by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority under FCA registration number 730166 [1].",
+ "results": [
+  {
+   "title": "Company Fact Sheet - Starling Bank",
+   "url": "https://www.starlingbank.com/media/company-fact-sheet/"
+  },
+  {
+   "title": "STARLING BANK LIMITED overview - Find and update company information - GOV.UK",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/09092149"
+  },
+  {
+   "title": "Starling Bank Ltd Details",
+   "url": "https://www.askfin.co.uk/lender-details/starling-bank-ltd"
+  },
+  {
+   "title": "STARLING BANK LIMITED",
+   "url": "https://companycheck.co.uk/company/09092149/STARLING-BANK-LIMITED/companies-house-data"
+  },
+  {
+   "title": "STARLING BANK LIMITED - United Kingdom company - 09092149",
+   "url": "https://b2bhint.com/en/company/gb/starling-bank-limited--09092149"
+  },
+  {
+   "title": "Starling Bank Limited - London, E1 6PW",
+   "url": "https://www.kompany.com/p/uk/09092149"
+  },
+  {
+   "title": "Starling Bank Limited · 3rd Floor, 2 Finsbury Avenue, London, EC2M 2PP, UNITED KINGDOM",
+   "url": "https://opengovuk.com/company/09092149"
+  },
+  {
+   "title": "Company Information For Starling Bank Limited. Registered As 09092149",
+   "url": "https://www.onlinefilings.co.uk/company/profile/09092149-starling-bank-limited/"
+  },
+  {
+   "title": "Starling Bank - Overview",
+   "url": "https://www.aihitdata.com/company/01D3F56A/starling-bank/overview"
+  },
+  {
+   "title": "Starling Bank Limited — Address & Directors - CompaniesIQ",
+   "url": "https://www.companiesiq.co.uk/company/09092149"
+  }
+ ],
+ "id": "kyb_starling"
+}

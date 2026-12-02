@@ -1,0 +1,49 @@
+{
+ "input": "Run a merchant risk check on charlottesweb.com (Charlotte's Web, US) for card acceptance: what it sells, whether it is a restricted category, and who operates it.",
+ "seconds": 3.3,
+ "cost_usd": 0.005,
+ "answer": "charlottesweb.com sells hemp-derived CBD wellness products including full-spectrum and THC-free CBD oils/tinctures, gummies, capsules, topicals/creams, and pet products, plus functional mushroom gummies, distributed via its website, retailers, and health practitioners [1][4]. This is a restricted/high-risk category for card acceptance because it involves hemp/CBD products subject to varying and uncertain U.S. federal and state regulations and FDA scrutiny, which may restrict sales and trigger enforcement risk [1]. The site is operated by Charlotte’s Web Holdings, Inc., headquartered in Louisville, Colorado, with products marketed under the Charlotte’s Web, CBD Medic, and CBD Clinic brands and sold through charlottesweb.com [1][4].",
+ "results": [
+  {
+   "title": "Charlotte’s Web Holdings, Inc. ________________________________",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750155/000175015526000067/charlotteswebars2025final.pdf"
+  },
+  {
+   "title": "Charlotte's Web — Hemp & CBD Brands — The Leaf Register",
+   "url": "https://leafregister.com/listings/charlottes-web/"
+  },
+  {
+   "title": "Charlotte's Web 2026 Company Profile: Stock Performance & Earnings",
+   "url": "https://pitchbook.com/profiles/company/142584-22"
+  },
+  {
+   "title": "Charlotte's Web - 2026.3.31-10Q",
+   "url": "https://s22.q4cdn.com/636117063/files/doc_financials/2026/q1/Charlotte-s-Web-2026-3-31-10Q-MD-A.pdf"
+  },
+  {
+   "title": "Charlotte's Web - Crunchbase Company Profile & Funding",
+   "url": "https://www.crunchbase.com/organization/charlotte-s-web"
+  },
+  {
+   "title": "Charlotte's Web, Inc - Certified B Corporation - B Lab",
+   "url": "https://www.bcorporation.net/en-us/find-a-b-corp/company/charlottes-web-holdings-inc/"
+  },
+  {
+   "title": "About Charlotte's Web Holdings Inc (CWEB) - Investing.com",
+   "url": "https://www.investing.com/equities/charlottes-web-company-profile"
+  },
+  {
+   "title": "Charlotte's Web MLM Review (Legit Or Scam?)",
+   "url": "https://ibuyireview.com/charlottes-web-review-is-the-cbd-company-legit-or-a-scam"
+  },
+  {
+   "title": "Charlotte's Web - Overview, News & Similar companies",
+   "url": "https://www.zoominfo.com/c/charlottes-web-holdings-inc/374821546"
+  },
+  {
+   "title": "Charlotte’s Web",
+   "url": "https://thezooom.com/directory/charlottes-web/"
+  }
+ ],
+ "id": "merchant_charlottesweb"
+}

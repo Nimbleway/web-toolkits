@@ -1,0 +1,370 @@
+{
+ "agent": "fin-kyb-verification",
+ "input": "Verify Klarna Bank AB (klarna.com), Sweden, for KYB onboarding: registry number, registered address, parent company and its banking regulator.",
+ "effort": "high",
+ "started": "2026-12-02T00:22:08",
+ "status": "completed",
+ "seconds": 735,
+ "cost_usd": 0.5,
+ "output": {
+  "checks": [
+   {
+    "field": "registry_number",
+    "result": "verified",
+    "source_url": "https://www.fi.se/en/our-registers/company-register/details?id=70699",
+    "found_value": "556737-0431 (Corporate ID number; also printed as LEI-validated registered_as by GLEIF)",
+    "input_value": null
+   },
+   {
+    "field": "status",
+    "result": "verified",
+    "source_url": "https://www.fi.se/en/our-registers/company-register/details?id=70699",
+    "found_value": "Aktiv, 2008-02-15 (Active); GLEIF entity status ACTIVE",
+    "input_value": null
+   },
+   {
+    "field": "incorporation_date",
+    "result": "verified",
+    "source_url": "https://api.gleif.org/api/v1/lei-records/549300O3HXYXXUHR0897",
+    "found_value": "2007-09-05 (registered; company formed 2007-08-21)",
+    "input_value": null
+   },
+   {
+    "field": "registered_address",
+    "result": "verified",
+    "source_url": "https://www.fi.se/en/our-registers/company-register/details?id=70699",
+    "found_value": "Sveavägen 46, 111 34 Stockholm, Sverige (Sweden)",
+    "input_value": null
+   },
+   {
+    "field": "operating_address",
+    "result": "verified",
+    "source_url": "https://www.allabolag.se/foretag/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+    "found_value": "Head office workplace 43408087 at Sveavägen 46, 111 34 Stockholm (same as registered address); phone 08-120 120 00",
+    "input_value": null
+   },
+   {
+    "field": "lei",
+    "result": "verified",
+    "source_url": "https://api.gleif.org/api/v1/lei-records/549300O3HXYXXUHR0897",
+    "found_value": "549300O3HXYXXUHR0897 (ISSUED, initial registration 2014-01-14, last update 2026-10-13, next renewal 2027-12-10, FULLY_CORROBORATED); also printed on the FI register entry",
+    "input_value": null
+   },
+   {
+    "field": "license",
+    "result": "verified",
+    "source_url": "https://www.fi.se/en/our-registers/company-register/details?id=70699",
+    "found_value": "Tillstånd att bedriva bankrörelse dated 2017-06-19 — licence to conduct banking business under the banking and finance act (2004:297); FI identification number 41538",
+    "input_value": null
+   },
+   {
+    "field": "license",
+    "result": "verified",
+    "source_url": "https://www.fi.se/en/our-registers/company-register/gransoverskridandehandel/?id=70699",
+    "found_value": "EU/EEA passport (cross-border services) registered by FI: deposits, payment services, e-money issuance, lending, payment initiation and account information services notified to 25+ EEA host states (first notification 2009-08-28, Norway)",
+    "input_value": null
+   },
+   {
+    "field": "officer",
+    "result": "verified",
+    "source_url": "https://www.allabolag.se/befattningshavare/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+    "found_value": "Chairman Roger Walton Ferguson Jr; board members Sarah Elizabeth G Smith, Omid Kordestani, Torsten Hagen Jørgensen (plus one privacy-protected member); authorized signatories Martje Boudien Moerman, Niclas Peter Neglén; CEO Sebastian Siemiatkowski",
+    "input_value": null
+   },
+   {
+    "field": "beneficial_owner",
+    "result": "verified",
+    "source_url": "https://www.fi.se/en/our-registers/prospektregistret/GetFile?id=26-19805",
+    "found_value": "Klarna Bank AB (publ) is a wholly-owned subsidiary of Klarna Holding AB (publ), Swedish Reg. No. 556676-2356, LEI 984500CCFABF562J8533; no individual beneficial owner is publicly registered (Swedish UBO register not public)",
+    "input_value": null
+   },
+   {
+    "field": "other",
+    "result": "verified",
+    "source_url": "https://www.fi.se/en/our-registers/prospektregistret/GetFile?id=26-19805",
+    "found_value": "Direct parent company: Klarna Holding AB (publ), Swedish Reg. No. 556676-2356",
+    "input_value": null
+   },
+   {
+    "field": "other",
+    "result": "verified",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828025012824/exhibit211-fx1.htm",
+    "found_value": "Ultimate parent: Klarna Group plc (UK Companies House 14467769, LEI 636700HER4JIK7GZUN17), a public limited company incorporated in England and Wales, registered office 10 York Road, London SE1 7ND; SEC registrant CIK 0002003292 (NYSE: KLAR)",
+    "input_value": null
+   },
+   {
+    "field": "other",
+    "result": "verified",
+    "source_url": "https://www.fi.se/en/our-registers/company-register/details?id=70699",
+    "found_value": "Banking regulator: Finansinspektionen (Swedish FSA) — the register entry authorising Klarna Bank AB for banking business sits with FI; the ultimate parent Klarna Group plc is a non-bank UK holding company (SEC-registered), and its UK banking/payments activities sit in FCA-authorised sister entity Klarna Financial Services UK Ltd (FRN 987889, Authorised since 2023-11-23)",
+    "input_value": null
+   },
+   {
+    "field": "domain_ownership",
+    "result": "verified",
+    "source_url": "https://www.klarna.com/de/en/imprint/",
+    "found_value": "klarna.com is operated by Klarna Bank AB (publ), Organization number: 556737-0431, Sveavägen 46, 111 34 Stockholm",
+    "input_value": "klarna.com"
+   },
+   {
+    "field": "legal_name",
+    "result": "verified",
+    "source_url": "https://www.fi.se/en/our-registers/company-register/details?id=70699",
+    "found_value": "Klarna Bank AB",
+    "input_value": null
+   }
+  ],
+  "entity": {
+   "lei": "549300O3HXYXXUHR0897",
+   "status": "Aktiv (Active) — FI register status 'Aktiv, 2008-02-15'; GLEIF entity status ACTIVE, LEI ISSUED",
+   "legal_form": "Publikt bankaktiebolag — public limited banking company (GLEIF legal-form code BYQJ)",
+   "legal_name": "Klarna Bank AB",
+   "source_url": "https://www.fi.se/en/our-registers/company-register/details?id=70699",
+   "jurisdiction": "Sweden",
+   "registry_name": "Bolagsverket (Swedish Companies Registration Office), Companies Register (RA000544); banking licence registered with Finansinspektionen (Swedish FSA)",
+   "previous_names": [
+    "Klarna AB",
+    "Segoria",
+    "Svensk Inkassotjänst"
+   ],
+   "registry_number": "556737-0431",
+   "incorporation_date": "2007-09-05",
+   "registered_address": "Sveavägen 46, 111 34 Stockholm, Sweden"
+  },
+  "licenses": [
+   {
+    "status": "Aktiv (Active); granted 2017-06-19",
+    "reference": "FI identification number 41538; company-register id 70699",
+    "regulator": "Finansinspektionen (Swedish FSA)",
+    "source_url": "https://www.fi.se/en/our-registers/company-register/details?id=70699",
+    "license_type": "Licence to conduct banking business (tillstånd att bedriva bankrörelse) under the Banking and Financing Business Act (2004:297)"
+   },
+   {
+    "status": "Registered (list of current authorizations)",
+    "reference": null,
+    "regulator": "Finansinspektionen (Swedish FSA)",
+    "source_url": "https://www.fi.se/en/our-registers/company-register/gransoverskridandehandel/?id=70699",
+    "license_type": "EU/EEA passport — cross-border services notified to 25+ host states: deposits, payment services, e-money issuance, lending, payment initiation and account information services (first notification 2009-08-28)"
+   },
+   {
+    "status": "Registered for cross-border provision of financial services in Germany",
+    "reference": null,
+    "regulator": "BaFin (German Federal Financial Supervisory Authority)",
+    "source_url": "https://www.klarna.com/de/en/imprint/",
+    "license_type": "Registration for providing cross-border financial services in Germany under the Swedish banking licence"
+   }
+  ],
+  "officers": [
+   {
+    "name": "Roger Walton Ferguson Jr",
+    "role": "Ordförande (Chairman of the board)",
+    "source_url": "https://www.allabolag.se/befattningshavare/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Sarah Elizabeth G Smith",
+    "role": "Ledamot (Board member)",
+    "source_url": "https://www.allabolag.se/befattningshavare/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Omid Kordestani",
+    "role": "Ledamot (Board member)",
+    "source_url": "https://www.allabolag.se/befattningshavare/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Torsten Hagen Jørgensen",
+    "role": "Ledamot (Board member)",
+    "source_url": "https://www.allabolag.se/befattningshavare/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Sebastian Siemiatkowski",
+    "role": "Verkställande direktör (CEO / Managing director)",
+    "source_url": "https://www.klarna.com/de/en/imprint/",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Martje Boudien Moerman",
+    "role": "Extern firmatecknare (authorized signatory; signs alone or jointly per signing rules)",
+    "source_url": "https://www.allabolag.se/befattningshavare/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Niclas Peter Neglén",
+    "role": "Extern firmatecknare (authorized signatory; signs alone or jointly per signing rules)",
+    "source_url": "https://www.allabolag.se/befattningshavare/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Per Anders Fridolin",
+    "role": "Huvudansvarig revisor (principal auditor), BDO Mälardalen AB",
+    "source_url": "https://www.allabolag.se/befattningshavare/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+    "nationality": null,
+    "appointed_date": null
+   }
+  ],
+  "bottom_line": {
+   "missing": [
+    "Individual beneficial owners (no public Swedish UBO record; corporate chain verified instead)",
+    "Appointment dates for current board members (not printed in public Bolagsverket officer data)"
+   ],
+   "summary": "Klarna Bank AB (publ) is an active Swedish public banking company (publikt bankaktiebolag), org. no. 556737-0431, LEI 549300O3HXYXXUHR0897, registered and headquartered at Sveavägen 46, 111 34 Stockholm. The registry number, legal name, address, status and LEI all match across Finansinspektionen's company register, the GLEIF LEI record and Bolagsverket data, and klarna.com's imprint confirms the domain is operated by this exact entity. Direct parent is Klarna Holding AB (publ, 556676-2356); ultimate parent is Klarna Group plc (UK, 14467769); the banking regulator is Finansinspektionen (Swedish FSA), which granted the banking licence on 2017-06-19.",
+   "verdict": "verified",
+   "red_flags": [
+    "FI (Swedish FSA) issued Klarna Bank AB a remark (anmärkning) and a SEK 500 million administrative fine on 2024-12-11 for breaches of AML rules (deficient risk assessment and customer due diligence, period 2021-04-01 to 2022-03-31); FI stated the violations did not warrant revoking the banking licence."
+   ]
+  },
+  "related_entities": [
+   {
+    "name": "Klarna Holding AB (publ)",
+    "relation": "parent",
+    "source_url": "https://www.fi.se/en/our-registers/prospektregistret/GetFile?id=26-19805",
+    "registry_number": "556676-2356; LEI 984500CCFABF562J8533"
+   },
+   {
+    "name": "Klarna Group plc",
+    "relation": "ultimate_parent",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828025012824/exhibit211-fx1.htm",
+    "registry_number": "14467769; LEI 636700HER4JIK7GZUN17"
+   },
+   {
+    "name": "Klarna Financial Services UK Limited",
+    "relation": "subsidiary",
+    "source_url": "https://register.fca.org.uk/s/firm?id=0014G000034y8tMQAQ",
+    "registry_number": "14290857; FCA FRN 987889"
+   },
+   {
+    "name": "Klarna Inc. (USA)",
+    "relation": "subsidiary",
+    "source_url": "https://lei-lookup.com/record/549300O3HXYXXUHR0897/",
+    "registry_number": "LEI 6488YJDQ759M4YM13211"
+   },
+   {
+    "name": "Klarna Bank AB — UK branch",
+    "relation": "branch",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/FC035870",
+    "registry_number": "Companies House FC035870 (UK establishment BR020956)"
+   },
+   {
+    "name": "Klarna Bank AB, German Branch",
+    "relation": "branch",
+    "source_url": "https://www.klarna.com/de/impressum/",
+    "registry_number": "Amtsgericht Charlottenburg HRB 217291 B"
+   }
+  ],
+  "beneficial_owners": [
+   {
+    "kind": "corporate",
+    "name": "Klarna Holding AB (publ)",
+    "control": "Wholly-owned (100%) parent of Klarna Bank AB (publ)",
+    "source_url": "https://www.fi.se/en/our-registers/prospektregistret/GetFile?id=26-19805",
+    "notified_date": null
+   },
+   {
+    "kind": "corporate",
+    "name": "Klarna Group plc",
+    "control": "Indirect ultimate parent via Klarna Holding AB; UK public limited company listed on NYSE (KLAR)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828025012824/exhibit211-fx1.htm",
+    "notified_date": null
+   }
+  ],
+  "checked_no_finding": [
+   {
+    "result": "No individual beneficial-owner record found; Swedish beneficial-ownership data is not publicly searchable, and the ownership chain from the Swedish registry and the FI-approved prospectus shows only corporate owners (Klarna Holding AB, ultimately Klarna Group plc)",
+    "looked_for": "Individual (natural-person) beneficial owners / owners with significant control",
+    "where_checked": "Swedish register data via AllaBolag/Bolagsfakta (Bolagsverket data), FI-approved prospectus, GLEIF parent records"
+   },
+   {
+    "result": "Appointment dates for the current Swedish board members are not printed in the public Bolagsverket officer data; CEO's name is privacy-protected (personuppgift skyddad) in the register (imprint names Sebastian Siemiatkowski as VD)",
+    "looked_for": "Appointment dates of current board members and registry-printed CEO name",
+    "where_checked": "AllaBolag befattningshavare page (Bolagsverket data), klarna.com imprint"
+   },
+   {
+    "result": "No Bolagsverket-only record retrieved directly (Bolagsverket's own search page was not returned by the searches); registry number, address, status and registration date were instead corroborated via the FI company register and the GLEIF record validated by register RA000544 (Companies Register, Sweden)",
+    "looked_for": "Klarna Bank AB entry in Bolagsverket's own public search",
+    "where_checked": "Bolagsverket (via search results), AllaBolag, Bolagsfakta, GLEIF"
+   }
+  ],
+  "namesakes_excluded": null
+ },
+ "sources": [
+  {
+   "url": "https://www.fi.se/en/our-registers/company-register/details?id=70699",
+   "title": "https://www.fi.se/en/our-registers/company-register/details?id=70699"
+  },
+  {
+   "url": "https://api.gleif.org/api/v1/lei-records/549300O3HXYXXUHR0897",
+   "title": "https://api.gleif.org/api/v1/lei-records/549300O3HXYXXUHR0897"
+  },
+  {
+   "url": "https://www.allabolag.se/foretag/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+   "title": "Klarna Bank AB - Org.nr 556737-0431 - Stockholm - Allabolag"
+  },
+  {
+   "url": "https://www.fi.se/en/our-registers/company-register/gransoverskridandehandel/?id=70699",
+   "title": "Company register | Finansinspektionen"
+  },
+  {
+   "url": "https://www.allabolag.se/befattningshavare/klarna-bank-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2K2O2INI5YE9Q",
+   "title": "lead"
+  },
+  {
+   "url": "https://www.klarna.com/de/en/imprint/",
+   "title": "Legal notice | Klarna Germany"
+  },
+  {
+   "url": "https://www.fi.se/en/our-registers/prospektregistret/GetFile?id=26-19805",
+   "title": "KLARNA HOLDING AB (publ) - Finansinspektionen"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828025012824/exhibit211-fx1.htm",
+   "title": "Subsidiaries of Klarna Group plc - SEC.gov"
+  },
+  {
+   "url": "https://api.gleif.org/api/v1/lei-records/636700HER4JIK7GZUN17",
+   "title": "https://api.gleif.org/api/v1/lei-records/636700HER4JIK7GZUN17"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/14467769",
+   "title": "KLARNA GROUP PLC overview - Companies House - GOV.UK"
+  },
+  {
+   "url": "https://register.fca.org.uk/s/firm?id=0014G000034y8tMQAQ",
+   "title": "Klarna Financial Services UK Limited - FCA Register"
+  },
+  {
+   "url": "https://api.gleif.org/api/v1/lei-records/984500CCFABF562J8533",
+   "title": "https://api.gleif.org/api/v1/lei-records/984500CCFABF562J8533"
+  },
+  {
+   "url": "https://investors.klarna.com/governance/Governance-Oversight/",
+   "title": "Governance Oversight - Klarna Investor Relations"
+  },
+  {
+   "url": "https://www.lei-lookup.com/record/549300O3HXYXXUHR0897/",
+   "title": "Klarna Bank AB - LEI: 549300O3HXYXXUHR0897 | LEI Lookup"
+  },
+  {
+   "url": "https://find-and-update.company-information.service.gov.uk/company/FC035870",
+   "title": "KLARNA BANK AB overview - Find and update company information"
+  },
+  {
+   "url": "https://www.klarna.com/de/impressum/",
+   "title": "Impressum | Klarna Deutschland"
+  },
+  {
+   "url": "https://www.fi.se/sv/publicerat/sanktioner/finansiella-foretag/2024/klarna-far-en-anmarkning-och-sanktionsavgift/",
+   "title": "Klarna får en anmärkning och sanktionsavgift - Finansinspektionen"
+  }
+ ],
+ "id": "kyb_klarna"
+}

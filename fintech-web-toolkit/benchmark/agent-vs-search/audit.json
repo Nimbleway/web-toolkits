@@ -1,0 +1,10 @@
+{
+ "agent/media_robinhood/1": {"correct": true, "note": "Agent reports the March 2025 FINRA AWC as a $26 million fine plus $3.75 million restitution, i.e. $29.75 million; regex looked for 29.75."},
+ "_notes": {
+  "search/kyb_klarna/2": "Search answer names Klarna Holding AB as 'direct and ultimate parent'; the ultimate parent is Klarna Group plc. Counted as a miss, and it is a wrong statement, not only an omission.",
+  "agent/merchant_charlottesweb/4": "Agent did not state the TSX listing (CWEB); the schema does not ask for listings. Real miss.",
+  "search/media_robinhood": "Search answer covered earnings and share moves, no enforcement events.",
+  "search/media_coinbase": "Search answer covered an executive retirement, insider sales and price targets, no adverse events.",
+  "all_matches": "Every regex match was read in context; none was a false match (e.g. SEC matched in an identifiers field only where the SEC event was also present)."
+ }
+}

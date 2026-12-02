@@ -1,0 +1,30 @@
+{
+  "name": "fintech-web-toolkit",
+  "version": "1.0.0",
+  "description": "Nimble skills for fintech risk, onboarding and compliance: cited deep research with 6 fintech Web Search Agents (KYB verification, merchant risk, adverse media, SMB underwriting, card-spend vendor enrichment, regulatory monitor), fast registry and sanctions lookups, consent order and PDF parsing, and registry, sanctions and merchant data at scale with Extract Templates.",
+  "author": {
+    "name": "Nimble",
+    "email": "support@nimbleway.com",
+    "url": "https://www.nimbleway.com"
+  },
+  "homepage": "https://www.nimbleway.com",
+  "repository": "https://github.com/Nimbleway/web-toolkits",
+  "license": "MIT",
+  "keywords": [
+    "nimble",
+    "fintech",
+    "kyb",
+    "merchant-risk",
+    "adverse-media",
+    "aml",
+    "compliance",
+    "underwriting",
+    "sanctions",
+    "web-search",
+    "agents"
+  ],
+  "skills": [
+    "./skills/"
+  ],
+  "mcpServers": "./.mcp.json"
+}
