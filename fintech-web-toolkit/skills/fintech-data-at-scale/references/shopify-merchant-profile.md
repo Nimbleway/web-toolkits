@@ -1,30 +1,30 @@
 # Shopify merchant profile: run the 7 pages and merge them
 
-`shopify_merchant_profile_fintech` fetches one page of a Shopify store per call. A merchant profile needs seven:
+Two Extract Templates read a Shopify store's public JSON, one page per call: `shopify_store_meta` and `shopify_store_policy`. The catalog is read with plain Extract, which returns `products.json` as is, with every variant price. A merchant profile needs seven calls:
 
-| `page` | `url` | Gives you |
+| Template and params | Endpoint | Gives you |
 | - | - | - |
-| `meta` | `https://{store}/meta.json` | Store name, city, country, currency, published product count |
-| `products` | `https://{store}/products.json?limit=250` | Catalog: titles, product types, vendors, variant prices, created dates |
-| `refund-policy` | `https://{store}/policies/refund-policy.json` | Refund policy text and last update |
-| `privacy-policy` | `https://{store}/policies/privacy-policy.json` | Privacy policy text |
-| `terms-of-service` | `https://{store}/policies/terms-of-service.json` | Terms, often naming the operating legal entity |
-| `shipping-policy` | `https://{store}/policies/shipping-policy.json` | Shipping policy text |
-| `contact-information` | `https://{store}/policies/contact-information.json` | Contact details, often the legal entity and address |
+| `shopify_store_meta` `{store}` | `https://{store}/meta.json` | Store name, city, country, currency, published product count |
+| Extract `formats: ["html"]` | `https://{store}/products.json?limit=250` | Catalog: titles, product types, vendors, variant prices, availability, created dates |
+| `shopify_store_policy` `{store, policy: "refund-policy"}` | `https://{store}/policies/refund-policy.json` | Refund policy text and last update |
+| ... `policy: "privacy-policy"` | `https://{store}/policies/privacy-policy.json` | Privacy policy text |
+| ... `policy: "terms-of-service"` | `https://{store}/policies/terms-of-service.json` | Terms, often naming the operating legal entity |
+| ... `policy: "shipping-policy"` | `https://{store}/policies/shipping-policy.json` | Shipping policy text |
+| ... `policy: "contact-information"` | `https://{store}/policies/contact-information.json` | Contact details, often the legal entity and address |
 
-Params per call: `{"store": "gymshark.com", "page": "refund-policy", "url": "https://gymshark.com/policies/refund-policy.json"}`. Run the seven in parallel; together they take 2 to 5 seconds.
+Run the seven in parallel; together they take 2 to 5 seconds on most stores (a few slow sites take over a minute). Policy text comes back as plain text, and `present` is false for a missing page, a headless storefront or a non-Shopify site.
 
-If the template is not available in your account, the code below falls back to plain Extract on the same seven URLs (`formats: ["html"]` returns the raw Shopify JSON) and maps it to the same fields. Same result, no template needed; a policy page can occasionally time out and come back empty, so retry it once.
+If the templates are not available in your account, the code below falls back to plain Extract on the same URLs (`formats: ["html"]` returns the raw Shopify JSON) and maps it to the same fields. Same result; a policy page can occasionally time out and come back empty, so retry it once.
 
 ## Read the merged result, not the raw output
 
-The raw template output needs three fixes, which the code below makes:
+The templates return per-page records. The code below turns seven of them into one profile:
 
-- **Presence.** The template's `present` flag can be wrong. A policy is present when its text is longer than 50 characters.
-- **Text.** Policy text comes back as HTML. Convert it to plain text before you read it or store it.
-- **Prices.** Free gifts and samples list at 0. Leave them out of the price range.
+- **Catalog summary.** Price range (free gifts and samples at 0 left out), product types with counts, and vendors.
+- **Contact.** Emails and phones pulled from the policy text.
+- **Presence.** A policy counts as present when its text is longer than 50 characters.
 
-The code also pulls emails and phones from the policies and picks the operating legal entity: a name that follows "operated by" or "owned by", carries the brand name, or sits in the terms or contact policy scores highest; payment, shipping and app vendors (Shopify, Stripe, Klarna and others) are excluded.
+It also picks the operating legal entity: a name that follows "operated by" or "owned by", carries the brand name, or sits in the terms or contact policy scores highest; payment, shipping and app vendors (Shopify, Stripe, Klarna and others) are excluded.
 
 A store that is not on Shopify returns nothing from `meta` and `products`. Use the `fin-merchant-risk` agent for it, or Extract its policy pages directly.
 
@@ -39,7 +39,6 @@ from concurrent.futures import ThreadPoolExecutor
 from nimble_python import Nimble
 
 client = Nimble()
-TEMPLATE = "shopify_merchant_profile_fintech"
 PAGES = ["meta", "products", "refund-policy", "privacy-policy", "terms-of-service", "shipping-policy",
          "contact-information"]
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
@@ -62,12 +61,13 @@ def page_url(store, page):
 
 
 def to_text(h):
+    h = (h or "").replace("\\n", "\n")
     h = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</h\d>", "\n", h or "")
     return re.sub(r"[ \t]+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
 
 
 def fetch_raw(store, page):
-    # Fallback without the template: plain Extract returns the Shopify JSON as the page body.
+    # Fallback without the templates: plain Extract returns the Shopify JSON as the page body.
     r = client.extract.run(url=page_url(store, page), formats=["html"])
     j = json.loads((r.model_dump().get("data") or {}).get("html") or "{}")
     if page == "meta":
@@ -75,21 +75,36 @@ def fetch_raw(store, page):
     if page == "products":
         return j
     pol = j.get("policy") or {}
-    return {"body": pol.get("body"), "policy_updated_at": pol.get("updated_at")}
+    return {"policy_text": to_text(pol.get("body")), "policy_updated_at": pol.get("updated_at")}
 
 
 def fetch(store, page):
+    if page == "products":  # raw catalog: exact prices for every variant
+        try:
+            return page, fetch_raw(store, page), None
+        except Exception as e:
+            return page, {}, str(e)[:200]
+    if page == "meta":
+        template, params = "shopify_store_meta", {"store": store}
+    else:
+        template, params = "shopify_store_policy", {"store": store, "policy": page}
     try:
-        r = client.extract.templates.run(template=TEMPLATE,
-                                         params={"store": store, "page": page, "url": page_url(store, page)})
+        r = client.extract.templates.run(template=template, params=params)
         return page, (r.model_dump().get("data") or {}).get("parsing") or {}, None
     except Exception as e:
         if "not found" not in str(e).lower() and "404" not in str(e):
             return page, {}, str(e)[:200]
-    try:  # template not available in this account, or the page is missing
+    try:  # template not available in this account
         return page, fetch_raw(store, page), None
     except Exception as e:  # a 404 page or a non-Shopify store is reported as absent
         return page, {}, str(e)[:200]
+
+
+def product_prices(p):
+    # Template rows carry variant_prices; raw JSON rows carry variants.
+    if p.get("variants") is not None:
+        return [float(v["price"]) for v in p["variants"] if v.get("price") not in (None, "")]
+    return [float(x) for x in p.get("variant_prices") or [] if x is not None]
 
 
 def merchant_profile(store):
@@ -101,7 +116,7 @@ def merchant_profile(store):
 
     prices, types, vendors, rows = [], {}, set(), []
     for p in products:
-        vp = [float(v["price"]) for v in p.get("variants") or [] if v.get("price") not in (None, "")]
+        vp = product_prices(p)
         prices += [x for x in vp if x > 0]
         t = p.get("product_type") or "(none)"
         types[t] = types.get(t, 0) + 1
@@ -120,7 +135,7 @@ def merchant_profile(store):
     brand = re.split(r"[^a-z0-9]", (meta.get("store_name") or store.replace("www.", "")).lower())[0]
     for page in PAGES[2:]:
         d, err = pages[page]
-        text = to_text(d.get("policy_text") or d.get("body") or "")
+        text = to_text(d.get("policy_text") or "")
         policies.append({"policy": page, "present": len(text) > 50, "url": f"https://{store}/policies/{page}",
                          "updated_at": d.get("policy_updated_at"), "text": text, "error": err})
         emails.update(e.lower().rstrip(".") for e in EMAIL.findall(text))

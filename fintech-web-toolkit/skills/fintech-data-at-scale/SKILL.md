@@ -47,7 +47,7 @@ Pilot on 20 to 50 inputs, check the fields, then scale.
 | Sanctions and PEP lists | `sanctionssearch_ofac_treas_gov_search`, `sanctionslist_fcdo_gov_uk_screen`, `opensanctions_org_search`, `ofac_treasury_gov_recent_actions` |
 | Courts | `courtlistener_search`, `courtlistener_docket`, `caselaw_nationalarchives_gov_uk_search` |
 | Reviews and complaints | `trustpilot_company_page`, `trustpilot_reviews`, `bbb_org_business_search_*`, `google_maps_reviews` |
-| Merchant websites (Shopify) | `shopify_merchant_profile_fintech` (seven pages per store; merge with `references/shopify-merchant-profile.md`) |
+| Merchant websites (Shopify) | `shopify_store_meta`, `shopify_store_policy`, plus Extract on `products.json` (seven calls per store; merge with `references/shopify-merchant-profile.md`) |
 | Company profiles and funding (provider data) | `crunchbase_org_page`, `pitchbook_company_page`, `tracxn_company_page` |
 
 ## 3. Run it
@@ -103,7 +103,7 @@ curl -s -X POST https://sdk.nimbleway.com/v2/jobs \
 - Schedule: cron in UTC, or Day / Week / Month presets; manual triggers (`POST /v2/jobs/{job_id}/runs`) add runs without changing the schedule, for example right after a sanctions list update.
 - Monitor: `GET /v2/jobs/runs/{run_id}` for status; artifacts hold the input set, valid rows and invalid rows, with success rate and error samples per run. One job runs one template; use one job per register or list.
 
-**Shopify merchants.** `shopify_merchant_profile_fintech` takes one page per call, so a store is seven inputs (`meta`, `products` and five policies). Batch them per store, then merge with the code in `references/shopify-merchant-profile.md`, which fixes presence, converts policy HTML to text, computes the price range and picks the operating legal entity. Read the merged profile, not the raw output. If the template is not available in your account, the same code falls back to plain Extract on the seven Shopify JSON URLs.
+**Shopify merchants.** Two templates read a Shopify store's public JSON: `shopify_store_meta` (`store`) and `shopify_store_policy` (`store`, `policy`); the catalog is plain Extract on `https://{store}/products.json?limit=250`. A merchant profile is seven calls (meta, products and five policies). Batch them per store, then merge with the code in `references/shopify-merchant-profile.md`, which computes the price range, product types and vendors, pulls emails and phones, and picks the operating legal entity. If the templates are not available in your account, the same code falls back to plain Extract on the seven Shopify JSON URLs. Headless storefronts (no public `meta.json`) return `present: false`; use `fin-merchant-risk` for those.
 
 ## 4. When no template exists: generate one
 

@@ -40,7 +40,7 @@ What KYB, merchant risk and compliance teams look for on the public web, where i
 
 | Signal | What it says | Where |
 | - | - | - |
-| Catalog and prices | What the merchant really sells; restricted categories (CBD, THC, supplements, weapons, adult, gambling, crypto, telehealth) | The site; `shopify_merchant_profile_fintech` for Shopify stores |
+| Catalog and prices | What the merchant really sells; restricted categories (CBD, THC, supplements, weapons, adult, gambling, crypto, telehealth) | The site; Extract on `products.json` for Shopify stores (see `fintech-data-at-scale`) |
 | Policies | Card-network website requirements: refund, terms, privacy, shipping, contact, cancellation for subscriptions | `/policies/*` on Shopify; footer links elsewhere |
 | Operator | Who contracts with the customer | Terms ("operated by"), imprint (required in the EU), contact page; match it to a register |
 | Complaints | Chargeback and fraud risk | `trustpilot_company_page`, `trustpilot_reviews`, BBB (`bbb_org_business_search_*`), CFPB complaint database, Google Maps reviews |

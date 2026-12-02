@@ -108,7 +108,8 @@ UK company overview and officer list: there is no public template yet. `company_
 
 | Template | Managed by | Params | What it returns |
 | - | - | - | - |
-| `shopify_merchant_profile_fintech` | community | **store**, **page**, **url** | One page of a Shopify store: `meta.json`, `products.json` or one of the five `/policies/*.json` endpoints. Run the seven pages and merge them with the code in `shopify-merchant-profile.md`, which falls back to plain Extract if the template is not available in your account. |
+| `shopify_store_meta` | community | **store** | Shopify store metadata from `meta.json`: name, city, country, currency, published product count. `present: false` on headless or non-Shopify sites. |
+| `shopify_store_policy` | community | **store**, **policy** | One Shopify policy (`refund-policy`, `privacy-policy`, `terms-of-service`, `shipping-policy`, `contact-information`, `subscription-policy`) as plain text with its last update. Merge the three with the code in `shopify-merchant-profile.md`, which falls back to plain Extract if they are not available in your account. |
 
 ## Not covered by a template (use Extract or a Web Search Agent)
 
