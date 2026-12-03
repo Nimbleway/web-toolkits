@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nimble for fintech risk and compliance</title>
+<style>
+  :root{--bg:#ffffff;--card:#ffffff;--soft:#f6f5f2;--ink:#0b0b0b;--ink2:#52514e;--muted:#898781;--line:rgba(11,11,11,.12);--accent:#2a78d6;--chip:#eef4fc;--chipline:#cfe0f5}
+  @media (prefers-color-scheme: dark){:root{--bg:#1a1a19;--card:#232321;--soft:#2a2a28;--ink:#f0efec;--ink2:#c3c2b7;--muted:#898781;--line:rgba(255,255,255,.12);--accent:#3987e5;--chip:#1f2a38;--chipline:#2f4560}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:20px 16px 24px}
+  h1{font-size:17px;font-weight:600;margin:0 0 4px}
+  .cap{font-size:12px;color:var(--muted);margin:2px 0 20px}
+  h2{font-size:15px;font-weight:600;margin:0 0 10px}
+  .grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  @media (max-width:560px){.grid4{grid-template-columns:1fr}}
+  .tile:last-child:nth-child(odd){grid-column:1/-1}
+  .tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .tile p{margin:0}
+  .t{font-weight:600;font-size:14px}
+  .api{font-size:12px;color:var(--accent);margin:2px 0 6px!important}
+  .d{font-size:13px;color:var(--ink2);margin-bottom:6px!important}
+  .tile{display:flex;flex-direction:column}
+  .cl{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px!important}
+  .cs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px!important}
+  .c{font-size:11px;line-height:1.4;padding:2px 8px;border-radius:999px;background:var(--chip);border:1px solid var(--chipline);color:var(--ink2)}
+  .ex{font-size:12px;color:var(--muted);font-style:italic;margin-top:auto!important}
+  .sub{font-size:13px;color:var(--ink2);margin:-6px 0 12px}
+  .wide{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:10px;font-size:13px}
+  .wide p{margin:0}
+  .wide a{color:var(--accent)}
+  
+  .grid{stroke:#e1e0d9;stroke-width:1}
+  .axis{stroke:#c3c2b7;stroke-width:1}
+  .tick{fill:#898781;font-size:11px}
+  .ttl{fill:#52514e;font-size:12px}
+  .lbl{fill:#52514e;font-size:12px}
+  .lbl.n{fill:#2a78d6;font-weight:600}
+  .pt{fill:#888780;stroke:#fcfcfb;stroke-width:2}
+  .pt.n{fill:#2a78d6}
+  @media (prefers-color-scheme: dark){
+    .grid{stroke:#2c2c2a}.axis{stroke:#383835}
+    .ttl,.lbl{fill:#c3c2b7}.lbl.n,.pt.n{fill:#3987e5}.pt{stroke:#1a1a19}
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Deep research task comparison for fintech</h1>
+  <svg viewBox="0 0 640 300" width="100%" role="img" aria-labelledby="bc-title bc-desc" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="bc-title">Deep research task comparison for fintech</title>
+<desc id="bc-desc">Accuracy + coverage score versus cost per run. Nimble 0.668 at $0.43; GPT-6.1 Sol 0.578 at $0.69; Exa 0.508 at $0.47; Parallel 0.475 at $0.52; Firecrawl 0.425 at $0.42.</desc>
+<line class="axis" x1="64" x2="560" y1="248.0" y2="248.0"/>
+<text class="tick" x="56" y="252.0" text-anchor="end">0.40</text>
+<line class="grid" x1="64" x2="560" y1="209.3" y2="209.3"/>
+<text class="tick" x="56" y="213.3" text-anchor="end">0.45</text>
+<line class="grid" x1="64" x2="560" y1="170.7" y2="170.7"/>
+<text class="tick" x="56" y="174.7" text-anchor="end">0.50</text>
+<line class="grid" x1="64" x2="560" y1="132.0" y2="132.0"/>
+<text class="tick" x="56" y="136.0" text-anchor="end">0.55</text>
+<line class="grid" x1="64" x2="560" y1="93.3" y2="93.3"/>
+<text class="tick" x="56" y="97.3" text-anchor="end">0.60</text>
+<line class="grid" x1="64" x2="560" y1="54.7" y2="54.7"/>
+<text class="tick" x="56" y="58.7" text-anchor="end">0.65</text>
+<line class="grid" x1="64" x2="560" y1="16.0" y2="16.0"/>
+<text class="tick" x="56" y="20.0" text-anchor="end">0.70</text>
+<text class="tick" x="64.0" y="266" text-anchor="middle">$0.00</text>
+<text class="tick" x="126.0" y="266" text-anchor="middle">$0.10</text>
+<text class="tick" x="188.0" y="266" text-anchor="middle">$0.20</text>
+<text class="tick" x="250.0" y="266" text-anchor="middle">$0.30</text>
+<text class="tick" x="312.0" y="266" text-anchor="middle">$0.40</text>
+<text class="tick" x="374.0" y="266" text-anchor="middle">$0.50</text>
+<text class="tick" x="436.0" y="266" text-anchor="middle">$0.60</text>
+<text class="tick" x="498.0" y="266" text-anchor="middle">$0.70</text>
+<text class="tick" x="560.0" y="266" text-anchor="middle">$0.80</text>
+<text class="ttl" x="312" y="294" text-anchor="middle">Cost per run (USD)</text>
+<text class="ttl" transform="translate(14 132) rotate(-90)" text-anchor="middle">Accuracy + coverage score</text>
+<circle class="pt n" cx="330.6" cy="40.7" r="7"/>
+<text class="lbl n" x="341.6" y="44.7">Nimble</text>
+<circle class="pt" cx="491.8" cy="110.3" r="5.5"/>
+<text class="lbl" x="502.8" y="114.3">GPT-6.1 Sol</text>
+<circle class="pt" cx="355.4" cy="164.5" r="5.5"/>
+<text class="lbl" x="366.4" y="168.5">Exa</text>
+<circle class="pt" cx="386.4" cy="190.0" r="5.5"/>
+<text class="lbl" x="397.4" y="194.0">Parallel</text>
+<circle class="pt" cx="324.4" cy="228.7" r="5.5"/>
+<text class="lbl" x="335.4" y="232.7">Firecrawl</text>
+</svg>
+  <p class="cap">Finance Use-Case Benchmark v2, fintech jobs, 30 tasks, November 2026. Higher and further left is better.</p>
+  <h2>Test Nimble's APIs on these use cases, right here in your AI.</h2>
+  <p class="sub">6 fintech Web Search Agents plus Search, Extract and 60+ registry, sanctions, court and review Extract Templates. Ask in plain language; your AI picks the right one.</p>
+  <div class="grid4">
+    <div class="tile">
+      <p class="t">KYB verification</p>
+      <p class="api">Web Search Agents API</p>
+      <p class="d">Checks every claim an applicant made against the home register: number, status, officers, owners, licenses, LEI. Returns a verdict.</p>
+      <p class="cl">Agents</p>
+      <p class="cs"><span class="c">KYB business verification</span></p>
+      <p class="ex">&ldquo;Verify Monzo Bank Limited (monzo.com) for KYB onboarding.&rdquo;</p>
+    </div>
+    <div class="tile">
+      <p class="t">Merchant risk &amp; underwriting</p>
+      <p class="api">Web Search Agents + Extract Templates</p>
+      <p class="d">What a merchant really sells, restricted categories, card-acceptance policies, operator, complaints; SMB credit profiles with liens and licenses.</p>
+      <p class="cl">Agents &amp; templates</p>
+      <p class="cs"><span class="c">Merchant risk check</span><span class="c">SMB underwriting profile</span><span class="c">Shopify merchant profile</span></p>
+      <p class="ex">&ldquo;Run a merchant risk check on cbdistillery.com.&rdquo;</p>
+    </div>
+    <div class="tile">
+      <p class="t">Adverse media &amp; regulators</p>
+      <p class="api">Web Search Agents + Extract Templates</p>
+      <p class="d">Dated enforcement, litigation, fraud and breach events since a date; new rules and actions from your regulators; sanctions screens in seconds.</p>
+      <p class="cl">Agents &amp; templates</p>
+      <p class="cs"><span class="c">Adverse media</span><span class="c">Regulatory monitor</span><span class="c">OFAC</span><span class="c">UK sanctions list</span><span class="c">OpenSanctions</span></p>
+      <p class="ex">&ldquo;Screen Coinbase for adverse media since 2025-01-01.&rdquo;</p>
+    </div>
+    <div class="tile">
+      <p class="t">Fast search</p>
+      <p class="api">Search + Extract APIs</p>
+      <p class="d">Single facts in seconds from registers and regulators, each with a dated citation.</p>
+      <p class="cl">Sources</p>
+      <p class="cs"><span class="c">GLEIF</span><span class="c">Companies House</span><span class="c">SEC EDGAR</span><span class="c">OpenCorporates</span><span class="c">FCA &amp; NMLS registers</span></p>
+      <p class="ex">&ldquo;Who are the owners of UK company 09446231?&rdquo;</p>
+    </div>
+    <div class="tile">
+      <p class="t">Orders, filings &amp; PDFs</p>
+      <p class="api">Extract file parsing + Media API</p>
+      <p class="d">Turn consent orders, court filings, annual reports and policy PDFs into markdown; archive the exact copy a decision used.</p>
+      <p class="cl">Documents</p>
+      <p class="cs"><span class="c">Consent orders</span><span class="c">Court filings</span><span class="c">Annual reports</span><span class="c">Merchant policies</span></p>
+      <p class="ex">&ldquo;Pull the penalty and redress from this CFPB consent order.&rdquo;</p>
+    </div>
+    <div class="tile">
+      <p class="t">Fintech data at scale</p>
+      <p class="api">Extract Templates + Jobs API</p>
+      <p class="d">Registry, sanctions, review and merchant-site checks across thousands of businesses, as batches or scheduled jobs; card descriptors to real vendors.</p>
+      <p class="cl">Templates &amp; agents</p>
+      <p class="cs"><span class="c">Companies House</span><span class="c">GLEIF</span><span class="c">Sanctions lists</span><span class="c">Shopify stores</span><span class="c">Vendor enrichment</span></p>
+      <p class="ex">&ldquo;Check owners of my 400 UK merchants every Monday.&rdquo;</p>
+    </div>
+  </div>
+  <div class="wide">
+    <p><strong>Try asking Nimble your most complex web research questions</strong></p>
+    <p style="color:var(--ink2)">Once you&#x27;re done testing, call the same APIs from your own apps and agents (MCP, SDK, CLI, &amp; more): <a href="https://docs.nimbleway.com/integrations/overview">docs.nimbleway.com/integrations/overview</a></p>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,122 @@
+{
+  "template_name": "fin-vendor-enrichment",
+  "agent_name": "fin-vendor-enrichment",
+  "display_name": "Card-spend vendor enrichment",
+  "description": "Turn raw card and bank transaction descriptors into real vendors: legal name, website, what they sell, spend category, software yes or no, and the processor prefix, each with a source.",
+  "use_case": "enrichment",
+  "effort": "high",
+  "suggested_questions": [
+    "Enrich these card descriptors: SQ *BLUE BOTTLE COFFEE; AMZN Mktp US*2K4AB1C2; ADOBE *ACROPRO SUBS; NOTION LABS; UBER *TRIP",
+    "Enrich these card descriptors: FS *SKETCH; TST* SWEETGREEN; PADDLE.NET* N8N; LINKEDIN-JOBS 1234; GOOGLE*WORKSPACE",
+    "Enrich these card descriptors: INTUIT *QBOOKS ONLINE; DD *DOORDASH CHIPOTLE; MSFT * E0400XYZAB; ATLASSIAN; APPLE.COM/BILL"
+  ],
+  "skill": "Job: enrich vendors from card or bank transaction descriptors for spend management, expense,\naccounting and corporate card products. Input: a list of raw descriptors as they appear on a statement (for example\n\"SQ *BLUE BOTTLE COFFEE\", \"AMZN Mktp US*2K4AB1C2\", \"FS *SKETCH\"), sometimes with an amount, date, city or the\ncardholder's company. For each descriptor, return the real merchant: legal name, brand, website, what it sells, a spend\ncategory, whether it is software (SaaS), and the payment processor or marketplace prefix, with the source that ties the\ndescriptor to the merchant.\n\nHow descriptors work:\n- Processor and platform prefixes name who processed the payment, not the merchant: SQ * (Square), TST* (Toast),\n  PAYPAL * / PP*, FS * (FastSpring), PADDLE.NET*, 2CO / 2CHECKOUT, DD * / DOORDASH, UBER * EATS vs UBER * TRIP,\n  AMZN Mktp (Amazon marketplace seller, merchant unknown), AMZN Digital / AWS, GOOGLE * (the Google product follows),\n  APPLE.COM/BILL (App Store; the app is unknown), SP * (Shopify Payments store), IC* (Instacart), LYFT *RIDE.\n- The text after the prefix is usually a truncated merchant or product name; trailing digits and letters are order or\n  terminal ids. Strip them before searching.\n- Software vendors bill under their legal or brand name (ATLASSIAN, NOTION LABS, FIGMA, INTUIT *QBOOKS ONLINE,\n  MSFT * plus an invoice id, ADOBE *ACROPRO SUBS). The product after the asterisk tells you which product line.\n- When the merchant cannot be identified (marketplace seller, App Store purchase, a generic name with no city), say so:\n  merchant fields null and match_confidence low, with the reason. Never guess a merchant.\n\nWhere the evidence lives: the vendor's own site (legal name in terms, privacy policy or footer), processor\ndocumentation of descriptor formats, the vendor's billing help pages (\"what will appear on my statement\"), company\nregisters for the legal entity, and the merchant's own location pages for local businesses (match on city when given).\n\nSpend categories: software_saas, cloud_infrastructure, advertising, travel_air, travel_lodging, ground_transport,\nmeals_and_entertainment, office_supplies, equipment_hardware, professional_services, marketplace, telecom, utilities,\nshipping, education_training, fees_and_financial, other.\n\nRules:\n- One output row per input descriptor, in the input order, with the descriptor copied exactly.\n- is_software is true only for software or SaaS subscriptions and licenses, not for hardware or marketplaces.\n- match_confidence: high when a billing help page or the vendor's own page confirms the descriptor format, medium when\n  the brand clearly matches but no page confirms the descriptor, low when uncertain.\n\nCitations and evidence:\n- source_url is one full public https URL: the exact page the value was read on. Never a search results page, an index\n  page, an internal file path or a source id. A value from two pages is two values.\n- Dates are the date the event happened or the source printed, as YYYY-MM-DD, not today's date.\n- Public pages only. Nothing behind a login or paywall. When only a paywalled article's headline and first lines are\n  public, those lines can be used, marked \"Headline only:\", and never as the only source for a finding.\n- A value nobody published is null. Not an estimate from memory. Never fill a registry number, date or name you did not\n  read on a page.\n- Entity drift is the most common error: a namesake, a parent, a subsidiary, a former entity or a similarly named company\n  in another country. Match on legal name plus at least one of registry number, domain, LEI, ticker or registered\n  address before using a page, and drop what cannot be tied to the entity (count it in namesakes_excluded).\n- No internal references in text: strings such as quote:/pages/..., .md#L12 or file paths never appear in a field.\n- Record what you searched and did not find in checked_no_finding, naming the register or site and the period, so an\n  empty section is a verified absence and not a skipped check.",
+  "output_schema": {
+    "type": "array",
+    "description": "One row per input descriptor, in input order.",
+    "items": {
+      "type": "object",
+      "description": "One enriched vendor.",
+      "properties": {
+        "descriptor": {
+          "type": "string",
+          "description": "The input descriptor, copied exactly."
+        },
+        "processor_or_platform": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Processor, marketplace or platform named by the prefix, e.g. Square, Toast, PayPal, Amazon Marketplace."
+        },
+        "merchant_brand": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Brand name of the actual merchant."
+        },
+        "merchant_legal_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Legal entity that bills, as the vendor's own terms or a register shows it."
+        },
+        "website": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Merchant website domain."
+        },
+        "what_it_sells": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Product or service, in plain words; the product line when the descriptor names one."
+        },
+        "spend_category": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "software_saas",
+            "cloud_infrastructure",
+            "advertising",
+            "travel_air",
+            "travel_lodging",
+            "ground_transport",
+            "meals_and_entertainment",
+            "office_supplies",
+            "equipment_hardware",
+            "professional_services",
+            "marketplace",
+            "telecom",
+            "utilities",
+            "shipping",
+            "education_training",
+            "fees_and_financial",
+            "other",
+            null
+          ],
+          "description": "Spend category."
+        },
+        "is_software": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "True for software or SaaS subscriptions and licenses."
+        },
+        "match_confidence": {
+          "type": "string",
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "description": "Confidence the descriptor is this merchant."
+        },
+        "reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "One line: how the descriptor was tied to the merchant, or why it could not be."
+        },
+        "source_url": {
+          "type": "string",
+          "description": "Full public https URL of the exact page that states this value. Never a search results page, an index page or an internal source id."
+        }
+      },
+      "required": [
+        "descriptor",
+        "match_confidence",
+        "source_url"
+      ]
+    }
+  }
+}

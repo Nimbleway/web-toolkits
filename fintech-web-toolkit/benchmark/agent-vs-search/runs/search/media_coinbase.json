@@ -1,0 +1,45 @@
+{
+ "input": "Screen Coinbase Global, Inc. (coinbase.com, ticker COIN, US) for news and adverse media since 2025-01-01.",
+ "seconds": 3.2,
+ "cost_usd": 0.005,
+ "answer": "Since January 1, 2025, Coinbase Global, Inc. news includes executive changes (Chief Accounting Officer Jennifer Jones retiring, with related SEC filings and insider share sales), price target updates, and participation in major investor conferences and earnings releases [1][2][4]. Regulatory and market developments include CFTC approval for Coinbase to operate a US derivatives clearinghouse and coverage noting a share drop after disappointing quarterly revenue; broader items also cover collaborations (e.g., with Citi) and platform initiatives, with no explicit adverse enforcement actions against Coinbase cited beyond market-driven negatives in the provided results [1][3].",
+ "results": [
+  {
+   "title": "Latest news about Coinbase Global, Inc. - MarketScreener",
+   "url": "https://www.marketscreener.com/quote/stock/COINBASE-GLOBAL-INC-121300010/news/"
+  },
+  {
+   "title": "COIN Stock Price, News & Analysis",
+   "url": "https://www.stocktitan.net/overview/COIN/"
+  },
+  {
+   "title": "Coinbase Global, Inc.: Official Announcements - Stock Market News",
+   "url": "https://www.marketscreener.com/quote/stock/COINBASE-GLOBAL-INC-141793503/news-press-releases/"
+  },
+  {
+   "title": "Coinbase - News",
+   "url": "https://investor.coinbase.com/news/default.aspx"
+  },
+  {
+   "title": "COIN - Coinbase Global Inc Stock Price and Quote",
+   "url": "https://finviz.com/quote?t=COIN"
+  },
+  {
+   "title": "FinancialContent - Latest News about Coinbase Global, Inc. (Nasdaq:COIN)",
+   "url": "https://markets.financialcontent.com/stocks/quote/news?CurrentPage=11&ChannelType=PRESSRELEASES&Symbol=NQ%3ACOIN"
+  },
+  {
+   "title": "Coinbase Global (COIN) Stock News & Updates",
+   "url": "https://www.stocktitan.net/news/COIN/"
+  },
+  {
+   "title": "Coinbase Global, Inc.: Our Latest Articles - COIN Nasdaq - MarketScreener",
+   "url": "https://www.marketscreener.com/quote/stock/COINBASE-GLOBAL-INC-121300010/news-strategies/"
+  },
+  {
+   "title": "Coinbase Inc Stock Price, Quote and News - Markets.com",
+   "url": "https://www.markets.com/instrument/coinbase/"
+  }
+ ],
+ "id": "media_coinbase"
+}

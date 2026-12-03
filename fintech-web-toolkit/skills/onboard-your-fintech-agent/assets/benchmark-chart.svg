@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="100%" role="img" aria-labelledby="bc-title bc-desc" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="bc-title">Deep research task comparison for fintech</title>
+<desc id="bc-desc">Accuracy + coverage score versus cost per run. Nimble 0.668 at $0.43; GPT-6.1 Sol 0.578 at $0.69; Exa 0.508 at $0.47; Parallel 0.475 at $0.52; Firecrawl 0.425 at $0.42.</desc>
+<style>
+  .grid{stroke:#e1e0d9;stroke-width:1}
+  .axis{stroke:#c3c2b7;stroke-width:1}
+  .tick{fill:#898781;font-size:11px}
+  .ttl{fill:#52514e;font-size:12px}
+  .lbl{fill:#52514e;font-size:12px}
+  .lbl.n{fill:#2a78d6;font-weight:600}
+  .pt{fill:#888780;stroke:#fcfcfb;stroke-width:2}
+  .pt.n{fill:#2a78d6}
+  @media (prefers-color-scheme: dark){
+    .grid{stroke:#2c2c2a}.axis{stroke:#383835}
+    .ttl,.lbl{fill:#c3c2b7}.lbl.n,.pt.n{fill:#3987e5}.pt{stroke:#1a1a19}
+  }
+</style>
+<line class="axis" x1="64" x2="560" y1="248.0" y2="248.0"/>
+<text class="tick" x="56" y="252.0" text-anchor="end">0.40</text>
+<line class="grid" x1="64" x2="560" y1="209.3" y2="209.3"/>
+<text class="tick" x="56" y="213.3" text-anchor="end">0.45</text>
+<line class="grid" x1="64" x2="560" y1="170.7" y2="170.7"/>
+<text class="tick" x="56" y="174.7" text-anchor="end">0.50</text>
+<line class="grid" x1="64" x2="560" y1="132.0" y2="132.0"/>
+<text class="tick" x="56" y="136.0" text-anchor="end">0.55</text>
+<line class="grid" x1="64" x2="560" y1="93.3" y2="93.3"/>
+<text class="tick" x="56" y="97.3" text-anchor="end">0.60</text>
+<line class="grid" x1="64" x2="560" y1="54.7" y2="54.7"/>
+<text class="tick" x="56" y="58.7" text-anchor="end">0.65</text>
+<line class="grid" x1="64" x2="560" y1="16.0" y2="16.0"/>
+<text class="tick" x="56" y="20.0" text-anchor="end">0.70</text>
+<text class="tick" x="64.0" y="266" text-anchor="middle">$0.00</text>
+<text class="tick" x="126.0" y="266" text-anchor="middle">$0.10</text>
+<text class="tick" x="188.0" y="266" text-anchor="middle">$0.20</text>
+<text class="tick" x="250.0" y="266" text-anchor="middle">$0.30</text>
+<text class="tick" x="312.0" y="266" text-anchor="middle">$0.40</text>
+<text class="tick" x="374.0" y="266" text-anchor="middle">$0.50</text>
+<text class="tick" x="436.0" y="266" text-anchor="middle">$0.60</text>
+<text class="tick" x="498.0" y="266" text-anchor="middle">$0.70</text>
+<text class="tick" x="560.0" y="266" text-anchor="middle">$0.80</text>
+<text class="ttl" x="312" y="294" text-anchor="middle">Cost per run (USD)</text>
+<text class="ttl" transform="translate(14 132) rotate(-90)" text-anchor="middle">Accuracy + coverage score</text>
+<circle class="pt n" cx="330.6" cy="40.7" r="7"/>
+<text class="lbl n" x="341.6" y="44.7">Nimble</text>
+<circle class="pt" cx="491.8" cy="110.3" r="5.5"/>
+<text class="lbl" x="502.8" y="114.3">GPT-6.1 Sol</text>
+<circle class="pt" cx="355.4" cy="164.5" r="5.5"/>
+<text class="lbl" x="366.4" y="168.5">Exa</text>
+<circle class="pt" cx="386.4" cy="190.0" r="5.5"/>
+<text class="lbl" x="397.4" y="194.0">Parallel</text>
+<circle class="pt" cx="324.4" cy="228.7" r="5.5"/>
+<text class="lbl" x="335.4" y="232.7">Firecrawl</text>
+</svg>

@@ -1,0 +1,294 @@
+{
+  "template_name": "fin-adverse-media",
+  "agent_name": "fin-adverse-media",
+  "display_name": "Company news and adverse media",
+  "description": "Screen a company's news and adverse media since a date: enforcement, litigation, fraud, sanctions, insolvency, breaches and other dated events, each classified, graded and sourced, with a risk level.",
+  "use_case": "research",
+  "effort": "high",
+  "suggested_questions": [
+    "Screen Evolve Bank & Trust (getevolved.com, Memphis, US) for news and adverse media since 2024-01-01.",
+    "Screen Block, Inc. (block.xyz, ticker XYZ, US) for news and adverse media since 2024-12-01.",
+    "Screen Wise plc (wise.com, UK) for news and adverse media since 2024-06-01."
+  ],
+  "skill": "Job: company news and adverse media screening for KYB, ongoing due diligence, credit and vendor risk at a\nfintech. Input: a company name with country and domain (and ideally a registry number or ticker), plus a window or a\n\"since\" date; default to the last 24 months when none is given. Return dated, sourced events about this exact entity,\neach classified and graded, with adverse events first.\n\nWhere the evidence lives:\n- Regulators and enforcement: US CFPB enforcement actions, FTC cases, SEC litigation releases and administrative\n  proceedings, FINRA disciplinary actions, OCC, FDIC and Federal Reserve enforcement actions, FinCEN, OFAC civil\n  penalties, DOJ press releases, state attorneys general and state banking or financial regulators (NYDFS, DFPI).\n  UK FCA final notices and warnings, PRA, SFO, OFSI. EU and national regulators (BaFin, AMF, DNB, CSSF, Central Bank of\n  Ireland), ESMA and EBA.\n- Courts and insolvency: PACER and CourtListener dockets, state court records, bankruptcy filings (Chapter 7 and 11),\n  UK Gazette insolvency notices, administration and liquidation notices, class actions.\n- Sanctions: OFAC SDN, UK OFSI consolidated list, EU consolidated list, UN list. A name match is not a hit until the\n  country, registry number or address lines up.\n- The company's own statements: press room, blog, investor relations, SEC 8-K, regulatory news service.\n- Press: original reporting by established outlets (Reuters, Bloomberg, FT, WSJ, Financial Times, TechCrunch,\n  American Banker, Finextra, The Block, Fintech Business Weekly). Prefer the original report over syndicated copies.\n\nCategories: regulatory_enforcement, litigation, fraud_or_financial_crime, sanctions, insolvency_or_financial_distress,\ndata_breach_or_outage, consumer_complaints, leadership_change, layoffs, funding_or_ma, partnership_or_product,\nlicence_or_registration, other.\n\nHow to judge:\n- sentiment: adverse for anything that raises financial-crime, regulatory, credit, operational or reputational risk;\n  positive for funding, licences granted and major customer wins; neutral otherwise.\n- severity (adverse only): high for criminal charges, regulatory findings or penalties, sanctions, insolvency and large\n  breaches; medium for open investigations, civil suits, consent orders without findings and major outages; low for\n  unproven allegations, isolated complaints and minor disputes.\n- status: alleged, open, resolved (settled, dismissed, paid), or historical (before the window but still relevant).\n- entity_match: exact when the source names the legal entity or an identifier, brand when it names only the brand,\n  related when it concerns a parent, subsidiary, bank partner or executive rather than the entity itself.\n- Personal matters of a current or former executive (a criminal case unrelated to the business, a divorce) are\n  category other with entity_match related, not fraud_or_financial_crime against the company.\n- One row per distinct event. Several articles about the same event are one row; cite the primary record (regulator\n  order, court filing, company release) when one exists.\n- risk_level in bottom_line: high when any high-severity adverse event is open or within 12 months, medium for medium\n  severity or older high-severity events, low otherwise.\n\nCitations and evidence:\n- source_url is one full public https URL: the exact page the value was read on. Never a search results page, an index\n  page, an internal file path or a source id. A value from two pages is two values.\n- Dates are the date the event happened or the source printed, as YYYY-MM-DD, not today's date.\n- Public pages only. Nothing behind a login or paywall. When only a paywalled article's headline and first lines are\n  public, those lines can be used, marked \"Headline only:\", and never as the only source for a finding.\n- A value nobody published is null. Not an estimate from memory. Never fill a registry number, date or name you did not\n  read on a page.\n- Entity drift is the most common error: a namesake, a parent, a subsidiary, a former entity or a similarly named company\n  in another country. Match on legal name plus at least one of registry number, domain, LEI, ticker or registered\n  address before using a page, and drop what cannot be tied to the entity (count it in namesakes_excluded).\n- No internal references in text: strings such as quote:/pages/..., .md#L12 or file paths never appear in a field.\n- Record what you searched and did not find in checked_no_finding, naming the register or site and the period, so an\n  empty section is a verified absence and not a skipped check.",
+  "output_schema": {
+    "type": "object",
+    "description": "News and adverse media screen of one company.",
+    "properties": {
+      "bottom_line": {
+        "type": "object",
+        "description": "Verdict first.",
+        "properties": {
+          "risk_level": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ],
+            "description": "Adverse media risk."
+          },
+          "summary": {
+            "type": "string",
+            "description": "Two or three sentences: the most material events and where they stand."
+          },
+          "most_material_event": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The single most material adverse event, one line."
+          },
+          "window": {
+            "type": "string",
+            "description": "Window searched, e.g. 2024-12-01 to 2026-12-01."
+          }
+        },
+        "required": [
+          "risk_level",
+          "summary",
+          "window"
+        ]
+      },
+      "entity": {
+        "type": "object",
+        "description": "The entity screened.",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Legal or best-known name."
+          },
+          "country": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Country."
+          },
+          "domain": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Website domain."
+          },
+          "identifiers": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Registry number, LEI, ticker or CIK used to match sources."
+          }
+        },
+        "required": [
+          "name"
+        ]
+      },
+      "events": {
+        "type": "array",
+        "description": "One row per distinct event, adverse first, newest first within each group.",
+        "items": {
+          "type": "object",
+          "description": "One row per distinct event, adverse first, newest first within each group.",
+          "properties": {
+            "key": {
+              "type": "string",
+              "description": "Stable lowercase id for the event, e.g. cfpb_consent_order_2025_01. Same event, same key."
+            },
+            "date": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Date as YYYY-MM-DD: the date the event happened or the source printed, not today."
+            },
+            "headline": {
+              "type": "string",
+              "description": "What happened, one line."
+            },
+            "category": {
+              "type": "string",
+              "enum": [
+                "regulatory_enforcement",
+                "litigation",
+                "fraud_or_financial_crime",
+                "sanctions",
+                "insolvency_or_financial_distress",
+                "data_breach_or_outage",
+                "consumer_complaints",
+                "leadership_change",
+                "layoffs",
+                "funding_or_ma",
+                "partnership_or_product",
+                "licence_or_registration",
+                "other"
+              ],
+              "description": "Category."
+            },
+            "sentiment": {
+              "type": "string",
+              "enum": [
+                "adverse",
+                "neutral",
+                "positive"
+              ],
+              "description": "Sentiment for risk purposes."
+            },
+            "severity": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                null
+              ],
+              "description": "Severity; null unless adverse."
+            },
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "alleged",
+                "open",
+                "resolved",
+                "historical",
+                null
+              ],
+              "description": "Current status."
+            },
+            "amount": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Penalty, settlement, funding or loss amount with currency, as printed."
+            },
+            "authority": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Regulator, court or counterparty involved."
+            },
+            "entity_match": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "brand",
+                "related"
+              ],
+              "description": "How the source ties to the entity."
+            },
+            "evidence_grade": {
+              "type": "string",
+              "enum": [
+                "primary_record",
+                "company_statement",
+                "original_press",
+                "repeated_press"
+              ],
+              "description": "Kind of source."
+            },
+            "source_url": {
+              "type": "string",
+              "description": "Full public https URL of the exact page that states this value. Never a search results page, an index page or an internal source id."
+            }
+          },
+          "required": [
+            "key",
+            "headline",
+            "category",
+            "sentiment",
+            "entity_match",
+            "evidence_grade",
+            "source_url"
+          ]
+        }
+      },
+      "sanctions_screen": {
+        "type": "array",
+        "description": "Sanctions lists checked and the result for each.",
+        "items": {
+          "type": "object",
+          "description": "Sanctions lists checked and the result for each.",
+          "properties": {
+            "list": {
+              "type": "string",
+              "description": "OFAC SDN, UK OFSI, EU consolidated, UN..."
+            },
+            "result": {
+              "type": "string",
+              "enum": [
+                "no_match",
+                "name_match_excluded",
+                "confirmed_match"
+              ],
+              "description": "Outcome."
+            },
+            "detail": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Why a name match was excluded, or the listing details."
+            },
+            "source_url": {
+              "type": "string",
+              "description": "Full public https URL of the exact page that states this value. Never a search results page, an index page or an internal source id."
+            }
+          },
+          "required": [
+            "list",
+            "result",
+            "source_url"
+          ]
+        }
+      },
+      "namesakes_excluded": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "How many similarly named entities were found and excluded."
+      },
+      "checked_no_finding": {
+        "type": "array",
+        "description": "Searches that came back empty, so a gap is a verified absence rather than a skipped check.",
+        "items": {
+          "type": "object",
+          "description": "Searches that came back empty, so a gap is a verified absence rather than a skipped check.",
+          "properties": {
+            "looked_for": {
+              "type": "string",
+              "description": "What was searched for."
+            },
+            "where_checked": {
+              "type": "string",
+              "description": "Registers, sites or sources searched, by name."
+            },
+            "result": {
+              "type": "string",
+              "description": "What came back, e.g. no record found, register shows no entry."
+            }
+          },
+          "required": [
+            "looked_for",
+            "where_checked",
+            "result"
+          ]
+        }
+      }
+    },
+    "required": [
+      "bottom_line",
+      "entity",
+      "events",
+      "sanctions_screen"
+    ]
+  }
+}

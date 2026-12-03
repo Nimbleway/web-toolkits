@@ -1,0 +1,415 @@
+{
+  "template_name": "fin-kyb-verification",
+  "agent_name": "fin-kyb-verification",
+  "display_name": "KYB business verification",
+  "description": "Verify a business for KYB onboarding: legal entity, registry number and status, officers, beneficial owners, licenses and LEI, each checked against the primary register, with a verdict.",
+  "use_case": "research",
+  "effort": "high",
+  "suggested_questions": [
+    "Verify Gymshark Limited (gymshark.com), a UK company, for KYB onboarding.",
+    "Verify Brex Inc. (brex.com), a Delaware corporation headquartered in San Francisco, for KYB onboarding.",
+    "Verify Mollie B.V. (mollie.com), Amsterdam, Netherlands, for KYB onboarding."
+  ],
+  "skill": "Job: verify that a business is who it says it is, for KYB onboarding at a fintech (bank, payments, card\nissuing, lending, payroll, crypto). Inputs usually give a business name and some of: country or state, domain, registry\nnumber, address, names of directors or owners. Verify each claim against the primary register, and report what matched,\nwhat did not and what is missing.\n\nWhere KYB data lives:\n- Legal existence and status: the home company registry. UK Companies House (company page, officers, persons with\n  significant control, filing history, charges). US: the Secretary of State of the state of formation (Delaware ICIS,\n  California bizfile, Florida Sunbiz, New York DOS, Texas SOSDirect, Washington CCFS) and, for SEC registrants, EDGAR\n  (state of incorporation, CIK, business address in the filing header). EU: national registers (Netherlands KVK,\n  Germany Handelsregister/Unternehmensregister, France INPI/Infogreffe/Annuaire des entreprises, Ireland CRO, Sweden\n  Bolagsverket/allabolag, Spain BORME), and the EU BRIS search. Elsewhere: the national register.\n- GLEIF (search.gleif.org, api.gleif.org) gives the LEI, legal name, jurisdiction, legal form, the home register id and\n  company number (registered_as), legal and HQ addresses, and direct and ultimate parents. Use it to confirm the\n  registry number and parent when the home register is hard to read. Cite the record itself\n  (https://search.gleif.org/#/record/<LEI> or https://api.gleif.org/api/v1/lei-records/<LEI>), never a search or\n  filter URL.\n- OpenCorporates is an index: use it to find the registry number, then cite the register itself when it is public.\n- Officers and owners: registry officer lists; beneficial ownership registers where public (UK PSC register, some EU\n  UBO registers). US states rarely list owners; say so in checked_no_finding rather than guessing.\n- Licenses for regulated businesses: UK FCA Financial Services Register, US NMLS Consumer Access, FinCEN MSB\n  registration search, state banking or money transmitter lists, FDIC BankFind, EU EBA and ESMA registers, national\n  central bank registers. Only report a license you read on the regulator's page.\n- Operating footprint: the company's own website (imprint, terms, about, contact pages state the legal entity,\n  registered number and address), so you can tie the domain to the legal entity.\n\nHow to judge:\n- A check is \"verified\" when the register shows the same value as the input, \"mismatch\" when it shows a different one,\n  \"not_found\" when the register was searched and has no such record, \"not_checked\" when no public source exists.\n- Status matters more than existence: dissolved, struck off, in liquidation, in administration, inactive, revoked,\n  forfeited, delinquent, or overdue accounts and confirmation statements are red flags.\n- Recent incorporation (under 12 months), many recent officer changes, a registered address at a mass-registration or\n  virtual office, a mismatch between the website's stated entity and the register, and missing filings raise risk.\n- An operating brand can map to several legal entities. Pick the entity that contracts with customers (named in the\n  website terms or imprint), and list the others under related_entities.\n- verdict is verified when legal existence, active status and at least one identifier match; partially_verified when\n  existence is confirmed but some input claims are unconfirmed; mismatch when any key input contradicts the register;\n  not_verified when no register record could be found.\n\nCitations and evidence:\n- source_url is one full public https URL: the exact page the value was read on. Never a search results page, an index\n  page, an internal file path or a source id. A value from two pages is two values.\n- Dates are the date the event happened or the source printed, as YYYY-MM-DD, not today's date.\n- Public pages only. Nothing behind a login or paywall. When only a paywalled article's headline and first lines are\n  public, those lines can be used, marked \"Headline only:\", and never as the only source for a finding.\n- A value nobody published is null. Not an estimate from memory. Never fill a registry number, date or name you did not\n  read on a page.\n- Entity drift is the most common error: a namesake, a parent, a subsidiary, a former entity or a similarly named company\n  in another country. Match on legal name plus at least one of registry number, domain, LEI, ticker or registered\n  address before using a page, and drop what cannot be tied to the entity (count it in namesakes_excluded).\n- No internal references in text: strings such as quote:/pages/..., .md#L12 or file paths never appear in a field.\n- Record what you searched and did not find in checked_no_finding, naming the register or site and the period, so an\n  empty section is a verified absence and not a skipped check.",
+  "output_schema": {
+    "type": "object",
+    "description": "KYB verification of one business.",
+    "properties": {
+      "bottom_line": {
+        "type": "object",
+        "description": "Verdict first.",
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "verified",
+              "partially_verified",
+              "mismatch",
+              "not_verified"
+            ],
+            "description": "Overall KYB verdict."
+          },
+          "summary": {
+            "type": "string",
+            "description": "Two or three sentences: who the entity is, its status, what matched and what did not."
+          },
+          "red_flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Red flags found, each one short line. Empty when none."
+          },
+          "missing": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Input claims or KYB fields that could not be verified."
+          }
+        },
+        "required": [
+          "verdict",
+          "summary",
+          "red_flags",
+          "missing"
+        ]
+      },
+      "entity": {
+        "type": "object",
+        "description": "The legal entity as the home register shows it.",
+        "properties": {
+          "legal_name": {
+            "type": "string",
+            "description": "Exact registered legal name."
+          },
+          "registry_name": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Name of the register, e.g. UK Companies House, Delaware Division of Corporations."
+          },
+          "registry_number": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Company number in the home register, as printed."
+          },
+          "jurisdiction": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Country, or country and state, of formation."
+          },
+          "legal_form": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Legal form, e.g. private limited company, LLC, corporation, B.V., GmbH."
+          },
+          "status": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Status as the register prints it, e.g. Active, Dissolved, Good Standing."
+          },
+          "incorporation_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Date as YYYY-MM-DD: the date the event happened or the source printed, not today."
+          },
+          "registered_address": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Registered office address on one line."
+          },
+          "lei": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "20-character LEI from GLEIF, if any."
+          },
+          "previous_names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Former legal names."
+          },
+          "source_url": {
+            "type": "string",
+            "description": "Full public https URL of the exact page that states this value. Never a search results page, an index page or an internal source id."
+          }
+        },
+        "required": [
+          "legal_name",
+          "source_url"
+        ]
+      },
+      "checks": {
+        "type": "array",
+        "description": "One row per input claim or KYB field checked against a source.",
+        "items": {
+          "type": "object",
+          "description": "One row per input claim or KYB field checked against a source.",
+          "properties": {
+            "field": {
+              "type": "string",
+              "enum": [
+                "legal_name",
+                "registry_number",
+                "status",
+                "incorporation_date",
+                "registered_address",
+                "operating_address",
+                "domain_ownership",
+                "officer",
+                "beneficial_owner",
+                "license",
+                "lei",
+                "other"
+              ],
+              "description": "What was checked."
+            },
+            "input_value": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "The value given in the input, or null when the field was not given."
+            },
+            "found_value": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "The value the source shows."
+            },
+            "result": {
+              "type": "string",
+              "enum": [
+                "verified",
+                "mismatch",
+                "not_found",
+                "not_checked"
+              ],
+              "description": "Outcome of the check."
+            },
+            "source_url": {
+              "type": "string",
+              "description": "Full public https URL of the exact page that states this value. Never a search results page, an index page or an internal source id."
+            }
+          },
+          "required": [
+            "field",
+            "result",
+            "source_url"
+          ]
+        }
+      },
+      "officers": {
+        "type": "array",
+        "description": "Current directors and officers from the register.",
+        "items": {
+          "type": "object",
+          "description": "Current directors and officers from the register.",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name as the register prints it."
+            },
+            "role": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Director, secretary, managing director, manager, member..."
+            },
+            "appointed_date": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Date as YYYY-MM-DD: the date the event happened or the source printed, not today."
+            },
+            "nationality": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Nationality when the register shows it."
+            },
+            "source_url": {
+              "type": "string",
+              "description": "Full public https URL of the exact page that states this value. Never a search results page, an index page or an internal source id."
+            }
+          },
+          "required": [
+            "name",
+            "source_url"
+          ]
+        }
+      },
+      "beneficial_owners": {
+        "type": "array",
+        "description": "Owners with significant control, from a public register or the company's own filing.",
+        "items": {
+          "type": "object",
+          "description": "Owners with significant control, from a public register or the company's own filing.",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Person or entity name."
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "individual",
+                "corporate",
+                "other"
+              ],
+              "description": "Kind of owner."
+            },
+            "control": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Nature of control as printed, e.g. 75% or more of shares."
+            },
+            "notified_date": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Date as YYYY-MM-DD: the date the event happened or the source printed, not today."
+            },
+            "source_url": {
+              "type": "string",
+              "description": "Full public https URL of the exact page that states this value. Never a search results page, an index page or an internal source id."
+            }
+          },
+          "required": [
+            "name",
+            "kind",
+            "source_url"
+          ]
+        }
+      },
+      "licenses": {
+        "type": "array",
+        "description": "Regulatory licenses or registrations read on a regulator's own register.",
+        "items": {
+          "type": "object",
+          "description": "Regulatory licenses or registrations read on a regulator's own register.",
+          "properties": {
+            "regulator": {
+              "type": "string",
+              "description": "Regulator, e.g. FCA, NMLS, FinCEN, De Nederlandsche Bank."
+            },
+            "license_type": {
+              "type": "string",
+              "description": "License or registration type."
+            },
+            "reference": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Firm reference, NMLS ID or registration number."
+            },
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Status as printed."
+            },
+            "source_url": {
+              "type": "string",
+              "description": "Full public https URL of the exact page that states this value. Never a search results page, an index page or an internal source id."
+            }
+          },
+          "required": [
+            "regulator",
+            "license_type",
+            "source_url"
+          ]
+        }
+      },
+      "related_entities": {
+        "type": "array",
+        "description": "Parents, subsidiaries and sister entities under the same brand.",
+        "items": {
+          "type": "object",
+          "description": "Parents, subsidiaries and sister entities under the same brand.",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Legal name."
+            },
+            "relation": {
+              "type": "string",
+              "enum": [
+                "parent",
+                "ultimate_parent",
+                "subsidiary",
+                "sister",
+                "branch",
+                "former_entity",
+                "other"
+              ],
+              "description": "Relation."
+            },
+            "registry_number": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Registry number or LEI."
+            },
+            "source_url": {
+              "type": "string",
+              "description": "Full public https URL of the exact page that states this value. Never a search results page, an index page or an internal source id."
+            }
+          },
+          "required": [
+            "name",
+            "relation",
+            "source_url"
+          ]
+        }
+      },
+      "namesakes_excluded": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "How many similarly named entities were found and excluded."
+      },
+      "checked_no_finding": {
+        "type": "array",
+        "description": "Searches that came back empty, so a gap is a verified absence rather than a skipped check.",
+        "items": {
+          "type": "object",
+          "description": "Searches that came back empty, so a gap is a verified absence rather than a skipped check.",
+          "properties": {
+            "looked_for": {
+              "type": "string",
+              "description": "What was searched for."
+            },
+            "where_checked": {
+              "type": "string",
+              "description": "Registers, sites or sources searched, by name."
+            },
+            "result": {
+              "type": "string",
+              "description": "What came back, e.g. no record found, register shows no entry."
+            }
+          },
+          "required": [
+            "looked_for",
+            "where_checked",
+            "result"
+          ]
+        }
+      }
+    },
+    "required": [
+      "bottom_line",
+      "entity",
+      "checks",
+      "officers"
+    ]
+  }
+}

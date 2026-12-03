@@ -1,0 +1,324 @@
+{
+ "agent": "fin-merchant-risk",
+ "input": "Run a merchant risk check on charlottesweb.com (Charlotte's Web, US) for card acceptance: what it sells, whether it is a restricted category, and who operates it.",
+ "effort": "high",
+ "started": "2026-12-02T00:22:09",
+ "status": "completed",
+ "seconds": 503,
+ "cost_usd": 0.5,
+ "output": {
+  "merchant": {
+   "domain": "charlottesweb.com",
+   "address": "Charlotte's Web, Inc., 700 Tech Court, Louisville, CO 80027, United States",
+   "country": "United States (operator Charlotte's Web, Inc., Colorado; parent Charlotte's Web Holdings, Inc. incorporated in British Columbia, Canada, with principal offices at 700 Tech Court, Louisville, CO)",
+   "platform": "Shopify (privacy policy: 'The store on our Site is hosted on the Shopify platform'; payments via NMI and Recharge gateways)",
+   "source_url": "https://www.charlottesweb.com/pages/terms-and-conditions",
+   "legal_entity": "Charlotte's Web, Inc. (site operator per Terms and Privacy Policy; subsidiary of Charlotte's Web Holdings, Inc., SEC registrant)",
+   "trading_name": "Charlotte's Web",
+   "registry_number": "SEC CIK 0001750155 / file no. 000-56364 (parent Charlotte's Web Holdings, Inc.; IRS EIN 98-1508633); no registry number published for operating entity Charlotte's Web, Inc.",
+   "domain_first_seen": "1995-08-23"
+  },
+  "reputation": [
+   {
+    "as_of": null,
+    "rating": "A+ (not BBB Accredited); 1 alert: Pattern of Complaints",
+    "platform": "BBB",
+    "source_url": "https://www.bbb.org/us/co/louisville/profile/health-products/charlottes-web-inc-1296-90245457",
+    "review_count": 141,
+    "notable_issues": "6 complaints in last 3 years (3 in last 12 months): product defects (leaky/underfilled bottles), delivery issues, slow customer service; complaint profile at https://www.bbb.org/us/co/louisville/profile/health-products/charlottes-web-inc-1296-90245457/complaints"
+   },
+   {
+    "as_of": null,
+    "rating": "1.5/5 (Bad)",
+    "platform": "Trustpilot",
+    "source_url": "https://www.trustpilot.com/review/www.charlottesweb.com",
+    "review_count": 81,
+    "notable_issues": "Non-delivery of orders, slow/refused refunds, cancelled subscription still charged, unresponsive customer service, product quality complaints (plastic bits in gummies), aggressive auto-refills; Trustpilot flags 'Hasn't replied to negative reviews'"
+   },
+   {
+    "as_of": null,
+    "rating": "4.7/5, 86% would recommend",
+    "platform": "On-site reviews (Okendo widget)",
+    "source_url": "https://www.charlottesweb.com/pages/reviews",
+    "review_count": 30416,
+    "notable_issues": "On-site review widget shows high rating while external platforms (Trustpilot 1.5/5, BBB complaints) show recurring delivery/refund/subscription complaints"
+   }
+  ],
+  "bottom_line": {
+   "summary": "Charlotte's Web (charlottesweb.com) sells hemp-derived CBD, CBN/CBG and low-dose Delta-9 THC gummies, oils, capsules and topicals, plus functional-mushroom supplements and CBD pet products, shipped US-only on a Shopify storefront. It is operated by Charlotte's Web, Inc. of 700 Tech Court, Louisville, Colorado, a subsidiary of SEC registrant Charlotte's Web Holdings, Inc. (incorporated in British Columbia, CIK 0001750155). The main risk is that CBD/THC ingestibles are a card-network restricted/high-risk category sold on a stored-card subscription (negative-option) model, with a poor external complaint record (Trustpilot 1.5/5; BBB 'Pattern of Complaints' alert) even though every card-acceptance website requirement is present.",
+   "risk_level": "high",
+   "top_reasons": [
+    "Sells hemp-derived CBD, CBN/CBG and Delta-9 THC ingestibles — a card-network restricted/high-risk category; the parent's 10-K states 'As a marijuana/cannabis related business, the Company may have difficulty accessing banking services.'",
+    "Negative-option subscription model: stored cards billed on recurring orders ('Subscribe & Save' 25%/20% off), Apple Pay/Google Pay excluded from subscription purchases.",
+    "Weak external complaint record: Trustpilot 1.5/5 across 81 reviews (non-delivery, refunds refused, cancelled subscription still charged) and a BBB 'Pattern of Complaints' alert.",
+    "Regulatory history: 2017 FDA warning letter to the brand's predecessor for unapproved-drug/disease claims, 2021 FDA NDI objection, and consumer class actions in 2019 and 2020; website itself is fully compliant and the operator is identified and SEC-registered, favoring manual review over decline."
+   ],
+   "recommended_action": "manual_review"
+  },
+  "business_model": {
+   "ships_to": "United States only (contiguous US, DC, Alaska, Hawaii; 3-5 business days); Delta-9 THC products excluded from CO, IL, PR; ingestible THC products excluded from CA; privacy policy states services intended only for users in the United States and Canada",
+   "source_url": "https://www.charlottesweb.com/collections/all",
+   "description": "Hemp-derived full-spectrum and THC-free CBD oils, gummies, soft gels and topicals, CBN/CBG products, low-dose Delta-9 THC gummies, functional-mushroom gummies, and CBD oils/chews for dogs; marketed for sleep, calm/stress, focus, energy/recovery and daily wellness.",
+   "price_range": "$19.99–$214.99 USD (e.g., CBD Calming Chews for Dogs $19.99; Daily Care 60 MG THC-Free CBD Oil $214.99)",
+   "sales_model": "mixed",
+   "suggested_mcc": "5999 Miscellaneous and Specialty Retail Stores (CBD merchants are typically assigned 5999/5499/5912 at acquirer discretion; Trustpilot categorizes the store as 'Vitamin and Supplements Store')",
+   "product_categories": [
+    "CBD gummies",
+    "CBD oils/tinctures",
+    "CBD soft gel capsules",
+    "CBD topicals (cream, balm, cooling gel)",
+    "CBN and CBG products",
+    "Delta-9 THC gummies",
+    "Functional mushroom gummies",
+    "CBD for dogs (oils, chews)"
+   ]
+  },
+  "website_checks": [
+   {
+    "check": "refund_policy",
+    "detail": "30-day customer satisfaction guarantee from delivery; refunds to original payment method; exclusions for final-sale items, digital gift cards and shipping costs",
+    "result": "present",
+    "source_url": "https://www.charlottesweb.com/pages/return-policy"
+   },
+   {
+    "check": "shipping_policy",
+    "detail": "Ground $8.99 (free over $75 and on all subscription orders), 2nd Day Air $12.99, Next Day $22.99; ships contiguous US plus AK/HI; THC-product state exclusions stated",
+    "result": "present",
+    "source_url": "https://charlottesweb.com/policies/shipping-policy"
+   },
+   {
+    "check": "terms_of_service",
+    "detail": "Terms & Conditions effective October 12, 2018; Colorado governing law; JAMS mediation/arbitration in Denver with class-action waiver",
+    "result": "present",
+    "source_url": "https://www.charlottesweb.com/pages/terms-and-conditions"
+   },
+   {
+    "check": "privacy_policy",
+    "detail": "Full privacy policy with state privacy rights, appeals process and contact section",
+    "result": "present",
+    "source_url": "https://www.charlottesweb.com/pages/privacy-policy"
+   },
+   {
+    "check": "contact_email",
+    "detail": "support@charlottesweb.com (subscription policy contact); customercare@charlottesweb.com (Trustpilot profile); privacy@charlottesweb.com (privacy policy)",
+    "result": "present",
+    "source_url": "https://www.charlottesweb.com/policies/subscription-policy"
+   },
+   {
+    "check": "contact_phone",
+    "detail": "Customer Care 1-855-790-8169",
+    "result": "present",
+    "source_url": "https://www.charlottesweb.com/pages/frequently-asked-questions"
+   },
+   {
+    "check": "legal_entity_disclosed",
+    "detail": "Terms state the site 'IS PROVIDED BY CHARLOTTE'S WEB, INC., ITS AFFILIATES OR AGENTS'; card descriptor 'CW BOTANICALS'; processors NMI and Recharge named",
+    "result": "present",
+    "source_url": "https://www.charlottesweb.com/pages/terms-and-conditions"
+   },
+   {
+    "check": "business_address",
+    "detail": "Charlotte's Web, Inc., 700 Tech Court, Louisville, CO 80027 (Privacy Policy Section 14)",
+    "result": "present",
+    "source_url": "https://www.charlottesweb.com/pages/privacy-policy"
+   },
+   {
+    "check": "prices_displayed",
+    "detail": "USD prices shown on product cards (e.g., $19.99–$214.99); cart shows 'Spend $75 USD more for FREE shipping'",
+    "result": "present",
+    "source_url": "https://www.charlottesweb.com/collections/all"
+   },
+   {
+    "check": "https",
+    "detail": "Site, policies and checkout all served over HTTPS; privacy policy describes SSL/AES-256 encryption on the store",
+    "result": "present",
+    "source_url": "https://www.charlottesweb.com/"
+   },
+   {
+    "check": "subscription_terms_disclosed",
+    "detail": "Subscription policy discloses 'Cancel any time prior to the next billing cycle'; card stored for recurring orders; Apple Pay/Google Pay not accepted for subscriptions",
+    "result": "present",
+    "source_url": "https://www.charlottesweb.com/policies/subscription-policy"
+   }
+  ],
+  "checked_no_finding": [
+   {
+    "result": "No warning letter to the current operating entities found; the 2017 letter was issued to predecessor Stanley Brothers Social Enterprises, LLC d/b/a CW Botanicals/CW Hemp",
+    "looked_for": "FDA warning letters to Charlotte's Web, Inc. or Charlotte's Web Holdings, Inc. after 2018",
+    "where_checked": "FDA warning letters database and web search (sq_fda)"
+   },
+   {
+    "result": "No FTC action against the merchant found",
+    "looked_for": "FTC enforcement action against Charlotte's Web or its operator",
+    "where_checked": "Web search of FTC actions on CBD companies (sq_ftc_court)"
+   },
+   {
+    "result": "No attorney general action against the merchant found",
+    "looked_for": "State attorney general action against Charlotte's Web",
+    "where_checked": "Web search of state AG actions on CBD companies (sq_ftc_court)"
+   },
+   {
+    "result": "No termination reported; the site's terms disclose active card acceptance via NMI and Recharge with descriptor 'CW BOTANICALS'",
+    "looked_for": "Card-network or processor termination reported in the press for Charlotte's Web",
+    "where_checked": "Web news search (sq_ftc_court, sq_fda)"
+   },
+   {
+    "result": "BBB shows Charlotte's Web Inc. incorporated 8/30/2018 in the US; no registry number published for the operating entity (SEC CIK 0001750155 belongs to parent Charlotte's Web Holdings, Inc.)",
+    "looked_for": "State registry filing number for operating entity Charlotte's Web, Inc.",
+    "where_checked": "BBB profile and web search; Colorado Secretary of State not retrievable in this run"
+   }
+  ],
+  "namesakes_excluded": 4,
+  "regulatory_actions": [
+   {
+    "date": "2017-10-31",
+    "action": "FDA warning letter no. 490089 to Stanley Brothers Social Enterprises, LLC d/b/a CW Botanicals and CW Hemp (the Charlotte's Web brand, sold at cwhemp.com): unapproved new drugs and misbranding for disease-treatment claims (cancer, diabetes, autism, CTE) on cwhemp.com and social media",
+    "status": "closed",
+    "authority": "FDA (Los Angeles District Office)",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/stanley-brothers-social-enterprises-llc-490089-10312017"
+   },
+   {
+    "date": null,
+    "action": "FDA published an objection rejecting Charlotte's Web Holdings, Inc.'s New Dietary Ingredient (NDI) application for full-spectrum hemp extract (submitted 2021-03-31), citing concerns about the adequacy of safety evidence; the company stated it does not impact existing business operations",
+    "status": "closed",
+    "authority": "FDA",
+    "source_url": "https://ritterspencer.com/fda-rejects-charlottes-webs-application-for-cbd-as-a-dietary-suppleme/"
+   },
+   {
+    "date": "2019-11-30",
+    "action": "McCarthy v. Charlotte's Web Holdings, Inc. (5:19-cv-07836, N.D. Cal.): consumer class action alleging CBD products mislabeled as dietary supplements and 'illegal to sell' under federal law; voluntarily dismissed without prejudice by the plaintiff on 2020-03-20",
+    "status": "closed",
+    "authority": "US District Court, N.D. California",
+    "source_url": "https://www.classaction.org/news/charlottes-web-cv-sciences-facing-lawsuits-over-mislabeled-cbd-dietary-supplements"
+   },
+   {
+    "date": "2020-01-17",
+    "action": "Benson et al. v. Charlotte's Web Holdings, Inc. (1:20-cv-00418, N.D. Ill.): false-advertising class action alleging hemp extract content overstated in CBD creams (labeled 750mg; independent testing allegedly found 177.5–347.9mg cannabinoids); no resolution found in public sources",
+    "status": "alleged",
+    "authority": "US District Court, N.D. Illinois",
+    "source_url": "https://www.classaction.org/news/charlottes-web-overstated-amount-of-hemp-extract-in-cbd-creams-class-action-claims"
+   }
+  ],
+  "restricted_categories": [
+   {
+    "level": "restricted",
+    "category": "CBD and hemp",
+    "evidence": "Full-spectrum CBD gummies, oils, soft gels and creams 'featuring naturally occurring hemp cannabinoids, including THC'; FDA supplement disclaimer in footer; card descriptor 'CW BOTANICALS'; parent 10-K: 'As a marijuana/cannabis related business, the Company may have difficulty accessing banking services'",
+    "source_url": "https://www.charlottesweb.com/collections/full-spectrum-cbd"
+   },
+   {
+    "level": "high_risk",
+    "category": "Delta-9 THC ingestibles (hemp-derived THC)",
+    "evidence": "Knockout Extra-Strength THC Gummies sold on site; Brightside low-dose THC gummies launched May 2026; 21+ age gates in AL/MN/TN and state shipping exclusions for THC products",
+    "source_url": "https://www.charlottesweb.com/pages/reviews"
+   },
+   {
+    "level": "restricted",
+    "category": "Nutraceuticals and supplements with health claims",
+    "evidence": "Cannabinoid and functional-mushroom products marketed for sleep support, calm & stress, focus, energy & recovery and daily wellness; FDA disclaimer present ('These statements have not been evaluated by the Food and Drug Administration')",
+    "source_url": "https://www.charlottesweb.com/collections/gummies"
+   },
+   {
+    "level": "high_risk",
+    "category": "Subscription / negative option (auto-renewal)",
+    "evidence": "'Subscribe & Save' recurring orders at 25% off first order / 20% thereafter; card stored for recurring orders; Apple Pay/Google Pay not accepted for subscription purchases",
+    "source_url": "https://www.charlottesweb.com/policies/subscription-policy"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "url": "https://www.bbb.org/us/co/louisville/profile/health-products/charlottes-web-inc-1296-90245457",
+   "title": "Charlotte's Web Inc. | BBB Business Profile"
+  },
+  {
+   "url": "https://www.bbb.org/us/co/louisville/profile/health-products/charlottes-web-inc-1296-90245457/complaints",
+   "title": "Charlotte's Web Inc. | BBB Complaints | Better Business Bureau"
+  },
+  {
+   "url": "https://www.trustpilot.com/review/www.charlottesweb.com?page=2",
+   "title": "Charlotte's Web Reviews | 2 of 4 - Trustpilot"
+  },
+  {
+   "url": "https://ca.trustpilot.com/review/www.charlottesweb.com",
+   "title": "Charlotte's Web Reviews - Trustpilot"
+  },
+  {
+   "url": "https://www.charlottesweb.com/pages/reviews",
+   "title": "Reviews - Charlotte's Web CBD"
+  },
+  {
+   "url": "https://www.charlottesweb.com/pages/return-policy",
+   "title": "Return Policy - Charlotte's Web CBD"
+  },
+  {
+   "url": "https://charlottesweb.com/policies/shipping-policy",
+   "title": "https://charlottesweb.com/policies/shipping-policy"
+  },
+  {
+   "url": "https://www.charlottesweb.com/pages/terms-and-conditions",
+   "title": "Terms and Conditions - Charlotte's Web CBD"
+  },
+  {
+   "url": "https://www.charlottesweb.com/pages/privacy-policy",
+   "title": "Privacy Policy – Charlotte's Web CBD & Botanicals"
+  },
+  {
+   "url": "https://www.charlottesweb.com/policies/subscription-policy",
+   "title": "Cancellation policy - Charlotte's Web CBD"
+  },
+  {
+   "url": "https://www.charlottesweb.com/pages/frequently-asked-questions",
+   "title": "Frequently Asked Questions - Charlotte's Web CBD"
+  },
+  {
+   "url": "https://www.charlottesweb.com/collections/all",
+   "title": "All CBD, Mushroom & Botanical Products | Charlotte's Web™"
+  },
+  {
+   "url": "https://www.charlottesweb.com/collections/full-spectrum-cbd",
+   "title": "Full-Spectrum CBD Gummies, Oils & Topicals | Charlotte's Web™"
+  },
+  {
+   "url": "https://www.charlottesweb.com/",
+   "title": "Charlotte's Web™ CBD, The World's Most Trusted Hemp Extract™"
+  },
+  {
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/stanley-brothers-social-enterprises-llc-490089-10312017",
+   "title": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/stanley-brothers-social-enterprises-llc-490089-10312017"
+  },
+  {
+   "url": "https://ritterspencer.com/fda-rejects-charlottes-webs-application-for-cbd-as-a-dietary-suppleme/",
+   "title": "FDA Rejects Charlotte's Web's Application for Their CBD Oil"
+  },
+  {
+   "url": "https://www.classaction.org/news/charlottes-web-cv-sciences-facing-lawsuits-over-mislabeled-cbd-dietary-supplements",
+   "title": "https://www.classaction.org/news/charlottes-web-cv-sciences-facing-lawsuits-over-mislabeled-cbd-dietary-supplements"
+  },
+  {
+   "url": "https://www.classaction.org/news/charlottes-web-overstated-amount-of-hemp-extract-in-cbd-creams-class-action-claims",
+   "title": "https://www.classaction.org/news/charlottes-web-overstated-amount-of-hemp-extract-in-cbd-creams-class-action-claims"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1750155/000175015525000006/cweb-20241231.htm",
+   "title": "cweb-20241231 - SEC.gov"
+  },
+  {
+   "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/otc-cwbh.f/charlottes-web-holdings/management",
+   "title": "Charlotte's Web Holdings Management - Simply Wall St"
+  },
+  {
+   "url": "https://www.charlottesweb.com/collections/gummies",
+   "title": "CBD Gummies & Functional Mushroom Gummies | Charlotte's Web™"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1750155/000175015524000028/charlotteswebholdingsincfo.htm",
+   "title": "Document - SEC.gov"
+  },
+  {
+   "url": "https://rdap.verisign.com/com/v1/domain/charlottesweb.com",
+   "title": "https://rdap.verisign.com/com/v1/domain/charlottesweb.com"
+  }
+ ],
+ "id": "merchant_charlottesweb"
+}

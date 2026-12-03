@@ -1,0 +1,401 @@
+{
+ "agent": "fin-kyb-verification",
+ "input": "Verify Chime Financial, Inc. (chime.com), US, for KYB onboarding: state of incorporation, SEC CIK, headquarters, listing, and which banks hold its customers' deposits.",
+ "effort": "high",
+ "started": "2026-12-02T00:22:09",
+ "status": "completed",
+ "seconds": 529,
+ "cost_usd": 0.5,
+ "output": {
+  "checks": [
+   {
+    "field": "registry_number",
+    "result": "verified",
+    "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001795586",
+    "found_value": "EIN 46-0925388; SEC Commission File No. 001-42693; CIK 0001795586",
+    "input_value": null
+   },
+   {
+    "field": "status",
+    "result": "verified",
+    "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001795586",
+    "found_value": "Active SEC registrant: 274 EDGAR filings since December 6, 2019; 10-K FY2025 filed 2026-03-06, 10-Q Q3 2026 filed 2026-11-05, latest Form 144 dated 2026-12-01",
+    "input_value": null
+   },
+   {
+    "field": "incorporation_date",
+    "result": "verified",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000162828025025059/exhibit32-sx1.htm",
+    "found_value": "Originally incorporated pursuant to the Delaware General Corporation Law on August 20, 2012 under the name 1debit, Inc.",
+    "input_value": null
+   },
+   {
+    "field": "registered_address",
+    "result": "verified",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000162828025025059/exhibit32-sx1.htm",
+    "found_value": "108 W. 13th Street, Suite 100, Wilmington, DE 19801, County of New Castle (Delaware registered office; registered agent Vcorp Agent Services, Inc.)",
+    "input_value": null
+   },
+   {
+    "field": "operating_address",
+    "result": "verified",
+    "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001795586",
+    "found_value": "101 CALIFORNIA STREET, SUITE 500, SAN FRANCISCO, CA, 94111 (principal executive offices; telephone 844-244-6363)",
+    "input_value": null
+   },
+   {
+    "field": "officer",
+    "result": "verified",
+    "source_url": "https://investors.chime.com/static-files/6c97aef0-8188-4361-b375-957ff7d51e70",
+    "found_value": "Board of seven directors per DEF 14A: Christopher Britt (CEO, Co-Founder, Chairman), Shawn Carolan, James Dunne, Susan Decker, Ryan King, James M.P. Feuille, Cynthia Marshall",
+    "input_value": null
+   },
+   {
+    "field": "beneficial_owner",
+    "result": "verified",
+    "source_url": "https://app.edgar.tools/companies/CHYM",
+    "found_value": "Passive 13G filers: Dst Global Advisors LTD 10.2% (13G/A filed Nov 13, 2026); Menlo Ventures XIV, L.P. 1% (13G/A Nov 6, 2026) and 2% (13G Aug 10, 2026)",
+    "input_value": null
+   },
+   {
+    "field": "license",
+    "result": "verified",
+    "source_url": "https://www.chime.com/policies/chime/licenses/",
+    "found_value": "Chime Capital, LLC NMLS ID 2316451 (lending entity, Delaware LLC, 101 California St Suite 500, SF) and Chime Payments, Inc. NMLS ID 2538752 (money transmission), with multi-state license lists",
+    "input_value": null
+   },
+   {
+    "field": "lei",
+    "result": "not_found",
+    "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001795586",
+    "found_value": null,
+    "input_value": null
+   },
+   {
+    "field": "other",
+    "result": "verified",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558625000009/chym-20250630.htm",
+    "found_value": "Class A common stock, $0.0001 par value, trading symbol CHYM, registered on The Nasdaq Stock Market LLC under Section 12(b); Commission File No. 001-42693; IPO priced June 2025",
+    "input_value": null
+   },
+   {
+    "field": "other",
+    "result": "verified",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000162828025025059/chimefinancialinc-sx1wq1da.htm",
+    "found_value": "Deposit banks: Chime is a technology company, not a bank; \"Our bank partners today are The Bancorp Bank, N.A. and Stride Bank, N.A.\" — Members FDIC; FDIC-insured accounts are provided by the bank partners",
+    "input_value": null
+   },
+   {
+    "field": "other",
+    "result": "verified",
+    "source_url": "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/4091",
+    "found_value": "Stride Bank, National Association — FDIC Cert 4091, established 1913, FDIC-insured since 1934, national bank regulated by the OCC, status active as of 2026-12-01",
+    "input_value": null
+   },
+   {
+    "field": "domain_ownership",
+    "result": "verified",
+    "source_url": "https://www.nasdaq.com/market-activity/stocks/chym",
+    "found_value": "Nasdaq company profile for Chime Financial, Inc. lists website https://www.chime.com; chime.com pages state the trademark is a Registered Trademark of Chime Financial, Inc.",
+    "input_value": "chime.com"
+   },
+   {
+    "field": "legal_name",
+    "result": "verified",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000162828025025059/chimefinancialinc-sx1wq1da.htm",
+    "found_value": "Chime Financial, Inc. (exact name of registrant as specified in its charter)",
+    "input_value": null
+   }
+  ],
+  "entity": {
+   "lei": null,
+   "status": "Active — Delaware corporation and current SEC registrant (filings through 2026-12-01)",
+   "legal_form": "Corporation (Delaware corporation, dual-class public company)",
+   "legal_name": "Chime Financial, Inc.",
+   "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001795586",
+   "jurisdiction": "United States — State of Delaware",
+   "registry_name": "Delaware Division of Corporations (state of incorporation and registered office verified from the certificate of incorporation filed with the SEC)",
+   "previous_names": [
+    "1debit, Inc."
+   ],
+   "registry_number": "EIN 46-0925388 (SEC Commission File No. 001-42693; Delaware file number not publicly displayed)",
+   "incorporation_date": "2012-08-20",
+   "registered_address": "108 W. 13th Street, Suite 100, Wilmington, DE 19801 (Delaware registered office; agent Vcorp Agent Services, Inc.)"
+  },
+  "licenses": [
+   {
+    "status": "Listed as active on the company's license disclosure page (full list at nmlsconsumeraccess.org)",
+    "reference": "Chime Capital, LLC NMLS ID 2316451; Chime Payments, Inc. NMLS ID 2538752",
+    "regulator": "NMLS (State Regulatory Registry) / state regulators",
+    "source_url": "https://www.chime.com/policies/chime/licenses/",
+    "license_type": "Consumer lending and money-transmission state licenses: Chime Capital, LLC (lending; e.g. California Income Based Advances Provider, Colorado Supervised Lender, Texas Regulated Lender) and Chime Payments, Inc. (money transmitter in ~40 states)"
+   },
+   {
+    "status": "Active, first registered 2025-10-31 (register address 101 California Street Suite 500, San Francisco, 94111)",
+    "reference": null,
+    "regulator": "FinCEN",
+    "source_url": "https://elucidate.co/directory/chime-payments-inc/954ec9075ccd",
+    "license_type": "MSB registration — money transmitter/remittance (Chime Payments, Inc.)"
+   }
+  ],
+  "officers": [
+   {
+    "name": "Christopher Britt",
+    "role": "Chief Executive Officer, Co-Founder, and Chairman (director since 2012)",
+    "source_url": "https://investors.chime.com/static-files/6c97aef0-8188-4361-b375-957ff7d51e70",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Ryan King",
+    "role": "Co-Founder and Director (director since 2019)",
+    "source_url": "https://investors.chime.com/static-files/6c97aef0-8188-4361-b375-957ff7d51e70",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Shawn Carolan",
+    "role": "Director (director since 2018; Class I nominee)",
+    "source_url": "https://investors.chime.com/static-files/6c97aef0-8188-4361-b375-957ff7d51e70",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "James Dunne",
+    "role": "Director (director since 2021; Class I nominee)",
+    "source_url": "https://investors.chime.com/static-files/6c97aef0-8188-4361-b375-957ff7d51e70",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Susan Decker",
+    "role": "Director (director since 2021)",
+    "source_url": "https://investors.chime.com/static-files/6c97aef0-8188-4361-b375-957ff7d51e70",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "James M.P. Feuille",
+    "role": "Director (director since 2014; lead independent director)",
+    "source_url": "https://investors.chime.com/static-files/6c97aef0-8188-4361-b375-957ff7d51e70",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Cynthia Marshall",
+    "role": "Director (director since 2021)",
+    "source_url": "https://investors.chime.com/static-files/6c97aef0-8188-4361-b375-957ff7d51e70",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Mark Troughton",
+    "role": "President and Interim CFO",
+    "source_url": "https://www.chime.com/about-us/",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Janelle Sallenave",
+    "role": "Chief Operating Officer",
+    "source_url": "https://www.chime.com/about-us/",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Jeff Currier",
+    "role": "Chief Technology Officer",
+    "source_url": "https://www.chime.com/about-us/",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Vineet Mehra",
+    "role": "Chief Growth Officer",
+    "source_url": "https://www.chime.com/about-us/",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Jennifer Kuperman",
+    "role": "Chief Corporate Affairs Officer",
+    "source_url": "https://www.chime.com/about-us/",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Adam Frankel",
+    "role": "General Counsel and Corporate Secretary",
+    "source_url": "https://investors.chime.com/static-files/0b7791ac-a653-41a2-87f8-44054abd21c4",
+    "nationality": null,
+    "appointed_date": null
+   },
+   {
+    "name": "Xiongwen Rui",
+    "role": "Chief Risk Officer",
+    "source_url": "https://www.chime.com/about-us/",
+    "nationality": null,
+    "appointed_date": null
+   }
+  ],
+  "bottom_line": {
+   "missing": [
+    "Delaware registry number / file number for Chime Financial, Inc. (Delaware ICIS does not expose it on the public pages retrieved)",
+    "LEI — none found on GLEIF-linked lookups or SEC EDGAR (LEI field blank)",
+    "Individual beneficial owners — US registers do not publish individual ownership; only passive 13G institutional filers could be identified"
+   ],
+   "summary": "Chime Financial, Inc. is an active Delaware corporation (incorporated 2012-08-20 as 1debit, Inc.), SEC registrant CIK 0001795586 / File No. 001-42693, headquartered at 101 California Street, Suite 500, San Francisco, CA 94111, and listed on Nasdaq under CHYM (Class A; IPO June 2025). Name, domain (chime.com), state of incorporation, CIK/EIN, headquarters and listing all matched SEC records. Chime is a financial technology company, not a bank: customers' deposits are held with FDIC-insured program banks The Bancorp Bank, N.A. and Stride Bank, N.A., and Chime agreed on 2026-09-08 to acquire Stride Bank's parent (Central Service Corporation) for $590 million, pending OCC and Federal Reserve approval, after which Stride becomes Chime Bank, N.A.",
+   "verdict": "verified",
+   "red_flags": [
+    "Delaware ICIS registry record and file number were not directly readable (form-based search); incorporation verified from the SEC-filed certificate of incorporation instead",
+    "No LEI registered for Chime Financial, Inc. on GLEIF-linked lookups or SEC EDGAR",
+    "Pending bank acquisition: Chime to become a bank holding company upon closing of the Stride/Central Service Corporation deal (announced 2026-09-08, expected close H1 2027, subject to OCC and Federal Reserve approval)",
+    "Dual-class structure (Class B 20 votes/share) concentrates voting power with co-founders"
+   ]
+  },
+  "related_entities": [
+   {
+    "name": "Chime Capital, LLC",
+    "relation": "subsidiary",
+    "source_url": "https://www.chime.com/policies/chime/licenses/",
+    "registry_number": "NMLS ID 2316451 (Delaware LLC, principal place of business 101 California St, Suite 500, San Francisco, CA 94111)"
+   },
+   {
+    "name": "Chime Payments, Inc.",
+    "relation": "subsidiary",
+    "source_url": "https://www.chime.com/policies/chime/licenses/",
+    "registry_number": "NMLS ID 2538752"
+   },
+   {
+    "name": "Stride Bank, N.A. (FDIC-insured bank partner; acquisition agreement 2026-09-08 — to become Chime Bank, N.A., wholly owned subsidiary, on closing)",
+    "relation": "other",
+    "source_url": "https://www.chime.com/newsroom/chime-announces-agreement-to-acquire-stride-bank/",
+    "registry_number": "FDIC Cert 4091; OCC Charter Number 12044; LEI 549300O5WDIJU8S7OI05"
+   },
+   {
+    "name": "Central Service Corporation (Oklahoma corporation, parent holding company of Stride Bank, N.A.; $590 million cash acquisition target per Merger Agreement dated 2026-09-08; Merger Sub: Clocktower Merger Sub, Inc.)",
+    "relation": "other",
+    "source_url": "https://investors.chime.com/static-files/0b7791ac-a653-41a2-87f8-44054abd21c4",
+    "registry_number": null
+   },
+   {
+    "name": "1debit, Inc.",
+    "relation": "former_entity",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000162828025025059/exhibit32-sx1.htm",
+    "registry_number": null
+   }
+  ],
+  "beneficial_owners": [
+   {
+    "kind": "corporate",
+    "name": "Dst Global Advisors LTD",
+    "control": "10.2% (passive 13G/A filed 2026-11-13)",
+    "source_url": "https://app.edgar.tools/companies/CHYM",
+    "notified_date": "2026-11-13"
+   },
+   {
+    "kind": "corporate",
+    "name": "Menlo Ventures XIV, L.P.",
+    "control": "1% (passive 13G/A filed 2026-11-06); 2% disclosed on 13G filed 2026-08-10",
+    "source_url": "https://app.edgar.tools/companies/CHYM",
+    "notified_date": "2026-11-06"
+   }
+  ],
+  "checked_no_finding": [
+   {
+    "result": "No LEI found for Chime Financial, Inc.",
+    "looked_for": "LEI for Chime Financial, Inc.",
+    "where_checked": "SEC EDGAR entity landing page (LEI field blank); api.gleif.org GLEIF API (requests timed out); lei-lookup.com and rapidlei.com LEI records (only namesakes: CHIMES FUND 0762 L.P., Citigroup Inc.)"
+   },
+   {
+    "result": "Delaware registry page not directly retrieved; no Delaware file number obtained — incorporation facts corroborated by SEC-filed charter",
+    "looked_for": "Delaware Division of Corporations entity record and Delaware file number",
+    "where_checked": "Delaware ICIS public search (form-based portal, not directly retrievable); state of incorporation, registered office and agent instead verified from the Amended and Restated Certificate of Incorporation filed with the SEC and from the EDGAR company header (state of incorporation DE)"
+   },
+   {
+    "result": "Regulator page not read directly; company-published NMLS IDs 2316451 and 2538752 with multi-state license lists used instead",
+    "looked_for": "NMLS Consumer Access license records for Chime Capital, LLC and Chime Payments, Inc.",
+    "where_checked": "nmlsconsumeraccess.org (form-based portal not directly read); NMLS IDs and state license lists read from Chime's own license disclosure page, which points to nmlsconsumeraccess.org for the full list"
+   },
+   {
+    "result": "FDIC record not retrieved; program-bank status corroborated by SEC filing and company disclosures",
+    "looked_for": "FDIC BankFind record for The Bancorp Bank, N.A. (program bank #1)",
+    "where_checked": "banks.data.fdic.gov API (request timed out); Bancorp's status as FDIC-insured program bank instead verified from Chime's S-1 and chime.com disclosures (\"The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC\")"
+   },
+   {
+    "result": "No public individual-ownership register exists in the US; only passive 13G institutional holders (Dst Global Advisors LTD 10.2%, Menlo Ventures XIV, L.P. 1-2%) disclosed",
+    "looked_for": "Individual persons with significant control / individual beneficial owners",
+    "where_checked": "US state registers (US states do not publish corporate ownership) and SEC EDGAR 13D/13G filers for CIK 0001795586"
+   },
+   {
+    "result": "No FinCEN MSB record for Chime Financial, Inc. itself; subsidiary Chime Payments, Inc. is the registered MSB",
+    "looked_for": "FinCEN MSB registration for Chime Financial, Inc. itself",
+    "where_checked": "MSB registrant records: Chime Financial, Inc. has no MSB registration found; the FinCEN MSB registration is held by subsidiary Chime Payments, Inc. (money remittance, active, first registered 2025-10-31)"
+   }
+  ],
+  "namesakes_excluded": 2
+ },
+ "sources": [
+  {
+   "url": "https://www.sec.gov/edgar/browse/?CIK=0001795586",
+   "title": "Chime Financial, Inc. CHYM on Nasdaq - EDGAR Entity Landing Page"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1795586/000162828025025059/exhibit32-sx1.htm",
+   "title": "amended and restated certificate of incorporation - SEC.gov"
+  },
+  {
+   "url": "https://investors.chime.com/static-files/6c97aef0-8188-4361-b375-957ff7d51e70",
+   "title": "Form DEF 14A for Chime Financial INC filed 04/17/2026"
+  },
+  {
+   "url": "https://app.edgar.tools/companies/CHYM",
+   "title": "Chime Financial, Inc. (CHYM) SEC EDGAR Filings, CIK 0001795586"
+  },
+  {
+   "url": "https://www.chime.com/policies/chime/licenses/",
+   "title": "Chime Licenses & Related Disclosures"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558625000009/chym-20250630.htm",
+   "title": "chym-20250630 - SEC.gov"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1795586/000162828025025059/chimefinancialinc-sx1wq1da.htm",
+   "title": "Chime S-1 - SEC.gov"
+  },
+  {
+   "url": "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/4091",
+   "title": "Stride Bank, National Association"
+  },
+  {
+   "url": "https://www.nasdaq.com/market-activity/stocks/chym",
+   "title": "Chime Financial, Inc. Class A Common Stock (CHYM) - Nasdaq"
+  },
+  {
+   "url": "https://elucidate.co/directory/chime-payments-inc-954ec9075ccd",
+   "title": "Chime Payments, Inc. · (FinCEN) · United States - Elucidate"
+  },
+  {
+   "url": "https://www.chime.com/about-us/",
+   "title": "About Us - Chime"
+  },
+  {
+   "url": "https://investors.chime.com/static-files/0b7791ac-a653-41a2-87f8-44054abd21c4",
+   "title": "Form 8-K for Chime Financial INC filed 09/08/2026"
+  },
+  {
+   "url": "https://www.chime.com/newsroom/chime-announces-agreement-to-acquire-stride-bank/",
+   "title": "Chime Announces Agreement to Acquire Stride Bank"
+  },
+  {
+   "url": "https://elucidate.co/directory/chime-inc-5463e8924f0b",
+   "title": "Chime Inc. · MSB (FINTRAC) · Canada - Elucidate"
+  },
+  {
+   "url": "https://rapidlei.com/lei-record/549300AAROI56QXHOE50/",
+   "title": "CHIMES FUND 0762 L.P. - LEI: 549300AAROI56QXHOE50"
+  }
+ ],
+ "id": "kyb_chime"
+}

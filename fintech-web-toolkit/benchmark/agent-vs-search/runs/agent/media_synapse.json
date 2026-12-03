@@ -1,0 +1,416 @@
+{
+ "agent": "fin-adverse-media",
+ "input": "Screen Synapse Financial Technologies, Inc. (synapsefi.com, US) for news and adverse media since 2024-01-01.",
+ "effort": "high",
+ "started": "2026-12-02T00:22:09",
+ "status": "completed",
+ "seconds": 777,
+ "cost_usd": 0.5,
+ "output": {
+  "entity": {
+   "name": "Synapse Financial Technologies, Inc.",
+   "domain": "synapsefi.com",
+   "country": "US",
+   "identifiers": "Delaware corporation; principal place of business Woodland Hills, California; Chapter 11 Case No. 1:24-bk-10646-MB (U.S. Bankruptcy Court, Central District of California)"
+  },
+  "events": [
+   {
+    "key": "synapse_creditor_receivership_motion_2026_09",
+    "date": "2026-09-27",
+    "amount": null,
+    "status": "open",
+    "category": "insolvency_or_financial_distress",
+    "headline": "Headline only: Synapse creditor seeks receivership over the defunct company's bankruptcy estate (Fintech Business Weekly, paywalled)",
+    "severity": "medium",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://fintechbusinessweekly.substack.com/p/bridge-lead-leverage-earthquake-sanctions",
+    "entity_match": "brand",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "cfpb_stipulated_judgment_2025_09",
+    "date": "2025-09-12",
+    "amount": "$1.00 civil money penalty",
+    "status": "resolved",
+    "category": "regulatory_enforcement",
+    "headline": "CFPB enforcement action: adversary proceeding filed 2025-08-21 alleging Synapse failed to maintain adequate records of consumer funds ($60-90M shortfall); stipulated final judgment entered 2025-09-12 with $1 civil money penalty, permanent injunction barring deposit-taking/payments activities and ban on selling customer information",
+    "severity": "high",
+    "authority": "CFPB; U.S. Bankruptcy Court, Central District of California (Adv. No. 1:25-ap-01052)",
+    "sentiment": "adverse",
+    "source_url": "https://www.consumerfinance.gov/enforcement/actions/synapse-financial-technologies-inc/",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "cfpb_penalty_fund_allocations_2025_2026",
+    "date": "2025-11-28",
+    "amount": "$46,248,291 (Nov 28, 2025) + $8,965,767 (May 29, 2026) allocated for Synapse victims",
+    "status": "open",
+    "category": "regulatory_enforcement",
+    "headline": "CFPB allocates about $55.2 million from its civil penalty fund for Synapse victims; as of September 2026 not yet paid out",
+    "severity": null,
+    "authority": "CFPB",
+    "sentiment": "neutral",
+    "source_url": "https://instnt.ai/resources/blog/after-synapse-who-owns-the-loss/",
+    "entity_match": "exact",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "synapse_ch11_case_dismissed_2025_11",
+    "date": "2025-11-12",
+    "amount": null,
+    "status": "resolved",
+    "category": "insolvency_or_financial_distress",
+    "headline": "Bankruptcy court dismisses Synapse's Chapter 11 case at trustee's request: estate was administratively insolvent, no viable bidders for assets",
+    "severity": "high",
+    "authority": "U.S. Bankruptcy Court, Central District of California (Judge Martin Barash)",
+    "sentiment": "adverse",
+    "source_url": "https://www.bankingdive.com/news/synapse-bankruptcy-case-tossed/805575/",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "yotta_v_evolve_dismissed_appealed_2026",
+    "date": "2026-02-18",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Yotta's fraud/negligence suit against Evolve Bank over Synapse-linked funds dismissed 2026-02-18 (Synapse a required bankruptcy party); Ninth Circuit appeal docketed 2026-03-13 (No. 26-1535)",
+    "severity": "medium",
+    "authority": "N.D. Cal. No. 3:24-cv-06456; 9th Cir. No. 26-1535",
+    "sentiment": "adverse",
+    "source_url": "https://www.offitkurman.com/offit-kurman-blogs/synapse-collapse-baas-litigation-risk",
+    "entity_match": "related",
+    "evidence_grade": "repeated_press"
+   },
+   {
+    "key": "evolve_reconciliation_irregularities_2026_01",
+    "date": "2026-01-08",
+    "amount": null,
+    "status": "open",
+    "category": "insolvency_or_financial_distress",
+    "headline": "Forensic review (Ankura) uncovers further irregularities in Synapse ledgers, including more end users migrated to Synapse Brokerage than disclosed; Evolve announces additional distributions 607 days after the May 2024 freeze",
+    "severity": "medium",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://fintechbusinessweekly.substack.com/p/evolve-exec-pleads-the-fifth-in-missing",
+    "entity_match": "related",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "senate_letter_synapse_aware_2025_04",
+    "date": "2025-04-22",
+    "amount": null,
+    "status": "alleged",
+    "category": "other",
+    "headline": "Sen. Warren, Baldwin, Wyden and Fetterman letter to Fed Chair Bowman alleges Synapse staff knew of missing customer funds as early as 2023 and spent months calculating the deficit without notifying customers",
+    "severity": "medium",
+    "authority": "U.S. Senate Banking Committee Democrats",
+    "sentiment": "adverse",
+    "source_url": "https://www.banking.senate.gov/imo/media/doc/Warren%20et%20al%20letter%20to%20Bowman%20about%20Evolve.pdf",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "trustee_fourteenth_status_report_2025_01",
+    "date": "2025-01-08",
+    "amount": "$65-95 million missing",
+    "status": "open",
+    "category": "insolvency_or_financial_distress",
+    "headline": "Trustee's Fourteenth Status Report: $65-95 million in customer funds still missing from Synapse's accounts at Evolve Bank and other partner banks",
+    "severity": "high",
+    "authority": "U.S. Bankruptcy Court, Central District of California",
+    "sentiment": "adverse",
+    "source_url": "https://www.banking.senate.gov/imo/media/doc/Warren%20et%20al%20letter%20to%20Bowman%20about%20Evolve.pdf",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "doj_criminal_investigation_2025",
+    "date": "2025-03-07",
+    "amount": null,
+    "status": "open",
+    "category": "fraud_or_financial_crime",
+    "headline": "DOJ criminal investigation / federal grand jury proceeding reported into the Synapse collapse (grand jury activity dating to at least October 2024; former controller subpoenaed); no charges filed",
+    "severity": "medium",
+    "authority": "U.S. Department of Justice",
+    "sentiment": "adverse",
+    "source_url": "https://fortune.com/2025/03/07/synapse-evolve-mercury-bankruptcy-lawsuits/",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "mercury_synapse_litigation",
+    "date": "2025-03-07",
+    "amount": "Mercury claim $30 million; Synapse counterclaim $36 million",
+    "status": "open",
+    "category": "litigation",
+    "headline": "Mercury sued Synapse for $30 million in withheld revenue; Synapse countersued Mercury for more than $36 million over funds taken during migration",
+    "severity": "medium",
+    "authority": "Arbitration / federal court",
+    "sentiment": "adverse",
+    "source_url": "https://fortune.com/2025/03/07/synapse-evolve-mercury-bankruptcy-lawsuits/",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "end_user_class_actions_partner_banks_2024_11",
+    "date": "2024-11-22",
+    "amount": null,
+    "status": "open",
+    "category": "litigation",
+    "headline": "Yotta and Juno customers sue Synapse's four partner banks (Margul v. Evolve Bank & Trust, D. Colo. No. 1:24-cv-03259); second suit (Justus, W.D. Tenn., filed 2025-04-04) consolidated with it 2025-09-17; dispositive motions pending into 2026",
+    "severity": "medium",
+    "authority": "U.S. District Court, District of Colorado; W.D. Tennessee",
+    "sentiment": "adverse",
+    "source_url": "https://www.bankingdive.com/news/evolve-lineage-bank-face-lawsuit-over-missing-funds/744926/",
+    "entity_match": "related",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "trustee_shortfall_report_2024_06",
+    "date": "2024-06-07",
+    "amount": "$85 million shortfall; $265 million owed vs $180 million held",
+    "status": "open",
+    "category": "insolvency_or_financial_distress",
+    "headline": "Bankruptcy trustee Jelena McWilliams reports $85 million of customer savings missing: partner banks hold about $180 million against $265 million owed to 100,000+ customers (range later stated as $65-96 million)",
+    "severity": "high",
+    "authority": "U.S. Bankruptcy Court, Central District of California",
+    "sentiment": "adverse",
+    "source_url": "https://www.cnbc.com/2024/06/07/synapse-bankruptcy-trustee-85-million-of-customer-savings-is-missing.html",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "account_freeze_may_2024",
+    "date": "2024-05-11",
+    "amount": null,
+    "status": "open",
+    "category": "data_breach_or_outage",
+    "headline": "Synapse's dashboard system for Evolve Bank & Trust fails and daily general ledger reports stop; Evolve and Lineage Bank freeze end-user activity, locking 100,000+ consumers out of their funds; thousands still short as of 2026",
+    "severity": "high",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://files.consumerfinance.gov/f/documents/cfpb_synapse-financial-technologies_complaint_2025-08.pdf",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "synapse_management_removal_2024_05",
+    "date": "2024-05-24",
+    "amount": null,
+    "status": "resolved",
+    "category": "leadership_change",
+    "headline": "Bankruptcy court removes Synapse management and appoints former FDIC Chair Jelena McWilliams as Chapter 11 trustee after U.S. Trustee cited gross mismanagement; Synapse's last employees terminated the same day",
+    "severity": "high",
+    "authority": "U.S. Bankruptcy Court, Central District of California (Judge Martin Barash); U.S. Trustee",
+    "sentiment": "adverse",
+    "source_url": "https://www.cravath.com/a/web/TuPGwDdX7zyWeATdGJCkc/9cXbw9/9890-287-06_20_2024-pacer287-main-document-012731-00001-central-district-of-california.pdf",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "tabapay_deal_collapse_2024_05",
+    "date": "2024-05-08",
+    "amount": "$9.7 million (terminated sale)",
+    "status": "resolved",
+    "category": "funding_or_ma",
+    "headline": "$9.7 million TabaPay acquisition of Synapse's assets collapses three weeks after announcement, leaving Synapse in Chapter 11 with no liquidity and no prospect of continuing operations",
+    "severity": "medium",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://prospect.org/2024/05/23/2024-05-23-fintech-fight-frozen-bank-accounts-synapse/",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "synapse_ch11_filing_2024_04",
+    "date": "2024-04-22",
+    "amount": null,
+    "status": "resolved",
+    "category": "insolvency_or_financial_distress",
+    "headline": "Synapse Financial Technologies, Inc. files voluntary Chapter 11 petition (Case No. 1:24-bk-10646-MB, U.S. Bankruptcy Court, Central District of California), freezing customer funds at partner banks",
+    "severity": "high",
+    "authority": "U.S. Bankruptcy Court, Central District of California",
+    "sentiment": "adverse",
+    "source_url": "https://www.cravath.com/a/web/TuPGwDdX7zyWeATdGJCkc/9cXbw9/9890-287-06_20_2024-pacer287-main-document-012731-00001-central-district-of-california.pdf",
+    "entity_match": "exact",
+    "evidence_grade": "primary_record"
+   },
+   {
+    "key": "synapse_layoffs_2023_10",
+    "date": "2023-10-06",
+    "amount": null,
+    "status": "historical",
+    "category": "layoffs",
+    "headline": "Synapse laid off 86 employees (about 40% of staff) in October 2023 after earlier cuts, following loss of largest customer Mercury",
+    "severity": "low",
+    "authority": null,
+    "sentiment": "adverse",
+    "source_url": "https://www.bankingdive.com/news/synapse-signs-deal-with-tabapay-files-for-bankruptcy/714217/",
+    "entity_match": "exact",
+    "evidence_grade": "original_press"
+   },
+   {
+    "key": "pathak_foundation_funding_2024_08",
+    "date": "2024-08-01",
+    "amount": "$11 million pre-seed",
+    "status": null,
+    "category": "funding_or_ma",
+    "headline": "Former Synapse co-founder/CEO Sankaet Pathak raises $11 million pre-seed for robotics startup Foundation (Tribe Capital among investors)",
+    "severity": null,
+    "authority": null,
+    "sentiment": "positive",
+    "source_url": "https://fortune.com/2025/03/07/synapse-evolve-mercury-bankruptcy-lawsuits/",
+    "entity_match": "related",
+    "evidence_grade": "repeated_press"
+   }
+  ],
+  "bottom_line": {
+   "window": "2024-01-01 to 2026-12-01",
+   "summary": "Synapse collapsed in 2024: a Chapter 11 filing (2024-04-22) was followed by removal of management for alleged gross mismanagement, the failure of a $9.7M TabaPay sale, and trustee reports that partner banks held roughly $180M against $265M owed to 100,000+ locked-out customers (a $65-96M shortfall). The CFPB brought an enforcement action in August 2025 - failure to maintain adequate records of consumer funds, $60-90M shortfall - resolved by a stipulated final judgment on 2025-09-12 ($1 civil money penalty, permanent injunction, ban on selling customer data), and by late 2026 the CFPB had allocated about $55.2M for victims that had not yet been paid out; the bankruptcy itself was dismissed as administratively insolvent in November 2025 and a creditor sought receivership in September 2026. A DOJ criminal investigation/grand jury has been reported with no charges filed, and consumer class actions against the partner banks continue. No sanctions listings in the US, UK, EU or UN.",
+   "risk_level": "high",
+   "most_material_event": "CFPB enforcement action over Synapse's failure to maintain adequate records of consumer funds ($60-90M shortfall), resolved by stipulated final judgment with $1 penalty and permanent injunction on 2025-09-12, after the collapse locked 100,000+ consumers out of up to $95M in funds"
+  },
+  "sanctions_screen": [
+   {
+    "list": "OFAC SDN and other OFAC-administered lists (Sanctions List Search, minimum match score 85)",
+    "detail": "Search for 'Synapse' returned 1 fuzzy result: OAO SNPS, 1 Astrakhanskaya st., Russia (RUSSIA-EO14024; UKRAINE-EO13662), match score 88 - a Russian entity, unrelated to Synapse Financial Technologies, Inc.; excluded",
+    "result": "name_match_excluded",
+    "source_url": "https://sanctionssearch.ofac.treas.gov/"
+   },
+   {
+    "list": "UK Sanctions List (FCDO data file, current publication)",
+    "detail": "Full UK Sanctions List CSV contains no entry matching 'Synapse' or 'Synaps' (any case); note: the legacy OFSI Consolidated List search tool closed and only covers designations up to 28 January 2026, with the UK Sanctions List now the authoritative source",
+    "result": "no_match",
+    "source_url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv"
+   },
+   {
+    "list": "EU consolidated sanctions list (EU Sanctions Map dataset)",
+    "detail": "No entry matching 'Synapse' in the EU Sanctions Map regime/data feed",
+    "result": "no_match",
+    "source_url": "https://www.sanctionsmap.eu/"
+   },
+   {
+    "list": "UN Security Council Consolidated List",
+    "detail": "UN consolidated list XML (733 individuals, 274 entities; last updated 20 November 2026) contains no entry matching 'Synapse' or 'Synaps'",
+    "result": "no_match",
+    "source_url": "https://scsanctions.un.org/resources/xml/en/consolidated.xml"
+   }
+  ],
+  "checked_no_finding": [
+   {
+    "result": "Only two routine X-17A-5 broker-dealer annual audit filings (2021, 2022, both pre-window) by subsidiary Synapse Brokerage LLC (CIK 0001340915); no filings by Synapse Financial Technologies, Inc. itself and no SEC litigation or enforcement records in the window",
+    "looked_for": "SEC filings, litigation releases or administrative proceedings naming Synapse Financial Technologies, Inc. (or its subsidiaries) in 2024-2026",
+    "where_checked": "SEC EDGAR full-text search (efts.sec.gov), phrase 'Synapse Financial'"
+   },
+   {
+    "result": "Tool has closed and only searches designations made up to 28 January 2026; the current UK Sanctions List data was checked instead, with no match",
+    "looked_for": "Synapse Financial Technologies on the OFSI Consolidated List search tool",
+    "where_checked": "OFSI Consolidated List search tool (sanctionssearchapp.ofsi.hmtreasury.gov.uk)"
+   },
+   {
+    "result": "One namesake identified and excluded: Synapse Group Inc. (672 F.3d 213, 3rd Cir. 2012), an unrelated direct-marketing company; no 2024-2026 events could be tied to any similarly named entity",
+    "looked_for": "News of insolvency, enforcement or litigation involving similarly named entities (Synapse Group Inc., Synapse Wireless, etc.) to guard against entity drift",
+    "where_checked": "CourtListener docket collections and collected press coverage"
+   }
+  ],
+  "namesakes_excluded": 1
+ },
+ "sources": [
+  {
+   "url": "https://fintechbusinessweekly.substack.com/p/bridge-lead-leverage-earthquake-sanctions",
+   "title": "Bridge, Lead Leverage Earthquake Sanctions Relief to Operate in ..."
+  },
+  {
+   "url": "https://www.consumerfinance.gov/enforcement/actions/synapse-financial-technologies-inc/",
+   "title": "Synapse Financial Technologies, Inc."
+  },
+  {
+   "url": "https://instnt.ai/resources/blog/after-synapse-who-owns-the-loss/",
+   "title": "After Synapse: Who Owns the Loss? - Instnt"
+  },
+  {
+   "url": "https://www.bankingdive.com/news/synapse-bankruptcy-case-tossed/805575/",
+   "title": "Synapse bankruptcy case tossed - Banking Dive"
+  },
+  {
+   "url": "https://www.offitkurman.com/offit-kurman-blogs/synapse-collapse-baas-litigation-risk",
+   "title": "What the Synapse Collapse Means for Banking-as-a-Service Risk"
+  },
+  {
+   "url": "https://fintechbusinessweekly.substack.com/p/evolve-exec-pleads-the-fifth-in-missing",
+   "title": "Evolve Exec Pleads The Fifth in Missing Money Case"
+  },
+  {
+   "url": "https://www.banking.senate.gov/imo/media/doc/Warren%20et%20al%20letter%20to%20Bowman%20about%20Evolve.pdf",
+   "title": "April 22, 2025 The Honorable Michelle Bowman Chair, Committee ..."
+  },
+  {
+   "url": "https://fortune.com/2025/03/07/synapse-evolve-mercury-bankruptcy-lawsuits/",
+   "title": "The spectacular Synapse collapse: The ugliest divorce in fintech left ..."
+  },
+  {
+   "url": "https://www.bankingdive.com/news/evolve-lineage-bank-face-lawsuit-over-missing-funds/744926/",
+   "title": "Evolve, Lineage Bank face lawsuit over missing funds"
+  },
+  {
+   "url": "https://www.cnbc.com/2024/06/07/synapse-bankruptcy-trustee-85-million-of-customer-savings-is-missing.html",
+   "title": "Synapse bankruptcy trustee says $85 million of customer savings is ..."
+  },
+  {
+   "url": "https://files.consumerfinance.gov/f/documents/cfpb_synapse-financial-technologies_complaint_2025-08.pdf",
+   "title": "1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 ..."
+  },
+  {
+   "url": "https://www.cravath.com/a/web/TuPGwDdX7zyWeATdGJCkc/9cXbw9/9890-287-06_20_2024-pacer287-main-document-012731-00001-central-district-of-california.pdf",
+   "title": "Case 1:24-bk-10646-MB Doc 287 Filed 06/20/24 Entered 06/20/24 ..."
+  },
+  {
+   "url": "https://prospect.org/2024/05/23/2024-05-23-fintech-fight-frozen-bank-accounts-synapse/",
+   "title": "Fintech Fight Leads to Hundreds of Thousands of Frozen Accounts"
+  },
+  {
+   "url": "https://www.bankingdive.com/news/synapse-signs-deal-with-tabapay-files-for-bankruptcy/714217/",
+   "title": "Synapse signs deal with TabaPay, files for bankruptcy - Banking Dive"
+  },
+  {
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "title": "Sanctions List Search"
+  },
+  {
+   "url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv",
+   "title": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv"
+  },
+  {
+   "url": "https://sanctionssearchapp.ofsi.hmtreasury.gov.uk/",
+   "title": "OFSI Consolidated List Search"
+  },
+  {
+   "url": "https://www.sanctionsmap.eu/api/v1/regime",
+   "title": "https://www.sanctionsmap.eu/api/v1/regime"
+  },
+  {
+   "url": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+   "title": "https://scsanctions.un.org/resources/xml/en/consolidated.xml"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22Synapse+Financial%22",
+   "title": "https://efts.sec.gov/LATEST/search-index?q=%22Synapse+Financial%22"
+  },
+  {
+   "url": "https://www.courtlistener.com/docket/69831364/authorities/doe-v-america-pac/",
+   "title": "Authorities for DOE v. AMERICA PAC, 2:25-cv-01691 - CourtListener"
+  },
+  {
+   "url": "https://files.consumerfinance.gov/f/documents/cfpb_synapse-fin-tech_stipulated-final-judgment-order_2025-09.pdf",
+   "title": "Case 1:25-ap-01052-MB Doc 4 Filed 09/12/25 Entered 09/12/25 16 ..."
+  },
+  {
+   "url": "https://forgeglobal.com/synapsefi_ipo/",
+   "title": "Synapse IPO Timeline and Financing Details - Forge Global"
+  }
+ ],
+ "id": "media_synapse"
+}

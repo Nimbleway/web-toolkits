@@ -1,0 +1,49 @@
+{
+ "input": "Screen Robinhood Markets, Inc. (robinhood.com, ticker HOOD, US) for news and adverse media since 2024-06-01.",
+ "seconds": 4.2,
+ "cost_usd": 0.005,
+ "answer": "News and adverse media since 2024-06-01 include earnings and operating updates, analyst actions, share price moves tied to crypto market swings, capital-structure activity, and regulatory items. Highlights: Robinhood held a shareholder/analyst call on June 26, 2024 and Q2 2024 earnings call on August 7, 2024 [1]; shares fell 8.7% premarket on Oct. 27, 2026 after Q3 revenue missed and crypto trading slowed, with equities transaction revenue at $121 million versus a $131 million consensus, and adjusted EPS $0.60 on $1.42B revenue [3]; multiple SEC filings were posted in late Oct. 2026, including Form 8-K and 40-APP/A [2]; stock moved on reports of a major Binance hack and disappointing results commentary [2]; and Robinhood reported October 2026 operating data with 28.9 million funded customers and $383.2B platform assets, plus Q3 2026 revenue of $1.4B with EPS down 16% [5]. Answer [1][2][3][5]",
+ "results": [
+  {
+   "title": "All Transcripts on Robinhood Markets, Inc. (HOOD)",
+   "url": "https://www.marketscreener.com/quote/stock/ROBINHOOD-MARKETS-INC-125228571/news-call-transcripts/"
+  },
+  {
+   "title": "Robinhood Markets Inc News - HOOD",
+   "url": "https://investorshub.advfn.com/stock-market/NASDAQ/robinhood-markets-HOOD/news"
+  },
+  {
+   "title": "Latest news about Robinhood Markets, Inc. - MarketScreener",
+   "url": "https://www.marketscreener.com/quote/stock/ROBINHOOD-MARKETS-INC-125228571/news/"
+  },
+  {
+   "title": "HOOD: Robinhood Markets, Inc. - Stock Price, Quote and News - CNBC",
+   "url": "https://www.cnbc.com/quotes/HOOD"
+  },
+  {
+   "title": "Robinhood Markets (HOOD) Stock News & Updates",
+   "url": "https://www.stocktitan.net/news/HOOD/"
+  },
+  {
+   "title": "Latest News about Robinhood Markets, Inc. - Class A Common Stock (Nasdaq:HOOD)",
+   "url": "https://markets.financialcontent.com/worldnow.katv/quote/news?ChannelType=NEWS&Symbol=NQ%3AHOOD&CurrentPage=16"
+  },
+  {
+   "title": "Robinhood Markets, Inc. Stock (HOOD) - Quote Nasdaq- MarketScreener",
+   "url": "https://www.marketscreener.com/quote/stock/ROBINHOOD-MARKETS-INC-125228571/"
+  },
+  {
+   "title": "FinancialContent - Latest News about Robinhood Markets, Inc. - Class A Common Stock (Nasdaq:HOOD)",
+   "url": "https://markets.financialcontent.com/stocks/quote/news?ChannelType=PRESSRELEASES&Symbol=NQ%3AHOOD"
+  },
+  {
+   "title": "Latest News about Robinhood Markets, Inc. - Class A Common Stock (Nasdaq:HOOD)",
+   "url": "https://index.businessinsurance.com/observerreporter/quote/news?Symbol=NQ%3AHOOD&ChannelType=NEWS&CurrentPage=8"
+  },
+  {
+   "title": "Robinhood Markets, Inc.: Official Announcements - Stock Market News",
+   "url": "https://www.marketscreener.com/quote/stock/ROBINHOOD-MARKETS-INC-125228571/news-press-releases/"
+  }
+ ],
+ "id": "media_robinhood"
+}

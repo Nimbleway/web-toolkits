@@ -5,7 +5,7 @@
     "email": "support@nimbleway.com"
   },
   "metadata": {
-    "description": "Nimble Web Toolkits: grouped agent skills for GTM research and hedge fund company research, each with the Nimble MCP server bundled"
+    "description": "Nimble Web Toolkits: grouped agent skills for GTM research, hedge fund company research and fintech risk and compliance, each with the Nimble MCP server bundled"
   },
   "plugins": [
     {
@@ -51,6 +51,29 @@
         "./skills/company-fast-search",
         "./skills/filings-media-pdfs",
         "./skills/alt-data-at-scale"
+      ]
+    },
+    {
+      "name": "fintech-web-toolkit",
+      "source": "./fintech-web-toolkit",
+      "description": "KYB verification, merchant risk, adverse media, SMB underwriting, card-spend vendor enrichment and regulatory monitor agents, fast registry and sanctions lookups, consent order and PDF parsing, and registry and merchant data at scale for fintech risk, onboarding and compliance teams, with the Nimble MCP server bundled.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": [
+        "fintech",
+        "kyb",
+        "merchant-risk",
+        "adverse-media",
+        "aml",
+        "compliance",
+        "web-search"
+      ],
+      "skills": [
+        "./skills/onboard-your-fintech-agent",
+        "./skills/fintech-deep-research",
+        "./skills/fintech-fast-search",
+        "./skills/filings-orders-pdfs",
+        "./skills/fintech-data-at-scale"
       ]
     }
   ]
